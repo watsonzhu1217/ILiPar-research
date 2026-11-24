@@ -20,14 +20,16 @@
 
 ## 当前版本管理状态
 
-2026-11-24 已通过 `winget install --id Git.Git -e --source winget` 安装 Git for Windows 2.56.1；实际程序为 `C:\Program Files\Git\cmd\git.exe`，`git --version` 与 `where.exe git` 在加入该路径的当前 PowerShell 进程中均返回正常。安装前递归查找工作区 `.git` 文件/目录无结果，安装后复查亦无结果。已写根目录 `.gitignore`，仅允许源码、配置和 Markdown 报告，并显式排除数据、权重、环境、投稿资料、压缩包与安装程序；`.gitattributes` 禁用换行转换。**此段写入时尚未提交或打标签。** 提交者姓名/邮箱的全局及系统 Git 配置均为空，须先取得用户提供的身份。具体步骤见 `GIT_SETUP_PLAN.md`；提交前的候选清单见 `GIT_CANDIDATES.tsv`。
+2026-11-24 已通过 `winget install --id Git.Git -e --source winget` 安装 Git for Windows 2.56.1；程序为 `C:\Program Files\Git\cmd\git.exe`，`git --version` 与 `where.exe git` 在加入该路径的当前 PowerShell 进程中均返回正常。安装前及初始化前均未发现工作区原有 `.git`；仓库仅在根目录初始化，分支为 `main`。提交者姓名 `watson.Zhu`、邮箱 `2364624546@qq.com` 由用户提供，**仅配置在此仓库**，未改全局配置。根目录 `.gitignore` 排除环境、数据、权重和历史投稿资料；`.gitattributes` 禁用换行转换。
+
+首次基准提交：`001d82aeaf7bbadb262b3d078f8961ccb443f44d`，提交说明 `Record historical ILiPar code baseline`；本地注释标签 `historical-baseline-2026-11-24` 解引用到该 SHA（`git rev-list -n 1 historical-baseline-2026-11-24`）。`git ls-tree -r -l` 证实提交 109 个文件、Blob 字节合计 540,737、最大单文件 28,518 字节；无被排除的数据/环境/权重/安装包/压缩包，也没有 remote。完整基准暂存路径及大小保存在本地忽略文件 `GIT_STAGED_FILES.tsv`；详细核验见 `GIT_INITIALIZATION_REPORT.md`。本段和报告属于基准提交之后的文档记录，另作一次文档提交；基准标签不移动。
 
 ## 未解决问题与下一步
 
 1. **DATA_SPLIT_AUDIT 后续仍为 P0。** 四个攻击源的图像文件名尚未精确映射到原始全局窗口/时间戳；现有 PNG 未逐张验证来源；跨集全量像素去重未做（`04_data_split_audit/DATA_SPLIT_AUDIT.md` 的 Unresolved Questions）。用户尚未确认大规模扫描、重建数据集或重新训练。
 2. 正常原始 CSV 第一行像表头，处理代码却使用 `header=None`；现存处理后 CSV 将它作为一条记录（`LiPar-main/DataProcessing/data_process_normal.py:8`; `04_data_split_audit/DATA_SPLIT_AUDIT.md`）。
 3. STPar 与 ISTPar 的区别包含 LSTM→GRU **和**空间模块变化，不能视为严格的单变量对照（`01_legacy_audit/MODEL_MAPPING.md`）。
-4. Git 已安装；基准提交前须确认本仓库的提交者姓名/邮箱，并逐项复核实际暂存清单、大小和敏感内容。只在工作区根目录初始化；不配置远程。
+4. Git 基准已建立。以后每个正式实验应在 `EXPERIMENT_REGISTRY.md` 记录对应 Git commit、数据版本、配置、种子、命令及结果路径；不把数据或权重加入 Git。当前无 remote，不推送。
 5. 数据工作下一步建议先做只读窗口级来源与时间清单，再确认是否按 `04_data_split_audit/LEAKAGE_SAFE_SPLIT_PLAN.md` 重建隔离划分。当前不运行训练。
 
 本轮另生成 `00_project_control/source_snapshot_2026-11-24.zip`，56 份源码/README 加 1 份 SHA-256 清单，ZIP 92,735 字节，SHA-256 为 `31e7c5883451327f9fb3e3cc8542d25847faa3fb65472caae43a822329d11b3c`。源码逐字节与 ZIP 条目比对一致；清单见 `SOURCE_SNAPSHOT_MANIFEST.md`。ZIP 本身不纳入 Git。
