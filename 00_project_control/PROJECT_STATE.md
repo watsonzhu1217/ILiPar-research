@@ -1,0 +1,33 @@
+# PROJECT_STATE
+
+更新：2026-11-24。工作区根目录 `ILiPar`。此文件记录现有证据，不代表论文实验已复现。
+
+## 已完成的四轮工作
+
+| 轮次 | 产物 | 状态与关键结论 |
+|---|---|---|
+| 01 历史源码审计 | `01_legacy_audit/` 中五份报告 | `CODE_DIFF_REPORT.md` 比对两棵代码树：22 个共有 Python 文件相同，10 个不同，17 个仅在 `LiPar-main`；原始/改进实现映射见 `MODEL_MAPPING.md`，文件数勘误见 `CODE_DIFF_REPORT.md` 末尾。 |
+| 02 环境与复现启动方案 | `02_reproduction_plan/ENVIRONMENT_STATUS.md`、`REPRODUCTION_START_PLAN.md` | 制定隔离 Python 环境和原始 DWPar 单批次方案；没有在此轮训练。 |
+| 03 环境验证与 DWPar 冒烟 | `03_dwpar_smoke/ENVIRONMENT_VALIDATION.md`、`DWPAR_SMOKE_TEST_REPORT.md` | 独立脚本 `dwpar_smoke_test.py` 使用原始 `LiPar-main/DWParNet/par_DWconv2.py:15` 的 `ParDW`，对现有权重严格加载并完成单批次前向；命令、版本和具体输出记录在两份报告。 |
+| 04 DATA_SPLIT_AUDIT | `04_data_split_audit/` 中四份报告和 `data_audit_probe.py` | `img_generator_seq.py:40-63` 为 27 条报文一张图、非重叠窗口；`split_trainset.py:33-47`、`split_testset.py:35-53` 按编号尾段划分；`img_generator_seq.py:18-20` 在划分前对整份 CSV 拟合量化变换。930 张抽样未发现重复，不能外推全量。 |
+
+## 工作树与资产
+
+- `LiPar-main/`：改进实现所在树；原始 `DWParNet`、`STParNet` 与 `new/DW_new`、`new/ST_new` 同时存在（`01_legacy_audit/CODE_DIFF_REPORT.md`）。
+- `LiPar-main_new/LiPar-main/`：原始快照候选；内容级差异见同一报告，不能仅凭目录名判定最终版本。
+- `LiPar-main/OriginalDataset/`、`LiPar-main/DataProcessing/PreprocessedData/`、`LiPar-main/DataProcessing/data_sequential_img/` 和 `**/weight_res_seq/` 保留原处，计划不纳入 Git；审计证据见 `04_data_split_audit/DATA_PROVENANCE_MAP.md`。
+- `.python311/` 与 `.venv-ilipar-dw/` 是本机环境，不纳入 Git；环境版本见 `03_dwpar_smoke/ENVIRONMENT_VALIDATION.md`。
+
+## 当前版本管理状态
+
+2026-11-24 已通过 `winget install --id Git.Git -e --source winget` 安装 Git for Windows 2.56.1；实际程序为 `C:\Program Files\Git\cmd\git.exe`，`git --version` 与 `where.exe git` 在加入该路径的当前 PowerShell 进程中均返回正常。安装前递归查找工作区 `.git` 文件/目录无结果，安装后复查亦无结果。已写根目录 `.gitignore`，仅允许源码、配置和 Markdown 报告，并显式排除数据、权重、环境、投稿资料、压缩包与安装程序；`.gitattributes` 禁用换行转换。**此段写入时尚未提交或打标签。** 提交者姓名/邮箱的全局及系统 Git 配置均为空，须先取得用户提供的身份。具体步骤见 `GIT_SETUP_PLAN.md`；提交前的候选清单见 `GIT_CANDIDATES.tsv`。
+
+## 未解决问题与下一步
+
+1. **DATA_SPLIT_AUDIT 后续仍为 P0。** 四个攻击源的图像文件名尚未精确映射到原始全局窗口/时间戳；现有 PNG 未逐张验证来源；跨集全量像素去重未做（`04_data_split_audit/DATA_SPLIT_AUDIT.md` 的 Unresolved Questions）。用户尚未确认大规模扫描、重建数据集或重新训练。
+2. 正常原始 CSV 第一行像表头，处理代码却使用 `header=None`；现存处理后 CSV 将它作为一条记录（`LiPar-main/DataProcessing/data_process_normal.py:8`; `04_data_split_audit/DATA_SPLIT_AUDIT.md`）。
+3. STPar 与 ISTPar 的区别包含 LSTM→GRU **和**空间模块变化，不能视为严格的单变量对照（`01_legacy_audit/MODEL_MAPPING.md`）。
+4. Git 已安装；基准提交前须确认本仓库的提交者姓名/邮箱，并逐项复核实际暂存清单、大小和敏感内容。只在工作区根目录初始化；不配置远程。
+5. 数据工作下一步建议先做只读窗口级来源与时间清单，再确认是否按 `04_data_split_audit/LEAKAGE_SAFE_SPLIT_PLAN.md` 重建隔离划分。当前不运行训练。
+
+本轮另生成 `00_project_control/source_snapshot_2026-11-24.zip`，56 份源码/README 加 1 份 SHA-256 清单，ZIP 92,735 字节，SHA-256 为 `31e7c5883451327f9fb3e3cc8542d25847faa3fb65472caae43a822329d11b3c`。源码逐字节与 ZIP 条目比对一致；清单见 `SOURCE_SNAPSHOT_MANIFEST.md`。ZIP 本身不纳入 Git。
