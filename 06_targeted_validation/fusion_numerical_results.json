@@ -1,0 +1,1119 @@
+{
+  "git_head": "55f70d5dc00104f51e88aaa3a383bcdf71a866b0",
+  "command": "& '.\\.venv-ilipar-dw\\Scripts\\python.exe' -B '.\\06_targeted_validation\\fusion_numerical_probe.py'",
+  "python": "3.11.9",
+  "torch": "2.7.1+cu128",
+  "torchvision": "0.22.1+cu128",
+  "cuda_runtime": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "device": "cuda:0",
+  "source": "LiPar-main/new/ST_new/STpar_new.py",
+  "weight": "LiPar-main/new/ST_new/weight_res_seq/ParSTnew_100_epoch15.pth",
+  "weight_sha256": "d5be4d1f3802156dfee7de051b0363974230ff977d09f46d9f44c59475acd970",
+  "weights_only": true,
+  "strict": true,
+  "seed": 20261125,
+  "tolerance": {
+    "rtol": 0.0001,
+    "atol": 1e-05
+  },
+  "real_images": [
+    "LiPar-main/DataProcessing/data_sequential_img/test/0/32963.png",
+    "LiPar-main/DataProcessing/data_sequential_img/test/1/36188.png",
+    "LiPar-main/DataProcessing/data_sequential_img/test/2/42994.png",
+    "LiPar-main/DataProcessing/data_sequential_img/test/3/63082.png",
+    "LiPar-main/DataProcessing/data_sequential_img/test/4/68975.png"
+  ],
+  "settings_initial": {
+    "cuda_matmul_allow_tf32": false,
+    "cudnn_allow_tf32": true,
+    "cudnn_enabled": true,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": false,
+    "cudnn_version": 90701,
+    "float32_matmul_precision": "highest",
+    "deterministic_algorithms": false
+  },
+  "modes": [
+    {
+      "mode": "cuda_default",
+      "settings": {
+        "cuda_matmul_allow_tf32": false,
+        "cudnn_allow_tf32": true,
+        "cudnn_enabled": true,
+        "cudnn_benchmark": false,
+        "cudnn_deterministic": false,
+        "cudnn_version": 90701,
+        "float32_matmul_precision": "highest",
+        "deterministic_algorithms": false
+      },
+      "cases": [
+        {
+          "case": "round05_random",
+          "input_shape": [
+            2,
+            3,
+            9,
+            9
+          ],
+          "logits_difference": {
+            "max_abs": 0.00017976760864257812,
+            "max_relative_floor_1e-8": 0.0005816352204419672,
+            "max_error_over_tolerance": 3.7109742164611816,
+            "allclose": false
+          },
+          "predicted_classes_before": [
+            0,
+            0
+          ],
+          "predicted_classes_after": [
+            0,
+            0
+          ],
+          "prediction_changed_count": 0,
+          "branch3": {
+            "conv2": {
+              "input_shape": [
+                2,
+                32,
+                9,
+                9
+              ],
+              "output_shape": [
+                2,
+                32,
+                5,
+                5
+              ],
+              "stride": [
+                2,
+                2
+              ],
+              "groups": 32,
+              "identity_branch": false,
+              "equivalent_kernel_shape": [
+                32,
+                1,
+                3,
+                3
+              ],
+              "equivalent_bias_shape": [
+                32
+              ],
+              "kernel_finite": true,
+              "bias_finite": true,
+              "kernel_abs_max": 4.380888938903809,
+              "bias_abs_max": 2.5928144454956055,
+              "float32_formula_vs_independent_fp64_kernel": {
+                "max_abs": 4.1049178989283064e-07,
+                "max_relative_floor_1e-8": 5.453509137495311e-07,
+                "max_error_over_tolerance": 0.004310919350615103,
+                "allclose": true
+              },
+              "float32_formula_vs_independent_fp64_bias": {
+                "max_abs": 2.3735538601243888e-07,
+                "max_relative_floor_1e-8": 1.0857139597325407e-05,
+                "max_error_over_tolerance": 0.01027844795251886,
+                "allclose": true
+              },
+              "same_input_direct_fused_vs_original": {
+                "max_abs": 9.5367431640625e-07,
+                "max_relative_floor_1e-8": 0.0006695515476167202,
+                "max_error_over_tolerance": 0.055407989770174026,
+                "allclose": true
+              },
+              "cpu_fp64_original_vs_manual_fused": {
+                "max_abs": 1.7763568394002505e-15,
+                "max_relative_floor_1e-8": 4.585234230295291e-13,
+                "max_error_over_tolerance": 6.296124731855178e-11,
+                "allclose": true
+              },
+              "deployed_kernel_exactly_matches_computed": true,
+              "deployed_bias_exactly_matches_computed": true,
+              "incoming_difference": {
+                "max_abs": 0.0,
+                "max_relative_floor_1e-8": 0.0,
+                "max_error_over_tolerance": 0.0,
+                "allclose": true
+              },
+              "outgoing_difference": {
+                "max_abs": 9.5367431640625e-07,
+                "max_relative_floor_1e-8": 0.0006695515476167202,
+                "max_error_over_tolerance": 0.055407989770174026,
+                "allclose": true
+              },
+              "same_prefusion_input_deployed_vs_original": {
+                "max_abs": 9.5367431640625e-07,
+                "max_relative_floor_1e-8": 0.0006695515476167202,
+                "max_error_over_tolerance": 0.055407989770174026,
+                "allclose": true
+              }
+            },
+            "conv4": {
+              "input_shape": [
+                2,
+                96,
+                5,
+                5
+              ],
+              "output_shape": [
+                2,
+                96,
+                3,
+                3
+              ],
+              "stride": [
+                2,
+                2
+              ],
+              "groups": 96,
+              "identity_branch": false,
+              "equivalent_kernel_shape": [
+                96,
+                1,
+                3,
+                3
+              ],
+              "equivalent_bias_shape": [
+                96
+              ],
+              "kernel_finite": true,
+              "bias_finite": true,
+              "kernel_abs_max": 1.6164015531539917,
+              "bias_abs_max": 0.6828391551971436,
+              "float32_formula_vs_independent_fp64_kernel": {
+                "max_abs": 2.2578067071510333e-07,
+                "max_relative_floor_1e-8": 1.8921514489941386e-06,
+                "max_error_over_tolerance": 0.007722093760099193,
+                "allclose": true
+              },
+              "float32_formula_vs_independent_fp64_bias": {
+                "max_abs": 4.305324374787034e-08,
+                "max_relative_floor_1e-8": 6.63316830151015e-07,
+                "max_error_over_tolerance": 0.0011576254815821771,
+                "allclose": true
+              },
+              "same_input_direct_fused_vs_original": {
+                "max_abs": 1.043081283569336e-06,
+                "max_relative_floor_1e-8": 6.586706876987591e-05,
+                "max_error_over_tolerance": 0.03976226598024368,
+                "allclose": true
+              },
+              "cpu_fp64_original_vs_manual_fused": {
+                "max_abs": 1.7763568394002505e-15,
+                "max_relative_floor_1e-8": 1.269102257533041e-13,
+                "max_error_over_tolerance": 4.290748552308839e-11,
+                "allclose": true
+              },
+              "deployed_kernel_exactly_matches_computed": true,
+              "deployed_bias_exactly_matches_computed": true,
+              "incoming_difference": {
+                "max_abs": 4.76837158203125e-07,
+                "max_relative_floor_1e-8": 3.266330850237864e-06,
+                "max_error_over_tolerance": 0.010232874192297459,
+                "allclose": true
+              },
+              "outgoing_difference": {
+                "max_abs": 1.043081283569336e-06,
+                "max_relative_floor_1e-8": 6.586706876987591e-05,
+                "max_error_over_tolerance": 0.03976226598024368,
+                "allclose": true
+              },
+              "same_prefusion_input_deployed_vs_original": {
+                "max_abs": 1.043081283569336e-06,
+                "max_relative_floor_1e-8": 6.586706876987591e-05,
+                "max_error_over_tolerance": 0.03976226598024368,
+                "allclose": true
+              }
+            },
+            "conv6": {
+              "input_shape": [
+                2,
+                192,
+                3,
+                3
+              ],
+              "output_shape": [
+                2,
+                192,
+                2,
+                2
+              ],
+              "stride": [
+                2,
+                2
+              ],
+              "groups": 192,
+              "identity_branch": false,
+              "equivalent_kernel_shape": [
+                192,
+                1,
+                3,
+                3
+              ],
+              "equivalent_bias_shape": [
+                192
+              ],
+              "kernel_finite": true,
+              "bias_finite": true,
+              "kernel_abs_max": 2.2477073669433594,
+              "bias_abs_max": 1.2771246433258057,
+              "float32_formula_vs_independent_fp64_kernel": {
+                "max_abs": 1.8634868603761845e-07,
+                "max_relative_floor_1e-8": 6.780509664583098e-07,
+                "max_error_over_tolerance": 0.004198460156493165,
+                "allclose": true
+              },
+              "float32_formula_vs_independent_fp64_bias": {
+                "max_abs": 1.0554826435082987e-07,
+                "max_relative_floor_1e-8": 1.2982844062108571e-05,
+                "max_error_over_tolerance": 0.009523454436744652,
+                "allclose": true
+              },
+              "same_input_direct_fused_vs_original": {
+                "max_abs": 8.344650268554688e-07,
+                "max_relative_floor_1e-8": 7.457104948116466e-05,
+                "max_error_over_tolerance": 0.020162222906947136,
+                "allclose": true
+              },
+              "cpu_fp64_original_vs_manual_fused": {
+                "max_abs": 2.6645352591003757e-15,
+                "max_relative_floor_1e-8": 2.460713022568085e-13,
+                "max_error_over_tolerance": 5.7320957516822e-11,
+                "allclose": true
+              },
+              "deployed_kernel_exactly_matches_computed": true,
+              "deployed_bias_exactly_matches_computed": true,
+              "incoming_difference": {
+                "max_abs": 0.0004111826419830322,
+                "max_relative_floor_1e-8": 0.13238532841205597,
+                "max_error_over_tolerance": 14.60791015625,
+                "allclose": false
+              },
+              "outgoing_difference": {
+                "max_abs": 0.0005079507827758789,
+                "max_relative_floor_1e-8": 0.014730112627148628,
+                "max_error_over_tolerance": 10.728403091430664,
+                "allclose": false
+              },
+              "same_prefusion_input_deployed_vs_original": {
+                "max_abs": 8.344650268554688e-07,
+                "max_relative_floor_1e-8": 7.457104948116466e-05,
+                "max_error_over_tolerance": 0.020162222906947136,
+                "allclose": true
+              }
+            }
+          }
+        },
+        {
+          "case": "round05_five_real",
+          "input_shape": [
+            5,
+            3,
+            9,
+            9
+          ],
+          "logits_difference": {
+            "max_abs": 0.00013065338134765625,
+            "max_relative_floor_1e-8": 6.424014281947166e-05,
+            "max_error_over_tolerance": 0.6122958064079285,
+            "allclose": true
+          },
+          "predicted_classes_before": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "predicted_classes_after": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "prediction_changed_count": 0,
+          "branch3": {
+            "conv2": {
+              "input_shape": [
+                5,
+                32,
+                9,
+                9
+              ],
+              "output_shape": [
+                5,
+                32,
+                5,
+                5
+              ],
+              "stride": [
+                2,
+                2
+              ],
+              "groups": 32,
+              "identity_branch": false,
+              "equivalent_kernel_shape": [
+                32,
+                1,
+                3,
+                3
+              ],
+              "equivalent_bias_shape": [
+                32
+              ],
+              "kernel_finite": true,
+              "bias_finite": true,
+              "kernel_abs_max": 4.380888938903809,
+              "bias_abs_max": 2.5928144454956055,
+              "float32_formula_vs_independent_fp64_kernel": {
+                "max_abs": 4.1049178989283064e-07,
+                "max_relative_floor_1e-8": 5.453509137495311e-07,
+                "max_error_over_tolerance": 0.004310919350615103,
+                "allclose": true
+              },
+              "float32_formula_vs_independent_fp64_bias": {
+                "max_abs": 2.3735538601243888e-07,
+                "max_relative_floor_1e-8": 1.0857139597325407e-05,
+                "max_error_over_tolerance": 0.01027844795251886,
+                "allclose": true
+              },
+              "same_input_direct_fused_vs_original": {
+                "max_abs": 9.5367431640625e-07,
+                "max_relative_floor_1e-8": 0.0017600000137463212,
+                "max_error_over_tolerance": 0.04057393968105316,
+                "allclose": true
+              },
+              "cpu_fp64_original_vs_manual_fused": {
+                "max_abs": 1.7763568394002505e-15,
+                "max_relative_floor_1e-8": 2.115690591127796e-12,
+                "max_error_over_tolerance": 5.7127013097260473e-11,
+                "allclose": true
+              },
+              "deployed_kernel_exactly_matches_computed": true,
+              "deployed_bias_exactly_matches_computed": true,
+              "incoming_difference": {
+                "max_abs": 0.0,
+                "max_relative_floor_1e-8": 0.0,
+                "max_error_over_tolerance": 0.0,
+                "allclose": true
+              },
+              "outgoing_difference": {
+                "max_abs": 9.5367431640625e-07,
+                "max_relative_floor_1e-8": 0.0017600000137463212,
+                "max_error_over_tolerance": 0.04057393968105316,
+                "allclose": true
+              },
+              "same_prefusion_input_deployed_vs_original": {
+                "max_abs": 9.5367431640625e-07,
+                "max_relative_floor_1e-8": 0.0017600000137463212,
+                "max_error_over_tolerance": 0.04057393968105316,
+                "allclose": true
+              }
+            },
+            "conv4": {
+              "input_shape": [
+                5,
+                96,
+                5,
+                5
+              ],
+              "output_shape": [
+                5,
+                96,
+                3,
+                3
+              ],
+              "stride": [
+                2,
+                2
+              ],
+              "groups": 96,
+              "identity_branch": false,
+              "equivalent_kernel_shape": [
+                96,
+                1,
+                3,
+                3
+              ],
+              "equivalent_bias_shape": [
+                96
+              ],
+              "kernel_finite": true,
+              "bias_finite": true,
+              "kernel_abs_max": 1.6164015531539917,
+              "bias_abs_max": 0.6828391551971436,
+              "float32_formula_vs_independent_fp64_kernel": {
+                "max_abs": 2.2578067071510333e-07,
+                "max_relative_floor_1e-8": 1.8921514489941386e-06,
+                "max_error_over_tolerance": 0.007722093760099193,
+                "allclose": true
+              },
+              "float32_formula_vs_independent_fp64_bias": {
+                "max_abs": 4.305324374787034e-08,
+                "max_relative_floor_1e-8": 6.63316830151015e-07,
+                "max_error_over_tolerance": 0.0011576254815821771,
+                "allclose": true
+              },
+              "same_input_direct_fused_vs_original": {
+                "max_abs": 7.152557373046875e-07,
+                "max_relative_floor_1e-8": 4.0998820622917265e-05,
+                "max_error_over_tolerance": 0.03630536422133446,
+                "allclose": true
+              },
+              "cpu_fp64_original_vs_manual_fused": {
+                "max_abs": 1.7763568394002505e-15,
+                "max_relative_floor_1e-8": 6.552549635398055e-14,
+                "max_error_over_tolerance": 5.283675282347418e-11,
+                "allclose": true
+              },
+              "deployed_kernel_exactly_matches_computed": true,
+              "deployed_bias_exactly_matches_computed": true,
+              "incoming_difference": {
+                "max_abs": 1.8864870071411133e-05,
+                "max_relative_floor_1e-8": 0.0002980911813210696,
+                "max_error_over_tolerance": 0.6074641346931458,
+                "allclose": true
+              },
+              "outgoing_difference": {
+                "max_abs": 1.615285873413086e-05,
+                "max_relative_floor_1e-8": 0.00016076324391178787,
+                "max_error_over_tolerance": 0.49354231357574463,
+                "allclose": true
+              },
+              "same_prefusion_input_deployed_vs_original": {
+                "max_abs": 7.152557373046875e-07,
+                "max_relative_floor_1e-8": 4.0998820622917265e-05,
+                "max_error_over_tolerance": 0.03630536422133446,
+                "allclose": true
+              }
+            },
+            "conv6": {
+              "input_shape": [
+                5,
+                192,
+                3,
+                3
+              ],
+              "output_shape": [
+                5,
+                192,
+                2,
+                2
+              ],
+              "stride": [
+                2,
+                2
+              ],
+              "groups": 192,
+              "identity_branch": false,
+              "equivalent_kernel_shape": [
+                192,
+                1,
+                3,
+                3
+              ],
+              "equivalent_bias_shape": [
+                192
+              ],
+              "kernel_finite": true,
+              "bias_finite": true,
+              "kernel_abs_max": 2.2477073669433594,
+              "bias_abs_max": 1.2771246433258057,
+              "float32_formula_vs_independent_fp64_kernel": {
+                "max_abs": 1.8634868603761845e-07,
+                "max_relative_floor_1e-8": 6.780509664583098e-07,
+                "max_error_over_tolerance": 0.004198460156493165,
+                "allclose": true
+              },
+              "float32_formula_vs_independent_fp64_bias": {
+                "max_abs": 1.0554826435082987e-07,
+                "max_relative_floor_1e-8": 1.2982844062108571e-05,
+                "max_error_over_tolerance": 0.009523454436744652,
+                "allclose": true
+              },
+              "same_input_direct_fused_vs_original": {
+                "max_abs": 9.5367431640625e-07,
+                "max_relative_floor_1e-8": 2.3206623154692352e-05,
+                "max_error_over_tolerance": 0.04025755077600479,
+                "allclose": true
+              },
+              "cpu_fp64_original_vs_manual_fused": {
+                "max_abs": 1.7763568394002505e-15,
+                "max_relative_floor_1e-8": 3.152703997877477e-14,
+                "max_error_over_tolerance": 3.8925836055865893e-11,
+                "allclose": true
+              },
+              "deployed_kernel_exactly_matches_computed": true,
+              "deployed_bias_exactly_matches_computed": true,
+              "incoming_difference": {
+                "max_abs": 1.3560056686401367e-05,
+                "max_relative_floor_1e-8": 0.0020467150025069714,
+                "max_error_over_tolerance": 0.7180255651473999,
+                "allclose": true
+              },
+              "outgoing_difference": {
+                "max_abs": 8.672475814819336e-06,
+                "max_relative_floor_1e-8": 0.0002779253991320729,
+                "max_error_over_tolerance": 0.4190727770328522,
+                "allclose": true
+              },
+              "same_prefusion_input_deployed_vs_original": {
+                "max_abs": 9.5367431640625e-07,
+                "max_relative_floor_1e-8": 2.3206623154692352e-05,
+                "max_error_over_tolerance": 0.04025755077600479,
+                "allclose": true
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "mode": "tf32_disabled",
+      "settings": {
+        "cuda_matmul_allow_tf32": false,
+        "cudnn_allow_tf32": false,
+        "cudnn_enabled": true,
+        "cudnn_benchmark": false,
+        "cudnn_deterministic": false,
+        "cudnn_version": 90701,
+        "float32_matmul_precision": "highest",
+        "deterministic_algorithms": false
+      },
+      "cases": [
+        {
+          "case": "round05_random",
+          "input_shape": [
+            2,
+            3,
+            9,
+            9
+          ],
+          "logits_difference": {
+            "max_abs": 1.1920928955078125e-05,
+            "max_relative_floor_1e-8": 2.9878678105887957e-05,
+            "max_error_over_tolerance": 0.19035400450229645,
+            "allclose": true
+          },
+          "predicted_classes_before": [
+            0,
+            0
+          ],
+          "predicted_classes_after": [
+            0,
+            0
+          ],
+          "prediction_changed_count": 0,
+          "branch3": {
+            "conv2": {
+              "input_shape": [
+                2,
+                32,
+                9,
+                9
+              ],
+              "output_shape": [
+                2,
+                32,
+                5,
+                5
+              ],
+              "stride": [
+                2,
+                2
+              ],
+              "groups": 32,
+              "identity_branch": false,
+              "equivalent_kernel_shape": [
+                32,
+                1,
+                3,
+                3
+              ],
+              "equivalent_bias_shape": [
+                32
+              ],
+              "kernel_finite": true,
+              "bias_finite": true,
+              "kernel_abs_max": 4.380888938903809,
+              "bias_abs_max": 2.5928144454956055,
+              "float32_formula_vs_independent_fp64_kernel": {
+                "max_abs": 4.1049178989283064e-07,
+                "max_relative_floor_1e-8": 5.453509137495311e-07,
+                "max_error_over_tolerance": 0.004310919350615103,
+                "allclose": true
+              },
+              "float32_formula_vs_independent_fp64_bias": {
+                "max_abs": 2.3735538601243888e-07,
+                "max_relative_floor_1e-8": 1.0857139597325407e-05,
+                "max_error_over_tolerance": 0.01027844795251886,
+                "allclose": true
+              },
+              "same_input_direct_fused_vs_original": {
+                "max_abs": 9.5367431640625e-07,
+                "max_relative_floor_1e-8": 0.0006695515476167202,
+                "max_error_over_tolerance": 0.055407989770174026,
+                "allclose": true
+              },
+              "cpu_fp64_original_vs_manual_fused": {
+                "max_abs": 1.7763568394002505e-15,
+                "max_relative_floor_1e-8": 4.585234230295291e-13,
+                "max_error_over_tolerance": 6.296124731855178e-11,
+                "allclose": true
+              },
+              "deployed_kernel_exactly_matches_computed": true,
+              "deployed_bias_exactly_matches_computed": true,
+              "incoming_difference": {
+                "max_abs": 0.0,
+                "max_relative_floor_1e-8": 0.0,
+                "max_error_over_tolerance": 0.0,
+                "allclose": true
+              },
+              "outgoing_difference": {
+                "max_abs": 9.5367431640625e-07,
+                "max_relative_floor_1e-8": 0.0006695515476167202,
+                "max_error_over_tolerance": 0.055407989770174026,
+                "allclose": true
+              },
+              "same_prefusion_input_deployed_vs_original": {
+                "max_abs": 9.5367431640625e-07,
+                "max_relative_floor_1e-8": 0.0006695515476167202,
+                "max_error_over_tolerance": 0.055407989770174026,
+                "allclose": true
+              }
+            },
+            "conv4": {
+              "input_shape": [
+                2,
+                96,
+                5,
+                5
+              ],
+              "output_shape": [
+                2,
+                96,
+                3,
+                3
+              ],
+              "stride": [
+                2,
+                2
+              ],
+              "groups": 96,
+              "identity_branch": false,
+              "equivalent_kernel_shape": [
+                96,
+                1,
+                3,
+                3
+              ],
+              "equivalent_bias_shape": [
+                96
+              ],
+              "kernel_finite": true,
+              "bias_finite": true,
+              "kernel_abs_max": 1.6164015531539917,
+              "bias_abs_max": 0.6828391551971436,
+              "float32_formula_vs_independent_fp64_kernel": {
+                "max_abs": 2.2578067071510333e-07,
+                "max_relative_floor_1e-8": 1.8921514489941386e-06,
+                "max_error_over_tolerance": 0.007722093760099193,
+                "allclose": true
+              },
+              "float32_formula_vs_independent_fp64_bias": {
+                "max_abs": 4.305324374787034e-08,
+                "max_relative_floor_1e-8": 6.63316830151015e-07,
+                "max_error_over_tolerance": 0.0011576254815821771,
+                "allclose": true
+              },
+              "same_input_direct_fused_vs_original": {
+                "max_abs": 6.556510925292969e-07,
+                "max_relative_floor_1e-8": 2.8202102839713916e-05,
+                "max_error_over_tolerance": 0.019519925117492676,
+                "allclose": true
+              },
+              "cpu_fp64_original_vs_manual_fused": {
+                "max_abs": 2.6645352591003757e-15,
+                "max_relative_floor_1e-8": 6.69673278069058e-14,
+                "max_error_over_tolerance": 4.248173691770985e-11,
+                "allclose": true
+              },
+              "deployed_kernel_exactly_matches_computed": true,
+              "deployed_bias_exactly_matches_computed": true,
+              "incoming_difference": {
+                "max_abs": 1.109205186367035e-06,
+                "max_relative_floor_1e-8": 0.009768190793693066,
+                "max_error_over_tolerance": 0.10583304613828659,
+                "allclose": true
+              },
+              "outgoing_difference": {
+                "max_abs": 1.1920928955078125e-06,
+                "max_relative_floor_1e-8": 0.0001565797720104456,
+                "max_error_over_tolerance": 0.0546264722943306,
+                "allclose": true
+              },
+              "same_prefusion_input_deployed_vs_original": {
+                "max_abs": 6.556510925292969e-07,
+                "max_relative_floor_1e-8": 2.8202102839713916e-05,
+                "max_error_over_tolerance": 0.019519925117492676,
+                "allclose": true
+              }
+            },
+            "conv6": {
+              "input_shape": [
+                2,
+                192,
+                3,
+                3
+              ],
+              "output_shape": [
+                2,
+                192,
+                2,
+                2
+              ],
+              "stride": [
+                2,
+                2
+              ],
+              "groups": 192,
+              "identity_branch": false,
+              "equivalent_kernel_shape": [
+                192,
+                1,
+                3,
+                3
+              ],
+              "equivalent_bias_shape": [
+                192
+              ],
+              "kernel_finite": true,
+              "bias_finite": true,
+              "kernel_abs_max": 2.2477073669433594,
+              "bias_abs_max": 1.2771246433258057,
+              "float32_formula_vs_independent_fp64_kernel": {
+                "max_abs": 1.8634868603761845e-07,
+                "max_relative_floor_1e-8": 6.780509664583098e-07,
+                "max_error_over_tolerance": 0.004198460156493165,
+                "allclose": true
+              },
+              "float32_formula_vs_independent_fp64_bias": {
+                "max_abs": 1.0554826435082987e-07,
+                "max_relative_floor_1e-8": 1.2982844062108571e-05,
+                "max_error_over_tolerance": 0.009523454436744652,
+                "allclose": true
+              },
+              "same_input_direct_fused_vs_original": {
+                "max_abs": 1.430511474609375e-06,
+                "max_relative_floor_1e-8": 5.7997360272565857e-05,
+                "max_error_over_tolerance": 0.026999928057193756,
+                "allclose": true
+              },
+              "cpu_fp64_original_vs_manual_fused": {
+                "max_abs": 1.7763568394002505e-15,
+                "max_relative_floor_1e-8": 4.2546446430313686e-14,
+                "max_error_over_tolerance": 5.6163732606246505e-11,
+                "allclose": true
+              },
+              "deployed_kernel_exactly_matches_computed": true,
+              "deployed_bias_exactly_matches_computed": true,
+              "incoming_difference": {
+                "max_abs": 1.430511474609375e-06,
+                "max_relative_floor_1e-8": 0.018160875886678696,
+                "max_error_over_tolerance": 0.05009496957063675,
+                "allclose": true
+              },
+              "outgoing_difference": {
+                "max_abs": 2.384185791015625e-06,
+                "max_relative_floor_1e-8": 0.00022250560868997127,
+                "max_error_over_tolerance": 0.056356582790613174,
+                "allclose": true
+              },
+              "same_prefusion_input_deployed_vs_original": {
+                "max_abs": 1.430511474609375e-06,
+                "max_relative_floor_1e-8": 5.7997360272565857e-05,
+                "max_error_over_tolerance": 0.026999928057193756,
+                "allclose": true
+              }
+            }
+          }
+        },
+        {
+          "case": "round05_five_real",
+          "input_shape": [
+            5,
+            3,
+            9,
+            9
+          ],
+          "logits_difference": {
+            "max_abs": 1.33514404296875e-05,
+            "max_relative_floor_1e-8": 3.5311679766891757e-06,
+            "max_error_over_tolerance": 0.03007182665169239,
+            "allclose": true
+          },
+          "predicted_classes_before": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "predicted_classes_after": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "prediction_changed_count": 0,
+          "branch3": {
+            "conv2": {
+              "input_shape": [
+                5,
+                32,
+                9,
+                9
+              ],
+              "output_shape": [
+                5,
+                32,
+                5,
+                5
+              ],
+              "stride": [
+                2,
+                2
+              ],
+              "groups": 32,
+              "identity_branch": false,
+              "equivalent_kernel_shape": [
+                32,
+                1,
+                3,
+                3
+              ],
+              "equivalent_bias_shape": [
+                32
+              ],
+              "kernel_finite": true,
+              "bias_finite": true,
+              "kernel_abs_max": 4.380888938903809,
+              "bias_abs_max": 2.5928144454956055,
+              "float32_formula_vs_independent_fp64_kernel": {
+                "max_abs": 4.1049178989283064e-07,
+                "max_relative_floor_1e-8": 5.453509137495311e-07,
+                "max_error_over_tolerance": 0.004310919350615103,
+                "allclose": true
+              },
+              "float32_formula_vs_independent_fp64_bias": {
+                "max_abs": 2.3735538601243888e-07,
+                "max_relative_floor_1e-8": 1.0857139597325407e-05,
+                "max_error_over_tolerance": 0.01027844795251886,
+                "allclose": true
+              },
+              "same_input_direct_fused_vs_original": {
+                "max_abs": 9.5367431640625e-07,
+                "max_relative_floor_1e-8": 0.0017600000137463212,
+                "max_error_over_tolerance": 0.04057393968105316,
+                "allclose": true
+              },
+              "cpu_fp64_original_vs_manual_fused": {
+                "max_abs": 1.7763568394002505e-15,
+                "max_relative_floor_1e-8": 2.115690591127796e-12,
+                "max_error_over_tolerance": 5.7127013097260473e-11,
+                "allclose": true
+              },
+              "deployed_kernel_exactly_matches_computed": true,
+              "deployed_bias_exactly_matches_computed": true,
+              "incoming_difference": {
+                "max_abs": 0.0,
+                "max_relative_floor_1e-8": 0.0,
+                "max_error_over_tolerance": 0.0,
+                "allclose": true
+              },
+              "outgoing_difference": {
+                "max_abs": 9.5367431640625e-07,
+                "max_relative_floor_1e-8": 0.0017600000137463212,
+                "max_error_over_tolerance": 0.04057393968105316,
+                "allclose": true
+              },
+              "same_prefusion_input_deployed_vs_original": {
+                "max_abs": 9.5367431640625e-07,
+                "max_relative_floor_1e-8": 0.0017600000137463212,
+                "max_error_over_tolerance": 0.04057393968105316,
+                "allclose": true
+              }
+            },
+            "conv4": {
+              "input_shape": [
+                5,
+                96,
+                5,
+                5
+              ],
+              "output_shape": [
+                5,
+                96,
+                3,
+                3
+              ],
+              "stride": [
+                2,
+                2
+              ],
+              "groups": 96,
+              "identity_branch": false,
+              "equivalent_kernel_shape": [
+                96,
+                1,
+                3,
+                3
+              ],
+              "equivalent_bias_shape": [
+                96
+              ],
+              "kernel_finite": true,
+              "bias_finite": true,
+              "kernel_abs_max": 1.6164015531539917,
+              "bias_abs_max": 0.6828391551971436,
+              "float32_formula_vs_independent_fp64_kernel": {
+                "max_abs": 2.2578067071510333e-07,
+                "max_relative_floor_1e-8": 1.8921514489941386e-06,
+                "max_error_over_tolerance": 0.007722093760099193,
+                "allclose": true
+              },
+              "float32_formula_vs_independent_fp64_bias": {
+                "max_abs": 4.305324374787034e-08,
+                "max_relative_floor_1e-8": 6.63316830151015e-07,
+                "max_error_over_tolerance": 0.0011576254815821771,
+                "allclose": true
+              },
+              "same_input_direct_fused_vs_original": {
+                "max_abs": 7.152557373046875e-07,
+                "max_relative_floor_1e-8": 0.006285023409873247,
+                "max_error_over_tolerance": 0.032896652817726135,
+                "allclose": true
+              },
+              "cpu_fp64_original_vs_manual_fused": {
+                "max_abs": 1.3322676295501878e-15,
+                "max_relative_floor_1e-8": 2.4181119572137682e-12,
+                "max_error_over_tolerance": 4.103187700593096e-11,
+                "allclose": true
+              },
+              "deployed_kernel_exactly_matches_computed": true,
+              "deployed_bias_exactly_matches_computed": true,
+              "incoming_difference": {
+                "max_abs": 9.5367431640625e-07,
+                "max_relative_floor_1e-8": 0.0008681708131916821,
+                "max_error_over_tolerance": 0.04488397017121315,
+                "allclose": true
+              },
+              "outgoing_difference": {
+                "max_abs": 1.1920928955078125e-06,
+                "max_relative_floor_1e-8": 0.007593923714011908,
+                "max_error_over_tolerance": 0.042802225798368454,
+                "allclose": true
+              },
+              "same_prefusion_input_deployed_vs_original": {
+                "max_abs": 7.152557373046875e-07,
+                "max_relative_floor_1e-8": 0.006285023409873247,
+                "max_error_over_tolerance": 0.032896652817726135,
+                "allclose": true
+              }
+            },
+            "conv6": {
+              "input_shape": [
+                5,
+                192,
+                3,
+                3
+              ],
+              "output_shape": [
+                5,
+                192,
+                2,
+                2
+              ],
+              "stride": [
+                2,
+                2
+              ],
+              "groups": 192,
+              "identity_branch": false,
+              "equivalent_kernel_shape": [
+                192,
+                1,
+                3,
+                3
+              ],
+              "equivalent_bias_shape": [
+                192
+              ],
+              "kernel_finite": true,
+              "bias_finite": true,
+              "kernel_abs_max": 2.2477073669433594,
+              "bias_abs_max": 1.2771246433258057,
+              "float32_formula_vs_independent_fp64_kernel": {
+                "max_abs": 1.8634868603761845e-07,
+                "max_relative_floor_1e-8": 6.780509664583098e-07,
+                "max_error_over_tolerance": 0.004198460156493165,
+                "allclose": true
+              },
+              "float32_formula_vs_independent_fp64_bias": {
+                "max_abs": 1.0554826435082987e-07,
+                "max_relative_floor_1e-8": 1.2982844062108571e-05,
+                "max_error_over_tolerance": 0.009523454436744652,
+                "allclose": true
+              },
+              "same_input_direct_fused_vs_original": {
+                "max_abs": 7.152557373046875e-07,
+                "max_relative_floor_1e-8": 1.9312132280902006e-05,
+                "max_error_over_tolerance": 0.028462590649724007,
+                "allclose": true
+              },
+              "cpu_fp64_original_vs_manual_fused": {
+                "max_abs": 1.3322676295501878e-15,
+                "max_relative_floor_1e-8": 4.347016710267832e-14,
+                "max_error_over_tolerance": 2.7237537480232058e-11,
+                "allclose": true
+              },
+              "deployed_kernel_exactly_matches_computed": true,
+              "deployed_bias_exactly_matches_computed": true,
+              "incoming_difference": {
+                "max_abs": 1.6689300537109375e-06,
+                "max_relative_floor_1e-8": 0.0021207588724792004,
+                "max_error_over_tolerance": 0.06578792631626129,
+                "allclose": true
+              },
+              "outgoing_difference": {
+                "max_abs": 1.6689300537109375e-06,
+                "max_relative_floor_1e-8": 7.142066897358745e-05,
+                "max_error_over_tolerance": 0.05789514258503914,
+                "allclose": true
+              },
+              "same_prefusion_input_deployed_vs_original": {
+                "max_abs": 7.152557373046875e-07,
+                "max_relative_floor_1e-8": 1.9312132280902006e-05,
+                "max_error_over_tolerance": 0.028462590649724007,
+                "allclose": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "settings_restored": {
+    "cuda_matmul_allow_tf32": false,
+    "cudnn_allow_tf32": true,
+    "cudnn_enabled": true,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": false,
+    "cudnn_version": 90701,
+    "float32_matmul_precision": "highest",
+    "deterministic_algorithms": false
+  }
+}

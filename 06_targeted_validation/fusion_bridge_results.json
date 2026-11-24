@@ -1,0 +1,405 @@
+{
+  "git_head": "55f70d5dc00104f51e88aaa3a383bcdf71a866b0",
+  "command": "& '.\\.venv-ilipar-dw\\Scripts\\python.exe' -B '.\\06_targeted_validation\\fusion_bridge_probe.py'",
+  "weight_sha256": "d5be4d1f3802156dfee7de051b0363974230ff977d09f46d9f44c59475acd970",
+  "tolerance": {
+    "rtol": 0.0001,
+    "atol": 1e-05
+  },
+  "modes": [
+    {
+      "mode": "cuda_default",
+      "settings": {
+        "cuda_matmul_allow_tf32": false,
+        "cudnn_allow_tf32": true,
+        "cudnn_enabled": true,
+        "cudnn_benchmark": false,
+        "cudnn_deterministic": false,
+        "cudnn_version": 90701,
+        "float32_matmul_precision": "highest",
+        "deterministic_algorithms": false
+      },
+      "cases": [
+        {
+          "case": "round05_random",
+          "logits_difference": {
+            "max_abs": 0.00017976760864257812,
+            "max_relative_floor_1e-8": 0.0005816352204419672,
+            "max_error_over_tolerance": 3.7109742164611816,
+            "allclose": false
+          },
+          "layers": {
+            "conv3_conv": {
+              "input_difference": {
+                "max_abs": 9.5367431640625e-07,
+                "max_relative_floor_1e-8": 0.0006695515476167202,
+                "max_error_over_tolerance": 0.055407989770174026,
+                "allclose": true
+              },
+              "output_difference": {
+                "max_abs": 2.384185791015625e-07,
+                "max_relative_floor_1e-8": 4.975065053258731e-07,
+                "max_error_over_tolerance": 0.0035101452376693487,
+                "allclose": true
+              },
+              "same_prefusion_input_difference": {
+                "max_abs": 0.0,
+                "max_relative_floor_1e-8": 0.0,
+                "max_error_over_tolerance": 0.0,
+                "allclose": true
+              }
+            },
+            "conv3_bn": {
+              "input_difference": {
+                "max_abs": 2.384185791015625e-07,
+                "max_relative_floor_1e-8": 4.975065053258731e-07,
+                "max_error_over_tolerance": 0.0035101452376693487,
+                "allclose": true
+              },
+              "output_difference": {
+                "max_abs": 4.76837158203125e-07,
+                "max_relative_floor_1e-8": 3.266330850237864e-06,
+                "max_error_over_tolerance": 0.010232874192297459,
+                "allclose": true
+              },
+              "same_prefusion_input_difference": {
+                "max_abs": 0.0,
+                "max_relative_floor_1e-8": 0.0,
+                "max_error_over_tolerance": 0.0,
+                "allclose": true
+              }
+            },
+            "conv5_conv": {
+              "input_difference": {
+                "max_abs": 1.043081283569336e-06,
+                "max_relative_floor_1e-8": 6.586706876987591e-05,
+                "max_error_over_tolerance": 0.03976226598024368,
+                "allclose": true
+              },
+              "output_difference": {
+                "max_abs": 0.00037741661071777344,
+                "max_relative_floor_1e-8": 0.057389695197343826,
+                "max_error_over_tolerance": 12.125873565673828,
+                "allclose": false
+              },
+              "same_prefusion_input_difference": {
+                "max_abs": 0.0,
+                "max_relative_floor_1e-8": 0.0,
+                "max_error_over_tolerance": 0.0,
+                "allclose": true
+              }
+            },
+            "conv5_bn": {
+              "input_difference": {
+                "max_abs": 0.00037741661071777344,
+                "max_relative_floor_1e-8": 0.057389695197343826,
+                "max_error_over_tolerance": 12.125873565673828,
+                "allclose": false
+              },
+              "output_difference": {
+                "max_abs": 0.0004111826419830322,
+                "max_relative_floor_1e-8": 0.13238532841205597,
+                "max_error_over_tolerance": 14.60791015625,
+                "allclose": false
+              },
+              "same_prefusion_input_difference": {
+                "max_abs": 0.0,
+                "max_relative_floor_1e-8": 0.0,
+                "max_error_over_tolerance": 0.0,
+                "allclose": true
+              }
+            }
+          }
+        },
+        {
+          "case": "round05_five_real",
+          "logits_difference": {
+            "max_abs": 0.00013065338134765625,
+            "max_relative_floor_1e-8": 6.424014281947166e-05,
+            "max_error_over_tolerance": 0.6122958064079285,
+            "allclose": true
+          },
+          "layers": {
+            "conv3_conv": {
+              "input_difference": {
+                "max_abs": 9.5367431640625e-07,
+                "max_relative_floor_1e-8": 0.0017600000137463212,
+                "max_error_over_tolerance": 0.04057393968105316,
+                "allclose": true
+              },
+              "output_difference": {
+                "max_abs": 1.3589859008789062e-05,
+                "max_relative_floor_1e-8": 0.00017979511176235974,
+                "max_error_over_tolerance": 0.508637011051178,
+                "allclose": true
+              },
+              "same_prefusion_input_difference": {
+                "max_abs": 0.0,
+                "max_relative_floor_1e-8": 0.0,
+                "max_error_over_tolerance": 0.0,
+                "allclose": true
+              }
+            },
+            "conv3_bn": {
+              "input_difference": {
+                "max_abs": 1.3589859008789062e-05,
+                "max_relative_floor_1e-8": 0.00017979511176235974,
+                "max_error_over_tolerance": 0.508637011051178,
+                "allclose": true
+              },
+              "output_difference": {
+                "max_abs": 1.8864870071411133e-05,
+                "max_relative_floor_1e-8": 0.0002980911813210696,
+                "max_error_over_tolerance": 0.6074641346931458,
+                "allclose": true
+              },
+              "same_prefusion_input_difference": {
+                "max_abs": 0.0,
+                "max_relative_floor_1e-8": 0.0,
+                "max_error_over_tolerance": 0.0,
+                "allclose": true
+              }
+            },
+            "conv5_conv": {
+              "input_difference": {
+                "max_abs": 1.615285873413086e-05,
+                "max_relative_floor_1e-8": 0.00016076324391178787,
+                "max_error_over_tolerance": 0.49354231357574463,
+                "allclose": true
+              },
+              "output_difference": {
+                "max_abs": 1.0013580322265625e-05,
+                "max_relative_floor_1e-8": 0.005005032755434513,
+                "max_error_over_tolerance": 0.7691193222999573,
+                "allclose": true
+              },
+              "same_prefusion_input_difference": {
+                "max_abs": 0.0,
+                "max_relative_floor_1e-8": 0.0,
+                "max_error_over_tolerance": 0.0,
+                "allclose": true
+              }
+            },
+            "conv5_bn": {
+              "input_difference": {
+                "max_abs": 1.0013580322265625e-05,
+                "max_relative_floor_1e-8": 0.005005032755434513,
+                "max_error_over_tolerance": 0.7691193222999573,
+                "allclose": true
+              },
+              "output_difference": {
+                "max_abs": 1.3560056686401367e-05,
+                "max_relative_floor_1e-8": 0.0020467150025069714,
+                "max_error_over_tolerance": 0.7180255651473999,
+                "allclose": true
+              },
+              "same_prefusion_input_difference": {
+                "max_abs": 0.0,
+                "max_relative_floor_1e-8": 0.0,
+                "max_error_over_tolerance": 0.0,
+                "allclose": true
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "mode": "tf32_disabled",
+      "settings": {
+        "cuda_matmul_allow_tf32": false,
+        "cudnn_allow_tf32": false,
+        "cudnn_enabled": true,
+        "cudnn_benchmark": false,
+        "cudnn_deterministic": false,
+        "cudnn_version": 90701,
+        "float32_matmul_precision": "highest",
+        "deterministic_algorithms": false
+      },
+      "cases": [
+        {
+          "case": "round05_random",
+          "logits_difference": {
+            "max_abs": 1.1920928955078125e-05,
+            "max_relative_floor_1e-8": 2.9878678105887957e-05,
+            "max_error_over_tolerance": 0.19035400450229645,
+            "allclose": true
+          },
+          "layers": {
+            "conv3_conv": {
+              "input_difference": {
+                "max_abs": 9.5367431640625e-07,
+                "max_relative_floor_1e-8": 0.0006695515476167202,
+                "max_error_over_tolerance": 0.055407989770174026,
+                "allclose": true
+              },
+              "output_difference": {
+                "max_abs": 6.556510925292969e-07,
+                "max_relative_floor_1e-8": 0.0003963352064602077,
+                "max_error_over_tolerance": 0.025568079203367233,
+                "allclose": true
+              },
+              "same_prefusion_input_difference": {
+                "max_abs": 0.0,
+                "max_relative_floor_1e-8": 0.0,
+                "max_error_over_tolerance": 0.0,
+                "allclose": true
+              }
+            },
+            "conv3_bn": {
+              "input_difference": {
+                "max_abs": 6.556510925292969e-07,
+                "max_relative_floor_1e-8": 0.0003963352064602077,
+                "max_error_over_tolerance": 0.025568079203367233,
+                "allclose": true
+              },
+              "output_difference": {
+                "max_abs": 1.109205186367035e-06,
+                "max_relative_floor_1e-8": 0.009768190793693066,
+                "max_error_over_tolerance": 0.10583304613828659,
+                "allclose": true
+              },
+              "same_prefusion_input_difference": {
+                "max_abs": 0.0,
+                "max_relative_floor_1e-8": 0.0,
+                "max_error_over_tolerance": 0.0,
+                "allclose": true
+              }
+            },
+            "conv5_conv": {
+              "input_difference": {
+                "max_abs": 1.1920928955078125e-06,
+                "max_relative_floor_1e-8": 0.0001565797720104456,
+                "max_error_over_tolerance": 0.0546264722943306,
+                "allclose": true
+              },
+              "output_difference": {
+                "max_abs": 1.430511474609375e-06,
+                "max_relative_floor_1e-8": 0.0003308856103103608,
+                "max_error_over_tolerance": 0.06802414357662201,
+                "allclose": true
+              },
+              "same_prefusion_input_difference": {
+                "max_abs": 0.0,
+                "max_relative_floor_1e-8": 0.0,
+                "max_error_over_tolerance": 0.0,
+                "allclose": true
+              }
+            },
+            "conv5_bn": {
+              "input_difference": {
+                "max_abs": 1.430511474609375e-06,
+                "max_relative_floor_1e-8": 0.0003308856103103608,
+                "max_error_over_tolerance": 0.06802414357662201,
+                "allclose": true
+              },
+              "output_difference": {
+                "max_abs": 1.430511474609375e-06,
+                "max_relative_floor_1e-8": 0.018160875886678696,
+                "max_error_over_tolerance": 0.05009496957063675,
+                "allclose": true
+              },
+              "same_prefusion_input_difference": {
+                "max_abs": 0.0,
+                "max_relative_floor_1e-8": 0.0,
+                "max_error_over_tolerance": 0.0,
+                "allclose": true
+              }
+            }
+          }
+        },
+        {
+          "case": "round05_five_real",
+          "logits_difference": {
+            "max_abs": 1.33514404296875e-05,
+            "max_relative_floor_1e-8": 3.5311679766891757e-06,
+            "max_error_over_tolerance": 0.03007182665169239,
+            "allclose": true
+          },
+          "layers": {
+            "conv3_conv": {
+              "input_difference": {
+                "max_abs": 9.5367431640625e-07,
+                "max_relative_floor_1e-8": 0.0017600000137463212,
+                "max_error_over_tolerance": 0.04057393968105316,
+                "allclose": true
+              },
+              "output_difference": {
+                "max_abs": 7.152557373046875e-07,
+                "max_relative_floor_1e-8": 0.00028437841683626175,
+                "max_error_over_tolerance": 0.023461012169718742,
+                "allclose": true
+              },
+              "same_prefusion_input_difference": {
+                "max_abs": 0.0,
+                "max_relative_floor_1e-8": 0.0,
+                "max_error_over_tolerance": 0.0,
+                "allclose": true
+              }
+            },
+            "conv3_bn": {
+              "input_difference": {
+                "max_abs": 7.152557373046875e-07,
+                "max_relative_floor_1e-8": 0.00028437841683626175,
+                "max_error_over_tolerance": 0.023461012169718742,
+                "allclose": true
+              },
+              "output_difference": {
+                "max_abs": 9.5367431640625e-07,
+                "max_relative_floor_1e-8": 0.0008681708131916821,
+                "max_error_over_tolerance": 0.04488397017121315,
+                "allclose": true
+              },
+              "same_prefusion_input_difference": {
+                "max_abs": 0.0,
+                "max_relative_floor_1e-8": 0.0,
+                "max_error_over_tolerance": 0.0,
+                "allclose": true
+              }
+            },
+            "conv5_conv": {
+              "input_difference": {
+                "max_abs": 1.1920928955078125e-06,
+                "max_relative_floor_1e-8": 0.007593923714011908,
+                "max_error_over_tolerance": 0.042802225798368454,
+                "allclose": true
+              },
+              "output_difference": {
+                "max_abs": 1.6689300537109375e-06,
+                "max_relative_floor_1e-8": 0.0028770400676876307,
+                "max_error_over_tolerance": 0.05232369899749756,
+                "allclose": true
+              },
+              "same_prefusion_input_difference": {
+                "max_abs": 0.0,
+                "max_relative_floor_1e-8": 0.0,
+                "max_error_over_tolerance": 0.0,
+                "allclose": true
+              }
+            },
+            "conv5_bn": {
+              "input_difference": {
+                "max_abs": 1.6689300537109375e-06,
+                "max_relative_floor_1e-8": 0.0028770400676876307,
+                "max_error_over_tolerance": 0.05232369899749756,
+                "allclose": true
+              },
+              "output_difference": {
+                "max_abs": 1.6689300537109375e-06,
+                "max_relative_floor_1e-8": 0.0021207588724792004,
+                "max_error_over_tolerance": 0.06578792631626129,
+                "allclose": true
+              },
+              "same_prefusion_input_difference": {
+                "max_abs": 0.0,
+                "max_relative_floor_1e-8": 0.0,
+                "max_error_over_tolerance": 0.0,
+                "allclose": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

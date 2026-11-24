@@ -1,0 +1,317 @@
+{
+  "git_head": "55f70d5dc00104f51e88aaa3a383bcdf71a866b0",
+  "command": "& '.\\.venv-ilipar-dw\\Scripts\\python.exe' -B '.\\06_targeted_validation\\source_normal_probe.py'",
+  "python": "3.11.9",
+  "torch": "2.7.1+cu128",
+  "torchvision": "0.22.1+cu128",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "device": "cuda:0",
+  "model_mode": "eval, unfused",
+  "weights_only": true,
+  "strict": true,
+  "transform": "ToTensor; Normalize RGB (0.5,0.5,0.5)/(0.5,0.5,0.5)",
+  "manifest": "06_targeted_validation/sample_manifest.json",
+  "manifest_sha256": "b8fd203c110bf54040d68975dccf519a2d095802e2f79eaf068cbf4d9424c6fc",
+  "total_unique_images": 500,
+  "confidence_interval": "Wilson score, 95%, binomial per source",
+  "models": [
+    {
+      "class": "ParDW_100",
+      "source": "LiPar-main/new/DW_new/DWpar_new.py",
+      "weight": "LiPar-main/new/DW_new/weight_res_seq/ParDWnew_100_epoch15_NS.pth",
+      "weight_sha256": "8895eafa7cb916bf4ab59bcf6764892cba5a76cd8a12882483618ef520861b16",
+      "strict_load": "passed",
+      "groups": [
+        {
+          "group": "main_normal",
+          "n": 100,
+          "true_class": 0,
+          "predicted_class_counts_0_to_4": [
+            100,
+            0,
+            0,
+            0,
+            0
+          ],
+          "normal_prediction_fraction": 1.0,
+          "normal_prediction_wilson_95": [
+            0.9630065017930143,
+            1.0
+          ],
+          "attack_false_positive_fraction": 0.0,
+          "attack_false_positive_wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "attack_class_counts_1_to_4": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": "dos_normal",
+          "n": 100,
+          "true_class": 0,
+          "predicted_class_counts_0_to_4": [
+            23,
+            34,
+            3,
+            15,
+            25
+          ],
+          "normal_prediction_fraction": 0.23,
+          "normal_prediction_wilson_95": [
+            0.15843265880303448,
+            0.3215438302287378
+          ],
+          "attack_false_positive_fraction": 0.77,
+          "attack_false_positive_wilson_95": [
+            0.6784561697712622,
+            0.8415673411969654
+          ],
+          "attack_class_counts_1_to_4": [
+            34,
+            3,
+            15,
+            25
+          ]
+        },
+        {
+          "group": "fuzzy_normal",
+          "n": 100,
+          "true_class": 0,
+          "predicted_class_counts_0_to_4": [
+            17,
+            0,
+            62,
+            4,
+            17
+          ],
+          "normal_prediction_fraction": 0.17,
+          "normal_prediction_wilson_95": [
+            0.10893566114059931,
+            0.25548004767601123
+          ],
+          "attack_false_positive_fraction": 0.83,
+          "attack_false_positive_wilson_95": [
+            0.7445199523239887,
+            0.8910643388594006
+          ],
+          "attack_class_counts_1_to_4": [
+            0,
+            62,
+            4,
+            17
+          ]
+        },
+        {
+          "group": "gear_normal",
+          "n": 100,
+          "true_class": 0,
+          "predicted_class_counts_0_to_4": [
+            10,
+            12,
+            13,
+            49,
+            16
+          ],
+          "normal_prediction_fraction": 0.1,
+          "normal_prediction_wilson_95": [
+            0.0552291370606751,
+            0.17436566150491345
+          ],
+          "attack_false_positive_fraction": 0.9,
+          "attack_false_positive_wilson_95": [
+            0.8256343384950865,
+            0.9447708629393249
+          ],
+          "attack_class_counts_1_to_4": [
+            12,
+            13,
+            49,
+            16
+          ]
+        },
+        {
+          "group": "rpm_normal",
+          "n": 100,
+          "true_class": 0,
+          "predicted_class_counts_0_to_4": [
+            15,
+            3,
+            37,
+            10,
+            35
+          ],
+          "normal_prediction_fraction": 0.15,
+          "normal_prediction_wilson_95": [
+            0.0930598528365663,
+            0.23283559590832364
+          ],
+          "attack_false_positive_fraction": 0.85,
+          "attack_false_positive_wilson_95": [
+            0.7671644040916763,
+            0.9069401471634337
+          ],
+          "attack_class_counts_1_to_4": [
+            3,
+            37,
+            10,
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "class": "ParST_100",
+      "source": "LiPar-main/new/ST_new/STpar_new.py",
+      "weight": "LiPar-main/new/ST_new/weight_res_seq/ParSTnew_100_epoch15.pth",
+      "weight_sha256": "d5be4d1f3802156dfee7de051b0363974230ff977d09f46d9f44c59475acd970",
+      "strict_load": "passed",
+      "groups": [
+        {
+          "group": "main_normal",
+          "n": 100,
+          "true_class": 0,
+          "predicted_class_counts_0_to_4": [
+            100,
+            0,
+            0,
+            0,
+            0
+          ],
+          "normal_prediction_fraction": 1.0,
+          "normal_prediction_wilson_95": [
+            0.9630065017930143,
+            1.0
+          ],
+          "attack_false_positive_fraction": 0.0,
+          "attack_false_positive_wilson_95": [
+            3.469446951953614e-18,
+            0.03699349820698568
+          ],
+          "attack_class_counts_1_to_4": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "group": "dos_normal",
+          "n": 100,
+          "true_class": 0,
+          "predicted_class_counts_0_to_4": [
+            5,
+            60,
+            5,
+            14,
+            16
+          ],
+          "normal_prediction_fraction": 0.05,
+          "normal_prediction_wilson_95": [
+            0.02154367915436796,
+            0.11175046923191913
+          ],
+          "attack_false_positive_fraction": 0.95,
+          "attack_false_positive_wilson_95": [
+            0.8882495307680808,
+            0.9784563208456319
+          ],
+          "attack_class_counts_1_to_4": [
+            60,
+            5,
+            14,
+            16
+          ]
+        },
+        {
+          "group": "fuzzy_normal",
+          "n": 100,
+          "true_class": 0,
+          "predicted_class_counts_0_to_4": [
+            7,
+            0,
+            87,
+            3,
+            3
+          ],
+          "normal_prediction_fraction": 0.07,
+          "normal_prediction_wilson_95": [
+            0.03431926106727268,
+            0.137495147390735
+          ],
+          "attack_false_positive_fraction": 0.93,
+          "attack_false_positive_wilson_95": [
+            0.8625048526092651,
+            0.9656807389327273
+          ],
+          "attack_class_counts_1_to_4": [
+            0,
+            87,
+            3,
+            3
+          ]
+        },
+        {
+          "group": "gear_normal",
+          "n": 100,
+          "true_class": 0,
+          "predicted_class_counts_0_to_4": [
+            4,
+            10,
+            7,
+            65,
+            14
+          ],
+          "normal_prediction_fraction": 0.04,
+          "normal_prediction_wilson_95": [
+            0.01566330399154762,
+            0.0983707143588792
+          ],
+          "attack_false_positive_fraction": 0.96,
+          "attack_false_positive_wilson_95": [
+            0.9016292856411208,
+            0.9843366960084523
+          ],
+          "attack_class_counts_1_to_4": [
+            10,
+            7,
+            65,
+            14
+          ]
+        },
+        {
+          "group": "rpm_normal",
+          "n": 100,
+          "true_class": 0,
+          "predicted_class_counts_0_to_4": [
+            9,
+            3,
+            33,
+            12,
+            43
+          ],
+          "normal_prediction_fraction": 0.09,
+          "normal_prediction_wilson_95": [
+            0.04807254000256516,
+            0.1622621285271631
+          ],
+          "attack_false_positive_fraction": 0.91,
+          "attack_false_positive_wilson_95": [
+            0.837737871472837,
+            0.9519274599974348
+          ],
+          "attack_class_counts_1_to_4": [
+            3,
+            33,
+            12,
+            43
+          ]
+        }
+      ]
+    }
+  ]
+}

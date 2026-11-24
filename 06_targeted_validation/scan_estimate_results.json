@@ -1,0 +1,103 @@
+{
+  "git_head": "55f70d5dc00104f51e88aaa3a383bcdf71a866b0",
+  "command": "& '.\\.venv-ilipar-dw\\Scripts\\python.exe' -B '.\\06_targeted_validation\\provenance_scan_estimator.py'",
+  "method": "csv.reader over at most the first 50,000 binary lines of each file; no full scan, no hashing or output manifest",
+  "row_limit_per_file": 50000,
+  "files": [
+    {
+      "kind": "raw",
+      "path": "LiPar-main/OriginalDataset/normal.csv",
+      "full_bytes": 64439516,
+      "sample_rows": 50000,
+      "sample_bytes": 3196214,
+      "sample_seconds": 0.06857319991104305,
+      "projected_full_read_parse_seconds": 1.382518133278578
+    },
+    {
+      "kind": "raw",
+      "path": "LiPar-main/OriginalDataset/DoS_Attack_dataset.csv",
+      "full_bytes": 190058708,
+      "sample_rows": 50000,
+      "sample_bytes": 2593106,
+      "sample_seconds": 0.05993360001593828,
+      "projected_full_read_parse_seconds": 4.392763961372196
+    },
+    {
+      "kind": "raw",
+      "path": "LiPar-main/OriginalDataset/Fuzzy_Attack_dataset.csv",
+      "full_bytes": 198520767,
+      "sample_rows": 50000,
+      "sample_bytes": 2571596,
+      "sample_seconds": 0.06087879999540746,
+      "projected_full_read_parse_seconds": 4.69969080257081
+    },
+    {
+      "kind": "raw",
+      "path": "LiPar-main/OriginalDataset/Spoofing_the_drive_gear_dataset.csv",
+      "full_bytes": 230320414,
+      "sample_rows": 50000,
+      "sample_bytes": 2592278,
+      "sample_seconds": 0.057531199883669615,
+      "projected_full_read_parse_seconds": 5.111569737166899
+    },
+    {
+      "kind": "raw",
+      "path": "LiPar-main/OriginalDataset/Spoofing_the_RPM_gauge_dataset.csv",
+      "full_bytes": 239581936,
+      "sample_rows": 50000,
+      "sample_bytes": 2592368,
+      "sample_seconds": 0.06004080013372004,
+      "projected_full_read_parse_seconds": 5.548861556316737
+    },
+    {
+      "kind": "processed",
+      "path": "LiPar-main/DataProcessing/PreprocessedData/normal_dataset.csv",
+      "full_bytes": 39375404,
+      "sample_rows": 50000,
+      "sample_bytes": 1984411,
+      "sample_seconds": 0.05818139994516969,
+      "projected_full_read_parse_seconds": 1.1544564750581578
+    },
+    {
+      "kind": "processed",
+      "path": "LiPar-main/DataProcessing/PreprocessedData/DoS_dataset.csv",
+      "full_bytes": 97088740,
+      "sample_rows": 50000,
+      "sample_bytes": 1298305,
+      "sample_seconds": 0.052929700119420886,
+      "projected_full_read_parse_seconds": 3.9581438053249607
+    },
+    {
+      "kind": "processed",
+      "path": "LiPar-main/DataProcessing/PreprocessedData/Fuzzy_dataset.csv",
+      "full_bytes": 109901218,
+      "sample_rows": 50000,
+      "sample_bytes": 1430904,
+      "sample_seconds": 0.055101499892771244,
+      "projected_full_read_parse_seconds": 4.232095201245107
+    },
+    {
+      "kind": "processed",
+      "path": "LiPar-main/DataProcessing/PreprocessedData/Gear_dataset.csv",
+      "full_bytes": 123428032,
+      "sample_rows": 50000,
+      "sample_bytes": 1391923,
+      "sample_seconds": 0.05539260013028979,
+      "projected_full_read_parse_seconds": 4.911909366713973
+    },
+    {
+      "kind": "processed",
+      "path": "LiPar-main/DataProcessing/PreprocessedData/RPM_dataset.csv",
+      "full_bytes": 129987880,
+      "sample_rows": 50000,
+      "sample_bytes": 1413874,
+      "sample_seconds": 0.054006399819627404,
+      "projected_full_read_parse_seconds": 4.965207238400132
+    }
+  ],
+  "total_full_bytes": 1422702615,
+  "total_sample_bytes": 21064979,
+  "total_sample_rows": 500000,
+  "sum_projected_full_read_parse_seconds": 40.35721627744755,
+  "caution": "Short-prefix cached read only; full scan, timestamp joins, SHA256, directory checks and manifest writes may take much longer."
+}
