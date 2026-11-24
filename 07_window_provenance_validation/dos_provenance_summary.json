@@ -1,0 +1,116 @@
+{
+  "git_head": "933c5db5faee9d3725a1eb00e235bcbe59dab38f",
+  "command": "& '.\\.venv-ilipar-dw\\Scripts\\python.exe' -B '.\\07_window_provenance_validation\\provenance_stream.py' --source dos",
+  "source_id": "dos",
+  "raw_csv": "LiPar-main/OriginalDataset/DoS_Attack_dataset.csv",
+  "raw_csv_absolute": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\LiPar-main\\OriginalDataset\\DoS_Attack_dataset.csv",
+  "processed_csv": "LiPar-main/DataProcessing/PreprocessedData/DoS_dataset.csv",
+  "processed_csv_absolute": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\LiPar-main\\DataProcessing\\PreprocessedData\\DoS_dataset.csv",
+  "manifest": "07_window_provenance_validation/outputs/dos_windows.tsv",
+  "sample_numeric": "07_window_provenance_validation/outputs/dos_sample_numeric.jsonl",
+  "status": "passed",
+  "critical_findings": [],
+  "counts": {
+    "raw_rows": 3665771,
+    "processed_rows": 3665771,
+    "complete_windows": 135769,
+    "attack_windows": 40207,
+    "normal_windows": 95562,
+    "remainder_rows": 8,
+    "selected_matched": 100,
+    "missing_png": 0,
+    "label_mismatch_rows": 0,
+    "feature_mismatch_rows": 0,
+    "timestamp_invalid": 0,
+    "timestamp_backward": 0,
+    "timestamp_duplicate": 0,
+    "timestamp_gap_gt_1s": 1,
+    "pseudoheader_rows": 0,
+    "ragged_raw_rows_padded": 31188
+  },
+  "directory_ranges": {
+    "attack": [
+      {
+        "split": "train",
+        "directory": "LiPar-main/DataProcessing/data_sequential_img/train/1",
+        "count": 28145,
+        "min_index": 1,
+        "max_index": 28145,
+        "contiguous": true,
+        "nonnumeric_files": 0
+      },
+      {
+        "split": "val",
+        "directory": "LiPar-main/DataProcessing/data_sequential_img/val/1",
+        "count": 8042,
+        "min_index": 28146,
+        "max_index": 36187,
+        "contiguous": true,
+        "nonnumeric_files": 0
+      },
+      {
+        "split": "test",
+        "directory": "LiPar-main/DataProcessing/data_sequential_img/test/1",
+        "count": 4020,
+        "min_index": 36188,
+        "max_index": 40207,
+        "contiguous": true,
+        "nonnumeric_files": 0
+      }
+    ],
+    "source_normal": [
+      {
+        "split": "train",
+        "directory": "LiPar-main/DataProcessing/data_sequential_img/0_train/0_1",
+        "count": 66894,
+        "min_index": 1,
+        "max_index": 66894,
+        "contiguous": true,
+        "nonnumeric_files": 0
+      },
+      {
+        "split": "val",
+        "directory": "LiPar-main/DataProcessing/data_sequential_img/0_val/0_1",
+        "count": 19112,
+        "min_index": 66895,
+        "max_index": 86006,
+        "contiguous": true,
+        "nonnumeric_files": 0
+      },
+      {
+        "split": "test",
+        "directory": "LiPar-main/DataProcessing/data_sequential_img/0_test/0_1",
+        "count": 9556,
+        "min_index": 86007,
+        "max_index": 95562,
+        "contiguous": true,
+        "nonnumeric_files": 0
+      }
+    ]
+  },
+  "timestamp_min_valid": 1478198376.389427,
+  "timestamp_max_valid": 1478201209.058944,
+  "max_positive_timestamp_gap_s": 22.358267068862915,
+  "elapsed_seconds": 36.03877139999531,
+  "rss_end_bytes": 22323200,
+  "peak_working_set_bytes": 24444928,
+  "manifest_bytes": 30366876,
+  "sample_numeric_bytes": 171942,
+  "free_bytes_after": 168704155648,
+  "expected": {
+    "complete_windows": 135769,
+    "attack_windows": 40207,
+    "normal_windows": 95562
+  },
+  "anomaly_counts": {
+    "ragged_raw_row_padded": 31188,
+    "gap_gt_1s": 1
+  },
+  "sha256": {
+    "raw_csv": "09bf3136647b1d846d13c374f26208f06ffeba18369093fc57c8076fc56b795e",
+    "processed_csv": "406d8c85871a523c194e466c61abb901ef57d33d19678111ab802e31f1313ac3",
+    "manifest": "b8c2e22eb9e2dc04cb8523195faf3cc8bff1dcd0059a7b5d25697d6b6c1f3a54",
+    "sample_numeric": "c424951ce9de2ce757843e92f447dedca1d94cf374c4254c6f9f3d7518e90897"
+  },
+  "elapsed_including_hash_seconds": 36.24890729994513
+}

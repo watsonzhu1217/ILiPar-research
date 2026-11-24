@@ -1,0 +1,17 @@
+{
+  "source_id": "dos",
+  "status": "failed",
+  "anomalies": {
+    "short_row": {
+      "count": 1,
+      "first_examples": [
+        {
+          "raw_line": 37,
+          "processed_line": 38,
+          "raw_fields": 6,
+          "processed_fields": 10
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+    "source_id":  "normal",
+    "status":  "passed",
+    "anomalies":  {
+                      "normal_pseudoheader":  {
+                                                  "count":  1,
+                                                  "first_examples":  [
+                                                                         {
+                                                                             "raw_line":  1
+                                                                         }
+                                                                     ]
+                                              }
+                  }
+}

@@ -1,0 +1,100 @@
+{
+    "source_id":  "dos",
+    "status":  "passed",
+    "anomalies":  {
+                      "ragged_raw_row_padded":  {
+                                                    "count":  31188,
+                                                    "first_examples":  [
+                                                                           {
+                                                                               "raw_line":  37,
+                                                                               "original_fields":  6
+                                                                           },
+                                                                           {
+                                                                               "raw_line":  136,
+                                                                               "original_fields":  6
+                                                                           },
+                                                                           {
+                                                                               "raw_line":  228,
+                                                                               "original_fields":  6
+                                                                           },
+                                                                           {
+                                                                               "raw_line":  321,
+                                                                               "original_fields":  6
+                                                                           },
+                                                                           {
+                                                                               "raw_line":  413,
+                                                                               "original_fields":  6
+                                                                           },
+                                                                           {
+                                                                               "raw_line":  506,
+                                                                               "original_fields":  6
+                                                                           },
+                                                                           {
+                                                                               "raw_line":  598,
+                                                                               "original_fields":  6
+                                                                           },
+                                                                           {
+                                                                               "raw_line":  691,
+                                                                               "original_fields":  6
+                                                                           },
+                                                                           {
+                                                                               "raw_line":  783,
+                                                                               "original_fields":  6
+                                                                           },
+                                                                           {
+                                                                               "raw_line":  876,
+                                                                               "original_fields":  6
+                                                                           },
+                                                                           {
+                                                                               "raw_line":  968,
+                                                                               "original_fields":  6
+                                                                           },
+                                                                           {
+                                                                               "raw_line":  1061,
+                                                                               "original_fields":  6
+                                                                           },
+                                                                           {
+                                                                               "raw_line":  1155,
+                                                                               "original_fields":  6
+                                                                           },
+                                                                           {
+                                                                               "raw_line":  1248,
+                                                                               "original_fields":  6
+                                                                           },
+                                                                           {
+                                                                               "raw_line":  1340,
+                                                                               "original_fields":  6
+                                                                           },
+                                                                           {
+                                                                               "raw_line":  1433,
+                                                                               "original_fields":  6
+                                                                           },
+                                                                           {
+                                                                               "raw_line":  1559,
+                                                                               "original_fields":  6
+                                                                           },
+                                                                           {
+                                                                               "raw_line":  1932,
+                                                                               "original_fields":  6
+                                                                           },
+                                                                           {
+                                                                               "raw_line":  2167,
+                                                                               "original_fields":  6
+                                                                           },
+                                                                           {
+                                                                               "raw_line":  2360,
+                                                                               "original_fields":  6
+                                                                           }
+                                                                       ]
+                                                },
+                      "gap_gt_1s":  {
+                                        "count":  1,
+                                        "first_examples":  [
+                                                               {
+                                                                   "raw_line":  2774704,
+                                                                   "delta_s":  22.358267068862915
+                                                               }
+                                                           ]
+                                    }
+                  }
+}

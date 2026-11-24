@@ -1,0 +1,64 @@
+{
+  "git_head": "933c5db5faee9d3725a1eb00e235bcbe59dab38f",
+  "command": "& '.\\.venv-ilipar-dw\\Scripts\\python.exe' -B '.\\07_window_provenance_validation\\phase_boundary_probe.py'",
+  "threshold_seconds": 1,
+  "interpretation_limit": "A large gap and an all-R tail are temporal structure, not proof of independent acquisition session or cause of model errors.",
+  "sources": [
+    {
+      "source": "dos",
+      "gap_raw_line": 2774704,
+      "gap_global_window": 102767,
+      "gap_seconds": 22.358267068862915,
+      "first_attack_window": 55,
+      "last_attack_window": 99100,
+      "attack_window_count": 40207,
+      "attack_windows_at_or_after_gap": 0,
+      "selected_min_global_window": 126214,
+      "selected_max_global_window": 135769,
+      "selected_all_after_last_T": true,
+      "selected_all_after_gap": true
+    },
+    {
+      "source": "fuzzy",
+      "gap_raw_line": 2947793,
+      "gap_global_window": 109178,
+      "gap_seconds": 2539.4823081493378,
+      "first_attack_window": 59,
+      "last_attack_window": 108527,
+      "attack_window_count": 47769,
+      "attack_windows_at_or_after_gap": 0,
+      "selected_min_global_window": 132740,
+      "selected_max_global_window": 142180,
+      "selected_all_after_last_T": true,
+      "selected_all_after_gap": true
+    },
+    {
+      "source": "gear",
+      "gap_raw_line": 3552075,
+      "gap_global_window": 131559,
+      "gap_seconds": 5588.125844955444,
+      "first_attack_window": 80,
+      "last_attack_window": 130699,
+      "attack_window_count": 70090,
+      "attack_windows_at_or_after_gap": 0,
+      "selected_min_global_window": 155114,
+      "selected_max_global_window": 164560,
+      "selected_all_after_last_T": true,
+      "selected_all_after_gap": true
+    },
+    {
+      "source": "rpm",
+      "gap_raw_line": 3730635,
+      "gap_global_window": 138172,
+      "gap_seconds": 7744.934786081314,
+      "first_attack_window": 64,
+      "last_attack_window": 137434,
+      "attack_window_count": 76637,
+      "attack_windows_at_or_after_gap": 0,
+      "selected_min_global_window": 161722,
+      "selected_max_global_window": 171174,
+      "selected_all_after_last_T": true,
+      "selected_all_after_gap": true
+    }
+  ]
+}
