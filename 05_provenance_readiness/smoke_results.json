@@ -1,0 +1,288 @@
+{
+  "git_head": "15a35b9944cc11ed698324566dcc13b9481a8dac",
+  "command": "& '.\\.venv-ilipar-dw\\Scripts\\python.exe' -B '.\\05_provenance_readiness\\improved_model_probe.py'",
+  "python": "3.11.9",
+  "torch": "2.7.1+cu128",
+  "torchvision": "0.22.1+cu128",
+  "cuda_runtime": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "device": "cuda:0",
+  "seed": 20261125,
+  "tolerance": {
+    "rtol": 0.0001,
+    "atol": 1e-05
+  },
+  "random_shape": [
+    2,
+    3,
+    9,
+    9
+  ],
+  "real_shape": [
+    5,
+    3,
+    9,
+    9
+  ],
+  "real_image_paths": [
+    "LiPar-main/DataProcessing/data_sequential_img/test/0/32963.png",
+    "LiPar-main/DataProcessing/data_sequential_img/test/1/36188.png",
+    "LiPar-main/DataProcessing/data_sequential_img/test/2/42994.png",
+    "LiPar-main/DataProcessing/data_sequential_img/test/3/63082.png",
+    "LiPar-main/DataProcessing/data_sequential_img/test/4/68975.png"
+  ],
+  "models": [
+    {
+      "class": "ParDW_100",
+      "source": "LiPar-main/new/DW_new/DWpar_new.py",
+      "weight": "LiPar-main/new/DW_new/weight_res_seq/ParDWnew_100_epoch15_NS.pth",
+      "weight_exists": true,
+      "weight_bytes": 9780825,
+      "weight_sha256": "8895eafa7cb916bf4ab59bcf6764892cba5a76cd8a12882483618ef520861b16",
+      "checkpoint_type": "OrderedDict",
+      "state_keys": 116,
+      "strict_load": {
+        "missing_keys": [],
+        "unexpected_keys": []
+      },
+      "params_before": 2430117,
+      "cbr_before": 6,
+      "random_output_shape": [
+        2,
+        5
+      ],
+      "real_output_shape": [
+        5,
+        5
+      ],
+      "random_finite": true,
+      "real_finite": true,
+      "logit_device": "cuda:0",
+      "params_after": 2427045,
+      "cbr_deploy_after": 6,
+      "random_comparison": {
+        "max_abs": 5.960464477539063e-08,
+        "max_rel_floor_1e-8": 5.157982059245114e-07,
+        "max_error_over_tolerance": 0.002765131648629904,
+        "allclose_rtol_1e-4_atol_1e-5": true
+      },
+      "real_comparison": {
+        "max_abs": 0.00019788742065429688,
+        "max_rel_floor_1e-8": 4.101124795852229e-05,
+        "max_error_over_tolerance": 0.40178564190864563,
+        "allclose_rtol_1e-4_atol_1e-5": true
+      },
+      "status": "passed"
+    },
+    {
+      "class": "ParDW_075",
+      "source": "LiPar-main/new/DW_new/DWpar_new.py",
+      "weight": "LiPar-main/new/DW_new/weight_res_seq/ParDWnew_075_epoch15_NS.pth",
+      "weight_exists": true,
+      "weight_bytes": 5534041,
+      "weight_sha256": "cae8e1ca8d94d578283589ad9b3cdc872d30e53fec1b52c7ca8b047bd8812fd3",
+      "checkpoint_type": "OrderedDict",
+      "state_keys": 116,
+      "strict_load": {
+        "missing_keys": [],
+        "unexpected_keys": []
+      },
+      "params_before": 1370045,
+      "cbr_before": 6,
+      "random_output_shape": [
+        2,
+        5
+      ],
+      "real_output_shape": [
+        5,
+        5
+      ],
+      "random_finite": true,
+      "real_finite": true,
+      "logit_device": "cuda:0",
+      "params_after": 1367741,
+      "cbr_deploy_after": 6,
+      "random_comparison": {
+        "max_abs": 2.86102294921875e-05,
+        "max_rel_floor_1e-8": 2.1415464289020747e-05,
+        "max_error_over_tolerance": 0.19650407135486603,
+        "allclose_rtol_1e-4_atol_1e-5": true
+      },
+      "real_comparison": {
+        "max_abs": 7.462501525878906e-05,
+        "max_rel_floor_1e-8": 5.058075475972146e-05,
+        "max_error_over_tolerance": 0.4737001955509186,
+        "allclose_rtol_1e-4_atol_1e-5": true
+      },
+      "status": "passed"
+    },
+    {
+      "class": "ParDW_050",
+      "source": "LiPar-main/new/DW_new/DWpar_new.py",
+      "weight": "LiPar-main/new/DW_new/weight_res_seq/ParDWnew_050_epoch15_NS.pth",
+      "weight_exists": true,
+      "weight_bytes": 2495705,
+      "weight_sha256": "faf5d33c52f4c05c5e7264d5cd17f5858bd323ea908c2810de66037e5ae5e1f0",
+      "checkpoint_type": "OrderedDict",
+      "state_keys": 116,
+      "strict_load": {
+        "missing_keys": [],
+        "unexpected_keys": []
+      },
+      "params_before": 611669,
+      "cbr_before": 6,
+      "random_output_shape": [
+        2,
+        5
+      ],
+      "real_output_shape": [
+        5,
+        5
+      ],
+      "random_finite": true,
+      "real_finite": true,
+      "logit_device": "cuda:0",
+      "params_after": 610133,
+      "cbr_deploy_after": 6,
+      "random_comparison": {
+        "max_abs": 0.0,
+        "max_rel_floor_1e-8": 0.0,
+        "max_error_over_tolerance": 0.0,
+        "allclose_rtol_1e-4_atol_1e-5": true
+      },
+      "real_comparison": {
+        "max_abs": 4.76837158203125e-07,
+        "max_rel_floor_1e-8": 2.8677570185209333e-07,
+        "max_error_over_tolerance": 0.002654867945238948,
+        "allclose_rtol_1e-4_atol_1e-5": true
+      },
+      "status": "passed"
+    },
+    {
+      "class": "ParST_100",
+      "source": "LiPar-main/new/ST_new/STpar_new.py",
+      "weight": "LiPar-main/new/ST_new/weight_res_seq/ParSTnew_100_epoch15.pth",
+      "weight_exists": true,
+      "weight_bytes": 1552517,
+      "weight_sha256": "d5be4d1f3802156dfee7de051b0363974230ff977d09f46d9f44c59475acd970",
+      "checkpoint_type": "OrderedDict",
+      "state_keys": 126,
+      "strict_load": {
+        "missing_keys": [],
+        "unexpected_keys": []
+      },
+      "params_before": 373226,
+      "cbr_before": 6,
+      "random_output_shape": [
+        2,
+        5
+      ],
+      "real_output_shape": [
+        5,
+        5
+      ],
+      "random_finite": true,
+      "real_finite": true,
+      "logit_device": "cuda:0",
+      "params_after": 370154,
+      "cbr_deploy_after": 6,
+      "random_comparison": {
+        "max_abs": 0.00017976760864257812,
+        "max_rel_floor_1e-8": 0.0005816352204419672,
+        "max_error_over_tolerance": 3.7109742164611816,
+        "allclose_rtol_1e-4_atol_1e-5": false
+      },
+      "real_comparison": {
+        "max_abs": 0.00013065338134765625,
+        "max_rel_floor_1e-8": 6.424014281947166e-05,
+        "max_error_over_tolerance": 0.6122958064079285,
+        "allclose_rtol_1e-4_atol_1e-5": true
+      },
+      "status": "equivalence_failed"
+    },
+    {
+      "class": "ParST_075",
+      "source": "LiPar-main/new/ST_new/STpar_new.py",
+      "weight": "LiPar-main/new/ST_new/weight_res_seq/ParSTnew_075_epoch15.pth",
+      "weight_exists": true,
+      "weight_bytes": 1144261,
+      "weight_sha256": "6eb4ad2959c1e965f713e2254bf068f2d439fd16793b2221cb9e8ef8daeb90ee",
+      "checkpoint_type": "OrderedDict",
+      "state_keys": 126,
+      "strict_load": {
+        "missing_keys": [],
+        "unexpected_keys": []
+      },
+      "params_before": 272514,
+      "cbr_before": 6,
+      "random_output_shape": [
+        2,
+        5
+      ],
+      "real_output_shape": [
+        5,
+        5
+      ],
+      "random_finite": true,
+      "real_finite": true,
+      "logit_device": "cuda:0",
+      "params_after": 270210,
+      "cbr_deploy_after": 6,
+      "random_comparison": {
+        "max_abs": 4.76837158203125e-07,
+        "max_rel_floor_1e-8": 1.968150655784484e-07,
+        "max_error_over_tolerance": 0.0016892539570108056,
+        "allclose_rtol_1e-4_atol_1e-5": true
+      },
+      "real_comparison": {
+        "max_abs": 1.52587890625e-05,
+        "max_rel_floor_1e-8": 3.41732993547339e-06,
+        "max_error_over_tolerance": 0.03340112417936325,
+        "allclose_rtol_1e-4_atol_1e-5": true
+      },
+      "status": "passed"
+    },
+    {
+      "class": "ParST_050",
+      "source": "LiPar-main/new/ST_new/STpar_new.py",
+      "weight": "LiPar-main/new/ST_new/weight_res_seq/ParSTnew_050_epoch15.pth",
+      "weight_exists": true,
+      "weight_bytes": 764677,
+      "weight_sha256": "07fe548fcfd08f47f1e8953c7976dfd03cdd666be41587e195803046c7e03438",
+      "checkpoint_type": "OrderedDict",
+      "state_keys": 126,
+      "strict_load": {
+        "missing_keys": [],
+        "unexpected_keys": []
+      },
+      "params_before": 178586,
+      "cbr_before": 6,
+      "random_output_shape": [
+        2,
+        5
+      ],
+      "real_output_shape": [
+        5,
+        5
+      ],
+      "random_finite": true,
+      "real_finite": true,
+      "logit_device": "cuda:0",
+      "params_after": 177050,
+      "cbr_deploy_after": 6,
+      "random_comparison": {
+        "max_abs": 1.4781951904296875e-05,
+        "max_rel_floor_1e-8": 1.081502705346793e-05,
+        "max_error_over_tolerance": 0.1007770523428917,
+        "allclose_rtol_1e-4_atol_1e-5": true
+      },
+      "real_comparison": {
+        "max_abs": 1.1444091796875e-05,
+        "max_rel_floor_1e-8": 4.493069354793988e-05,
+        "max_error_over_tolerance": 0.043108705431222916,
+        "allclose_rtol_1e-4_atol_1e-5": true
+      },
+      "status": "passed"
+    }
+  ]
+}
