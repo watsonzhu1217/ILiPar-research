@@ -1,0 +1,26 @@
+{
+  "git_head": "499c2fec0fb2b818d488e5a63f7a53275cdf90f6",
+  "command": "& '.\\.venv-ilipar-dw\\Scripts\\python.exe' -B '.\\08_shared_tail_investigation\\tail_label_summary.py'",
+  "scope": "DoS suffix only; four-source raw and processed byte identity proved by tail_identity_results.json",
+  "raw_tail": {
+    "rows": 891068,
+    "label_counts": {
+      "R": 891068
+    },
+    "first_timestamp_if_raw": "1478200727.419470",
+    "last_timestamp_if_raw": "1478201209.058944",
+    "first_field_count": 12,
+    "last_field_count": 12
+  },
+  "processed_tail": {
+    "rows": 891068,
+    "label_counts": {
+      "R": 891068
+    },
+    "first_timestamp_if_raw": null,
+    "last_timestamp_if_raw": null,
+    "first_field_count": 10,
+    "last_field_count": 10
+  },
+  "all_processed_rows_R": true
+}
