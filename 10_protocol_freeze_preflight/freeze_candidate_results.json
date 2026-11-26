@@ -1,0 +1,254 @@
+{
+  "git_head": "6f17bfe835514ad7393f96e3083eaa4f1c796eda",
+  "rule": "Start with per-source 60/80 percentile complete-window cuts. If cut is within a maximal contiguous T-window run, snap to nearest run edge; ties choose earlier edge. Exclude at least 100 windows each side plus every window within 7 seconds on either side of boundary midpoint. Keep old 27-row anchor; exclude normal window 1 pseudoheader. Shared tail excluded.",
+  "seconds_each_side": 7.0,
+  "windows_each_side": 100,
+  "sources": {
+    "normal": {
+      "original_cuts": [
+        21974,
+        29299
+      ],
+      "episode_snapped_cuts": [
+        21974,
+        29299
+      ],
+      "boundary_midpoint_timestamps": [
+        1479121738.6971736,
+        1479121839.9858446
+      ],
+      "actual_kept_gap_seconds": [
+        14.025264024734497,
+        14.019990921020508
+      ],
+      "attack_episode_cut_after_snap": [
+        false,
+        false
+      ],
+      "counts": {
+        "train": {
+          "normal": 21466
+        },
+        "val": {
+          "normal": 6311
+        },
+        "test": {
+          "normal": 6818
+        },
+        "embargo": {
+          "normal": 2028
+        },
+        "quality_reject": {
+          "normal": 1
+        }
+      },
+      "eligible_windows": 36624,
+      "count_conserved": true
+    },
+    "dos": {
+      "original_cuts": [
+        61659,
+        82212
+      ],
+      "episode_snapped_cuts": [
+        61677,
+        82212
+      ],
+      "boundary_midpoint_timestamps": [
+        1478199785.6757216,
+        1478200263.472633
+      ],
+      "actual_kept_gap_seconds": [
+        14.019848108291626,
+        14.005402088165283
+      ],
+      "attack_episode_cut_after_snap": [
+        false,
+        false
+      ],
+      "counts": {
+        "train": {
+          "normal": 36104,
+          "dos": 25303
+        },
+        "val": {
+          "dos": 7575,
+          "normal": 12371
+        },
+        "test": {
+          "normal": 13388,
+          "dos": 6870
+        },
+        "embargo": {
+          "normal": 696,
+          "dos": 459
+        },
+        "quality_reject": {}
+      },
+      "eligible_windows": 102766,
+      "count_conserved": true
+    },
+    "fuzzy": {
+      "original_cuts": [
+        65506,
+        87341
+      ],
+      "episode_snapped_cuts": [
+        65506,
+        87412
+      ],
+      "boundary_midpoint_timestamps": [
+        1478197022.7038546,
+        1478197626.996389
+      ],
+      "actual_kept_gap_seconds": [
+        14.135285139083862,
+        14.033661127090454
+      ],
+      "attack_episode_cut_after_snap": [
+        false,
+        false
+      ],
+      "counts": {
+        "train": {
+          "normal": 32752,
+          "fuzzy": 32550
+        },
+        "val": {
+          "fuzzy": 6929,
+          "normal": 14413
+        },
+        "test": {
+          "fuzzy": 7849,
+          "normal": 13624
+        },
+        "embargo": {
+          "normal": 619,
+          "fuzzy": 441
+        },
+        "quality_reject": {}
+      },
+      "eligible_windows": 109177,
+      "count_conserved": true
+    },
+    "gear": {
+      "original_cuts": [
+        78934,
+        105246
+      ],
+      "episode_snapped_cuts": [
+        78973,
+        105331
+      ],
+      "boundary_midpoint_timestamps": [
+        1478194370.3346596,
+        1478194757.441408
+      ],
+      "actual_kept_gap_seconds": [
+        14.009777069091797,
+        14.02703309059143
+      ],
+      "attack_episode_cut_after_snap": [
+        false,
+        false
+      ],
+      "counts": {
+        "train": {
+          "normal": 36656,
+          "gear": 41765
+        },
+        "val": {
+          "normal": 11672,
+          "gear": 13658
+        },
+        "test": {
+          "normal": 12255,
+          "gear": 13465
+        },
+        "embargo": {
+          "gear": 1202,
+          "normal": 885
+        },
+        "quality_reject": {}
+      },
+      "eligible_windows": 131558,
+      "count_conserved": true
+    },
+    "rpm": {
+      "original_cuts": [
+        82902,
+        110536
+      ],
+      "episode_snapped_cuts": [
+        82903,
+        110493
+      ],
+      "boundary_midpoint_timestamps": [
+        1478192231.5044703,
+        1478192604.2291055
+      ],
+      "actual_kept_gap_seconds": [
+        14.00297999382019,
+        14.012921810150146
+      ],
+      "attack_episode_cut_after_snap": [
+        false,
+        false
+      ],
+      "counts": {
+        "train": {
+          "normal": 37323,
+          "rpm": 45076
+        },
+        "val": {
+          "normal": 11343,
+          "rpm": 15194
+        },
+        "test": {
+          "rpm": 15117,
+          "normal": 11988
+        },
+        "embargo": {
+          "rpm": 1250,
+          "normal": 880
+        },
+        "quality_reject": {}
+      },
+      "eligible_windows": 138171,
+      "count_conserved": true
+    }
+  },
+  "total_counts": {
+    "train": {
+      "normal": 164301,
+      "dos": 25303,
+      "fuzzy": 32550,
+      "gear": 41765,
+      "rpm": 45076
+    },
+    "val": {
+      "normal": 56110,
+      "dos": 7575,
+      "fuzzy": 6929,
+      "gear": 13658,
+      "rpm": 15194
+    },
+    "test": {
+      "normal": 58073,
+      "dos": 6870,
+      "fuzzy": 7849,
+      "gear": 13465,
+      "rpm": 15117
+    },
+    "embargo": {
+      "normal": 5108,
+      "dos": 459,
+      "fuzzy": 441,
+      "gear": 1202,
+      "rpm": 1250
+    },
+    "quality_reject": {
+      "normal": 1
+    }
+  }
+}

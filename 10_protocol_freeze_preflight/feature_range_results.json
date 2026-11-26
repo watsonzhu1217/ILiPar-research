@@ -1,0 +1,60 @@
+{
+  "git_head": "6f17bfe835514ad7393f96e3083eaa4f1c796eda",
+  "sources": {
+    "normal": {
+      "raw_csv": "LiPar-main/OriginalDataset/normal.csv",
+      "min_can_id": 2,
+      "max_can_id": 1680,
+      "max_can_id_hex": "0x690",
+      "count": {
+        "fits_11bit": 988871
+      },
+      "parse_errors": 0,
+      "frame_type_ide_flag_available": false
+    },
+    "dos": {
+      "raw_csv": "LiPar-main/OriginalDataset/DoS_Attack_dataset.csv",
+      "min_can_id": 0,
+      "max_can_id": 1680,
+      "max_can_id_hex": "0x690",
+      "count": {
+        "fits_11bit": 3665771
+      },
+      "parse_errors": 0,
+      "frame_type_ide_flag_available": false
+    },
+    "fuzzy": {
+      "raw_csv": "LiPar-main/OriginalDataset/Fuzzy_Attack_dataset.csv",
+      "min_can_id": 0,
+      "max_can_id": 2047,
+      "max_can_id_hex": "0x7ff",
+      "count": {
+        "fits_11bit": 3838860
+      },
+      "parse_errors": 0,
+      "frame_type_ide_flag_available": false
+    },
+    "gear": {
+      "raw_csv": "LiPar-main/OriginalDataset/Spoofing_the_drive_gear_dataset.csv",
+      "min_can_id": 2,
+      "max_can_id": 1680,
+      "max_can_id_hex": "0x690",
+      "count": {
+        "fits_11bit": 4443142
+      },
+      "parse_errors": 0,
+      "frame_type_ide_flag_available": false
+    },
+    "rpm": {
+      "raw_csv": "LiPar-main/OriginalDataset/Spoofing_the_RPM_gauge_dataset.csv",
+      "min_can_id": 2,
+      "max_can_id": 1680,
+      "max_can_id_hex": "0x690",
+      "count": {
+        "fits_11bit": 4621702
+      },
+      "parse_errors": 0,
+      "frame_type_ide_flag_available": false
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "git_head": "6f17bfe835514ad7393f96e3083eaa4f1c796eda",
+  "sources": {
+    "normal": {
+      "valid_bytes": 7698376,
+      "noninteger": 0,
+      "out_of_range": 0,
+      "parse_error": 0,
+      "min": 0.0,
+      "max": 255.0
+    },
+    "dos": {
+      "valid_bytes": 29139040,
+      "noninteger": 0,
+      "out_of_range": 0,
+      "parse_error": 0,
+      "min": 0,
+      "max": 255
+    },
+    "fuzzy": {
+      "valid_bytes": 30344229,
+      "noninteger": 0,
+      "out_of_range": 0,
+      "parse_error": 0,
+      "min": 0,
+      "max": 255
+    },
+    "gear": {
+      "valid_bytes": 35304146,
+      "noninteger": 0,
+      "out_of_range": 0,
+      "parse_error": 0,
+      "min": 0,
+      "max": 255
+    },
+    "rpm": {
+      "valid_bytes": 36724760,
+      "noninteger": 0,
+      "out_of_range": 0,
+      "parse_error": 0,
+      "min": 0,
+      "max": 255
+    }
+  }
+}

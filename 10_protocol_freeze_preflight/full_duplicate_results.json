@@ -1,0 +1,68 @@
+{
+  "git_head": "6f17bfe835514ad7393f96e3083eaa4f1c796eda",
+  "scope": "Exact raw bytes, attack prefixes before gap plus full independent normal, all sliding positions, sizes 1/27/128. Matches re-read and byte-verified.",
+  "estimated_index_bytes": 881610660,
+  "max_partition_entries": null,
+  "source_stats": [
+    {
+      "source": "normal",
+      "path": "LiPar-main/OriginalDataset/normal.csv",
+      "rows_scanned": 988872,
+      "prefix_sha256": "efde17721247cdc02884691cbc4c42fe68c9f350cb298f90488dd1d1d0158bf0",
+      "elapsed_s": 2.97
+    },
+    {
+      "source": "dos",
+      "path": "LiPar-main/OriginalDataset/DoS_Attack_dataset.csv",
+      "rows_scanned": 2774703,
+      "prefix_sha256": "47c11d309a752d7b3428a094ef70cee8f25c48720223be993d37d980ac57ce7b",
+      "elapsed_s": 11.14
+    },
+    {
+      "source": "fuzzy",
+      "path": "LiPar-main/OriginalDataset/Fuzzy_Attack_dataset.csv",
+      "rows_scanned": 2947792,
+      "prefix_sha256": "70f1b91740ff1a9f60793cd78329ec56e1268d488ddee4bfbd2693cd6f5a2503",
+      "elapsed_s": 19.8
+    },
+    {
+      "source": "gear",
+      "path": "LiPar-main/OriginalDataset/Spoofing_the_drive_gear_dataset.csv",
+      "rows_scanned": 3552074,
+      "prefix_sha256": "c556226ea3bd87f1d98406018cda83e92b04aac463086a46585b908d07c1df8d",
+      "elapsed_s": 30.17
+    },
+    {
+      "source": "rpm",
+      "path": "LiPar-main/OriginalDataset/Spoofing_the_RPM_gauge_dataset.csv",
+      "rows_scanned": 3730634,
+      "prefix_sha256": "f97d7faa6aeeb603bf901b400a1b6dd169c0ce5959ece9093ff6b18c765becc9",
+      "elapsed_s": 41.09
+    }
+  ],
+  "exact_comparisons": 0,
+  "matches": {
+    "1": {
+      "fingerprint_candidate_groups": 0,
+      "exact_equal_groups": 0,
+      "cross_source_groups": 0,
+      "cross_split_groups": 0,
+      "examples": []
+    },
+    "27": {
+      "fingerprint_candidate_groups": 0,
+      "exact_equal_groups": 0,
+      "cross_source_groups": 0,
+      "cross_split_groups": 0,
+      "examples": []
+    },
+    "128": {
+      "fingerprint_candidate_groups": 0,
+      "exact_equal_groups": 0,
+      "cross_source_groups": 0,
+      "cross_split_groups": 0,
+      "examples": []
+    }
+  },
+  "elapsed_s": 75.14
+}
