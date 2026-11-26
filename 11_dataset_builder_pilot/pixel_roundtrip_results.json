@@ -1,0 +1,18 @@
+{
+  "images_verified": 189,
+  "pixel_bytes_verified": 45927,
+  "all_exact": true,
+  "short_DLC_images": 42,
+  "first_example": {
+    "png": "11_dataset_builder_pilot/outputs/v1_pilot/test/normal/normal_29807.png",
+    "source": "normal",
+    "window": 29807,
+    "raw_rows": [
+      804763,
+      804789
+    ],
+    "split": "test",
+    "class": "normal",
+    "png_sha256": "600613ed0339986dd0c3ea497f4494ec0ad16d4f99bd27d90e947c706e4ddd73"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "protocol_version": "ILiPar-B-C-v1.0",
+  "config_sha256": "c9db29cc33dec430932b7932c597a73f1ca940420511c5c1f54d4d9859c968c6",
+  "selection_sha256": "31b76c9dcb43e9350e5e73b9d2748678fdde1564ad91d261865e6e5a107c6fb5",
+  "manifest_sha256": "91a8e21aa0400bd9040c3776ff9b1bedb4096a06c77b9cdc35a0e24233f0446c",
+  "input_sha256": {
+    "normal": "efde17721247cdc02884691cbc4c42fe68c9f350cb298f90488dd1d1d0158bf0",
+    "dos": "09bf3136647b1d846d13c374f26208f06ffeba18369093fc57c8076fc56b795e",
+    "fuzzy": "a0e78dff6365a1ad3d314973f1ac5879b57f9b80c40eb07b1e3bbe4aeddaecfe",
+    "gear": "b4eba43605fff337117ff30e13c33f63b56eec3b00927c8bccb31192df3bee23",
+    "rpm": "6718c6cb0a5fe6bdf0e966a680f1d6d7d79c063d603254d6118c16aaeb74974d"
+  },
+  "png_count": 189,
+  "all_roundtrip_exact": true,
+  "short_DLC_images": 42,
+  "manifest_relative_path": "11_dataset_builder_pilot/outputs/v1_pilot/manifest.jsonl"
+}

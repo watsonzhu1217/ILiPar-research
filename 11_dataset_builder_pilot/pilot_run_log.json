@@ -1,0 +1,13 @@
+{
+  "git_baseline_commit": "189357623335e5dd786f7f1e0efbef7c25e8121d",
+  "branch": "data/11-dataset-builder-pilot",
+  "environment": {"python": "3.11.9", "pillow": "13.0.0"},
+  "steps": [
+    {"command": ".venv-ilipar-dw\\Scripts\\python.exe -B 11_dataset_builder_pilot\\make_protocol_config.py", "status": "passed"},
+    {"command": ".venv-ilipar-dw\\Scripts\\python.exe -B 11_dataset_builder_pilot\\test_dataset_builder.py", "status": "passed", "tests": 10},
+    {"command": ".venv-ilipar-dw\\Scripts\\python.exe -B 11_dataset_builder_pilot\\dataset_builder.py plan", "status": "passed", "selected_windows": 189},
+    {"command": ".venv-ilipar-dw\\Scripts\\python.exe -B 11_dataset_builder_pilot\\dataset_builder.py build", "status": "passed", "png_count": 189},
+    {"command": ".venv-ilipar-dw\\Scripts\\python.exe -B 11_dataset_builder_pilot\\verify_pilot.py", "status": "passed", "images_verified": 189}
+  ],
+  "note": "Initial unit-test attempt found missing sources in generated config; fixed before pilot plan/build. A later documentation review added explicit canonical shared-tail identity to the config; verified round-11 generated artifacts were removed and the full 10-test, plan, build and verification sequence was rerun successfully. No model evaluation or full build."
+}
