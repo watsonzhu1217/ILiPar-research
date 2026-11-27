@@ -28,7 +28,7 @@
 | 14 原始标签最终审计 | `data/14_full_build_final_audit/` | 核对短 DLC 显式标签、协议版本与 full 中断策略 | `RAW_LABEL_DLC_CROSS_AUDIT.md`、`FINAL_BUILD_AUTHORIZATION_RECOMMENDATION.md` | 已归档；`data/14-full-build-final-audit` `d329c873cc6526ad76e359fe9edca732bd4af053` | → 15 工程完整性 |
 | 15 全量构建完整性门槛 | `data/15_full_build_integrity_gate/` | 补齐完整窗口集合、合成 full 集成测试和运行元数据检查 | `FULL_WINDOW_COVERAGE_VERIFICATION.md`、`ROUND15_FINAL_GO_NO_GO.md` | 已归档；`data/15-full-build-integrity-gate` `d8fdb92d03da80c8abf6599b81f264de43104dc9` | → 正式构建及 16 归档 |
 | 16 正式构建成果归档 | `16_full_build_execution/` | 归档 509,835 图正式构建的小型证据并更新项目索引 | `ROUND16_SUMMARY.md`、`SHA256SUMS.txt`、`ROUND16_ARCHIVE_AND_SYNC_REPORT.md` | 已归档；`data/16-full-build-execution-archive` `16ed79579e13a3cedbec08dafb2f03626a930bd6`；同步报告另作后续文档提交 | → 后续数据集复核与模型实验 |
-| 17 模型源码与训练链路审计 | `17_model_source_training_audit/` | 映射原始/改进/基线模型，核查权重、标签、时序输入与训练阻断项 | `ROUND17_FINAL_SUMMARY.md`、`ROUND17_MODEL_ARCHITECTURE_AUDIT.md`、`ROUND17_BLOCKERS_AND_GO_NO_GO.md`、小型 JSON/CSV | 本地审计完成；分支 `audit/17-model-source-training-chain`，上游基准 `be53856863ae0f0cdb66219dd069bcce8b0551dd`；本轮提交 SHA 见该分支 Git HEAD | → 后续独立训练入口和科研方案审核 |
+| 17 模型源码与训练链路审计 | `17_model_source_training_audit/` | 映射原始/改进/基线模型，核查权重、标签、时序输入与训练阻断项 | `ROUND17_FINAL_SUMMARY.md`、`ROUND17_MODEL_ARCHITECTURE_AUDIT.md`、`ROUND17_BLOCKERS_AND_GO_NO_GO.md`、小型 JSON/CSV | 已归档；`audit/17-model-source-training-chain` 审计成果提交 `bdf40f4b509df29a1991d2b347957294b865be6b`，父提交 `be53856863ae0f0cdb66219dd069bcce8b0551dd`；本索引 SHA 记录另作后续文档提交 | → 后续独立训练入口和科研方案审核 |
 
 第 01–12 轮使用原有根目录文件夹。第 13–15 轮脚本涉及相对路径、导入或配置引用；如未来拟迁移，应逐项审查这些依赖并制定迁移方案，本轮不执行物理迁移。正式数据集和历史 `outputs/` 均保留原位。
 
