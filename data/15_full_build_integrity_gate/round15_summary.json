@@ -1,0 +1,114 @@
+{
+  "parent_commit": "d329c873cc6526ad76e359fe9edca732bd4af053",
+  "config_sha256": "c9db29cc33dec430932b7932c597a73f1ca940420511c5c1f54d4d9859c968c6",
+  "tests": {
+    "tests_run": 32,
+    "passed": 32,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "synthetic_full_images": 139,
+    "synthetic_full_coverage": {
+      "expected_windows": 139,
+      "manifest_records": 139,
+      "exact_matches": 139,
+      "missing": 0,
+      "duplicate": 0,
+      "extra": 0,
+      "identity_replacement": 0,
+      "order_error": 0,
+      "source_counts": {
+        "normal": {
+          "embargo/normal": 402,
+          "quality_reject/normal": 1,
+          "test/normal": 10,
+          "train/normal": 8,
+          "val/normal": 9
+        },
+        "dos": {
+          "embargo/dos": 202,
+          "embargo/normal": 200,
+          "test/dos": 5,
+          "test/normal": 5,
+          "train/dos": 4,
+          "train/normal": 5,
+          "val/dos": 4,
+          "val/normal": 5
+        },
+        "fuzzy": {
+          "embargo/fuzzy": 202,
+          "embargo/normal": 200,
+          "test/fuzzy": 5,
+          "test/normal": 5,
+          "train/fuzzy": 4,
+          "train/normal": 5,
+          "val/fuzzy": 4,
+          "val/normal": 5
+        },
+        "gear": {
+          "embargo/gear": 202,
+          "embargo/normal": 200,
+          "test/gear": 5,
+          "test/normal": 5,
+          "train/gear": 4,
+          "train/normal": 5,
+          "val/gear": 4,
+          "val/normal": 5
+        },
+        "rpm": {
+          "embargo/normal": 200,
+          "embargo/rpm": 202,
+          "test/normal": 5,
+          "test/rpm": 5,
+          "train/normal": 5,
+          "train/rpm": 4,
+          "val/normal": 5,
+          "val/rpm": 4
+        }
+      },
+      "global_counts": {
+        "test/dos": 5,
+        "test/fuzzy": 5,
+        "test/gear": 5,
+        "test/normal": 30,
+        "test/rpm": 5,
+        "train/dos": 4,
+        "train/fuzzy": 4,
+        "train/gear": 4,
+        "train/normal": 28,
+        "train/rpm": 4,
+        "val/dos": 4,
+        "val/fuzzy": 4,
+        "val/gear": 4,
+        "val/normal": 29,
+        "val/rpm": 4
+      }
+    },
+    "real_full_build_executed": false,
+    "real_png_created": 0,
+    "temporary_fixture_auto_removed": true
+  },
+  "output_target_relative": "data/15_full_build_integrity_gate/outputs",
+  "output_exists": false,
+  "nearest_existing_parent": "data/15_full_build_integrity_gate",
+  "root_volume": "C:\\",
+  "output_parent_volume": "C:\\",
+  "ancestor_reparse_points": [
+    {
+      "relative_path": ".",
+      "reparse_point": false
+    },
+    {
+      "relative_path": "data",
+      "reparse_point": false
+    },
+    {
+      "relative_path": "data\\15_full_build_integrity_gate",
+      "reparse_point": false
+    }
+  ],
+  "free_bytes_at_check": 168720330752,
+  "full_minimum_free_bytes": 6442450944,
+  "real_full_executed": false,
+  "real_png_generated": 0
+}
