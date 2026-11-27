@@ -33,3 +33,9 @@
 5. 数据工作下一步建议先做只读窗口级来源与时间清单，再确认是否按 `04_data_split_audit/LEAKAGE_SAFE_SPLIT_PLAN.md` 重建隔离划分。当前不运行训练。
 
 本轮另生成 `00_project_control/source_snapshot_2026-11-24.zip`，56 份源码/README 加 1 份 SHA-256 清单，ZIP 92,735 字节，SHA-256 为 `31e7c5883451327f9fb3e3cc8542d25847faa3fb65472caae43a822329d11b3c`。源码逐字节与 ZIP 条目比对一致；清单见 `SOURCE_SNAPSHOT_MANIFEST.md`。ZIP 本身不纳入 Git。
+
+## 2026-11-28: Round 16 formal build archive
+
+The frozen ILiPar-B-C-v1.0 full build produced 509,835 PNG images at `data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/`. The builder's independent verification and a separate read-only recheck both passed: all 509,835 expected windows matched manifest records, with zero missing, duplicate, extra, replacement or order errors. `COMPLETE.json` exists; `INCOMPLETE` and `failure.json` do not. The source execution report and small verification artifacts are copied byte-for-byte into `16_full_build_execution/`; the PNG files and manifest remain only in the Git-ignored output directory. The unchanged protocol configuration is `11_dataset_builder_pilot/frozen_protocol_v1.json`.
+
+Round 16 adds `00_project_control/ROUND_INDEX.md` as the authoritative directory and commit index. The earlier audit conclusions above remain historical records; statements above about no remote and unperformed data scans describe the 2026-11-24 state and are superseded by later rounds. The archive branch is `data/16-full-build-execution-archive`; its exact commit and remote sync are recorded in `16_full_build_execution/ROUND16_ARCHIVE_AND_SYNC_REPORT.md`. No model training on the new dataset, baseline accuracy run, ablation or paper modification has begun. The next research stage is dataset review followed by separately authorized model reproduction, baseline and ablation experiments.

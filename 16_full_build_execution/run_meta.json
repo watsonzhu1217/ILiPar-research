@@ -1,0 +1,146 @@
+{
+  "protocol_version": "ILiPar-B-C-v1.0",
+  "config_sha256": "c9db29cc33dec430932b7932c597a73f1ca940420511c5c1f54d4d9859c968c6",
+  "mode": "full",
+  "target_images": 509835,
+  "per_cell": 100,
+  "preflight": {
+    "raw_sha256": {
+      "normal": "efde17721247cdc02884691cbc4c42fe68c9f350cb298f90488dd1d1d0158bf0",
+      "dos": "09bf3136647b1d846d13c374f26208f06ffeba18369093fc57c8076fc56b795e",
+      "fuzzy": "a0e78dff6365a1ad3d314973f1ac5879b57f9b80c40eb07b1e3bbe4aeddaecfe",
+      "gear": "b4eba43605fff337117ff30e13c33f63b56eec3b00927c8bccb31192df3bee23",
+      "rpm": "6718c6cb0a5fe6bdf0e966a680f1d6d7d79c063d603254d6118c16aaeb74974d"
+    },
+    "tsv_sha256": {
+      "normal": "8cec10efb30f06e3a8eb1147559e5d58fafea786a461395b7ea4307f847b66cb",
+      "dos": "b8c2e22eb9e2dc04cb8523195faf3cc8bff1dcd0059a7b5d25697d6b6c1f3a54",
+      "fuzzy": "a08638992742938daf3a25a7e591b113c350627669c14b00b6ac51b36afa6f49",
+      "gear": "31f546efe1889bcb0c8ff057d9d3807f940e0604cde493dab4660cc9ad36990f",
+      "rpm": "573347c7198b41af3d3b3b6eca1b1a1318b2dfab1938f051eb1f2f706b8cd51e"
+    },
+    "full_target": 509835,
+    "target_images": 509835,
+    "free_bytes_before": 168619769856,
+    "frozen_counts": {
+      "normal": {
+        "train": {
+          "normal": 21466
+        },
+        "val": {
+          "normal": 6311
+        },
+        "test": {
+          "normal": 6818
+        },
+        "embargo": {
+          "normal": 2028
+        },
+        "quality_reject": {
+          "normal": 1
+        }
+      },
+      "dos": {
+        "train": {
+          "normal": 36104,
+          "dos": 25303
+        },
+        "val": {
+          "dos": 7575,
+          "normal": 12371
+        },
+        "test": {
+          "normal": 13388,
+          "dos": 6870
+        },
+        "embargo": {
+          "normal": 696,
+          "dos": 459
+        },
+        "quality_reject": {}
+      },
+      "fuzzy": {
+        "train": {
+          "normal": 32752,
+          "fuzzy": 32550
+        },
+        "val": {
+          "fuzzy": 6929,
+          "normal": 14413
+        },
+        "test": {
+          "fuzzy": 7849,
+          "normal": 13624
+        },
+        "embargo": {
+          "normal": 619,
+          "fuzzy": 441
+        },
+        "quality_reject": {}
+      },
+      "gear": {
+        "train": {
+          "normal": 36656,
+          "gear": 41765
+        },
+        "val": {
+          "normal": 11672,
+          "gear": 13658
+        },
+        "test": {
+          "normal": 12255,
+          "gear": 13465
+        },
+        "embargo": {
+          "gear": 1202,
+          "normal": 885
+        },
+        "quality_reject": {}
+      },
+      "rpm": {
+        "train": {
+          "normal": 37323,
+          "rpm": 45076
+        },
+        "val": {
+          "normal": 11343,
+          "rpm": 15194
+        },
+        "test": {
+          "rpm": 15117,
+          "normal": 11988
+        },
+        "embargo": {
+          "rpm": 1250,
+          "normal": 880
+        },
+        "quality_reject": {}
+      }
+    },
+    "output_relative_path": "data/15_full_build_integrity_gate/outputs",
+    "output_existing_parent": "C:\\Users\\23646\\Desktop\\\u5404\u79cd\u6539\u7a3f\\ILiPar\\data\\15_full_build_integrity_gate\\outputs",
+    "output_volume": "C:\\",
+    "root_volume": "C:\\",
+    "minimum_free_bytes": 6442450944,
+    "space_requirement_met": true,
+    "expected_cell_counts": {
+      "train/normal": 164301,
+      "train/dos": 25303,
+      "train/fuzzy": 32550,
+      "train/gear": 41765,
+      "train/rpm": 45076,
+      "val/normal": 56110,
+      "val/dos": 7575,
+      "val/fuzzy": 6929,
+      "val/gear": 13658,
+      "val/rpm": 15194,
+      "test/normal": 58073,
+      "test/dos": 6870,
+      "test/fuzzy": 7849,
+      "test/gear": 13465,
+      "test/rpm": 15117
+    }
+  },
+  "status": "INCOMPLETE until a verified completion marker exists",
+  "recovery": "retain this run as unverified; start a new run_id; never merge partial outputs"
+}
