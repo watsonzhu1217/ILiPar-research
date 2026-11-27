@@ -1,6 +1,6 @@
 # PROJECT_STATE
 
-更新：2026-11-24。工作区根目录 `ILiPar`。此文件记录现有证据，不代表论文实验已复现。
+更新：2026-11-28。工作区根目录 `ILiPar`。此文件记录现有证据，不代表论文实验已复现。
 
 ## 已完成的四轮工作
 
@@ -43,3 +43,7 @@ Round 16 adds `00_project_control/ROUND_INDEX.md` as the authoritative directory
 ## 2026-11-28: Round 17 model source and training-chain audit
 
 Round 17 is located at `17_model_source_training_audit/` on `audit/17-model-source-training-chain`, based on Round 16 remote commit `be53856863ae0f0cdb66219dd069bcce8b0551dd`. Its independent source/AST, parameter, strict `weights_only=True` checkpoint, bounded dummy-forward, class mapping and temporal-order checks identify P0 blockers in the historical training scripts: tuple output used as a Tensor loss input, legacy cwd data paths, new alphabetical class indexing, CHW temporal reshape, ST hidden-state device mismatch, and historical width/save mismatches. The detailed evidence and research limits are in `ROUND17_FINAL_SUMMARY.md`, `ROUND17_TRAINING_PIPELINE_AUDIT.md` and `audit_findings.json`. Existing historical training scripts are **NO-GO** for direct formal training on the frozen v1.0 dataset. No model training, new checkpoint, model-source edit or formal-data edit was performed. Next stage is review of an independent, reproducible training-entry design and explicit class/temporal semantics before requesting any training authorization. The directory and Git reference are indexed in `00_project_control/ROUND_INDEX.md`.
+
+## 2026-11-28: Round 18 independent training pipeline
+
+Round 18 is archived at `18_independent_training_pipeline/` on `audit/18-independent-training-pipeline`, audit commit `670d2e43408adddad63615ad3c2606fe7c05947b`. The frozen v1.0 dataset remains 509,835 PNGs. An explicit five-class loader, SHA-guarded 11-model factory, correct/historical temporal modes, CPU/CUDA forward and no-grad loss preflight, synthetic checkpoint test and 15 unit tests passed. Engineering status is CONDITIONAL GO because no gradient epoch was permitted and optional scheduler/resume are not implemented. Formal training is NOT AUTHORIZED / NOT EXECUTED; the configuration template keeps `training_authorized=false`. See `00_project_control/ROUND_INDEX.md` and `18_independent_training_pipeline/ROUND18_FINAL_SUMMARY.md` for the next research decision. Historical conclusions above are preserved.
