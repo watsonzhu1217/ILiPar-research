@@ -1,0 +1,51 @@
+{
+  "audit_type": "read_only_legacy_manifest_recheck",
+  "command": ".\\.venv-ilipar-dw\\Scripts\\python.exe -B .\\13_full_build_final_gate\\independent_verify.py finalgate_1500_20261126",
+  "raw_label_audit_sha256": "b4c4c188d5431a1dac14b25cc050769364f5bb6e21130dbdaf4e42bb3268108b",
+  "legacy_manifest_sha256": "13d3bf54c4b2e8b5f785306135f07db5184bf7848f1c3a65a0c4d38665179e03",
+  "legacy_manifest_rows": 1500,
+  "per_image_protocol_version_present": 0,
+  "legacy_schema_verifier_result": {
+    "verified_images": 1500,
+    "counts": {
+      "test/dos": 100,
+      "test/fuzzy": 100,
+      "test/gear": 100,
+      "test/normal": 100,
+      "test/rpm": 100,
+      "train/dos": 100,
+      "train/fuzzy": 100,
+      "train/gear": 100,
+      "train/normal": 100,
+      "train/rpm": 100,
+      "val/dos": 100,
+      "val/fuzzy": 100,
+      "val/gear": 100,
+      "val/normal": 100,
+      "val/rpm": 100
+    },
+    "short_DLC_images": 369,
+    "expected_cell_counts": {
+      "train/normal": 100,
+      "train/dos": 100,
+      "train/fuzzy": 100,
+      "train/gear": 100,
+      "train/rpm": 100,
+      "val/normal": 100,
+      "val/dos": 100,
+      "val/fuzzy": 100,
+      "val/gear": 100,
+      "val/rpm": 100,
+      "test/normal": 100,
+      "test/dos": 100,
+      "test/fuzzy": 100,
+      "test/gear": 100,
+      "test/rpm": 100
+    },
+    "metadata_verified_for_all_images": true,
+    "manifest_sha256": "13d3bf54c4b2e8b5f785306135f07db5184bf7848f1c3a65a0c4d38665179e03",
+    "all_pixels_labels_splits_exact": true,
+    "complete_target_met": true
+  },
+  "status": "legacy 1500-image evidence remains valid; new schema field absent"
+}
