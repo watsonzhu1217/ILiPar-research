@@ -1,0 +1,4042 @@
+{
+  "environment": {
+    "python": "3.11.9",
+    "torch": "2.7.1+cu128",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU"
+  },
+  "models": {
+    "DWPar": {
+      "source": "LiPar-main/DWParNet/par_DWconv2.py",
+      "class": "ParDW",
+      "type": "space",
+      "status": "historical",
+      "total": 2427813,
+      "trainable": 2427813,
+      "by_child": {
+        "branch1": 1024,
+        "branch2": 38144,
+        "branch3": 25760,
+        "conv": 2360320,
+        "avgpool": 0,
+        "dropout": 0,
+        "fc": 2565
+      },
+      "convolutions": [
+        {
+          "module": "branch1.0.0",
+          "in": 3,
+          "out": 64,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch1.1.0",
+          "in": 64,
+          "out": 64,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            8,
+            8
+          ],
+          "groups": 64
+        },
+        {
+          "module": "branch2.0.0",
+          "in": 3,
+          "out": 128,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch2.1.0",
+          "in": 128,
+          "out": 128,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            4,
+            4
+          ],
+          "groups": 128
+        },
+        {
+          "module": "branch2.2.0",
+          "in": 128,
+          "out": 256,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch2.3.0",
+          "in": 256,
+          "out": 256,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 256
+        },
+        {
+          "module": "branch3.0.0",
+          "in": 3,
+          "out": 32,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch3.1.0",
+          "in": 32,
+          "out": 32,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 32
+        },
+        {
+          "module": "branch3.2.0",
+          "in": 32,
+          "out": 96,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch3.3.0",
+          "in": 96,
+          "out": 96,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 96
+        },
+        {
+          "module": "branch3.4.0",
+          "in": 96,
+          "out": 192,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch3.5.0",
+          "in": 192,
+          "out": 192,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 192
+        },
+        {
+          "module": "conv.0",
+          "in": 512,
+          "out": 512,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        }
+      ]
+    },
+    "STPar": {
+      "source": "LiPar-main/STParNet/par_DW_LSTM4.py",
+      "class": "ParDWLSTM",
+      "type": "spatiotemporal",
+      "status": "historical",
+      "total": 374410,
+      "trainable": 374410,
+      "by_child": {
+        "lstm": 13952,
+        "fc1": 165,
+        "branch1": 1024,
+        "branch2": 38144,
+        "branch3": 25760,
+        "conv": 295040,
+        "avgpool": 0,
+        "dropout": 0,
+        "fc2": 325
+      },
+      "convolutions": [
+        {
+          "module": "branch1.0.0",
+          "in": 3,
+          "out": 64,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch1.1.0",
+          "in": 64,
+          "out": 64,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            8,
+            8
+          ],
+          "groups": 64
+        },
+        {
+          "module": "branch2.0.0",
+          "in": 3,
+          "out": 128,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch2.1.0",
+          "in": 128,
+          "out": 128,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            4,
+            4
+          ],
+          "groups": 128
+        },
+        {
+          "module": "branch2.2.0",
+          "in": 128,
+          "out": 256,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch2.3.0",
+          "in": 256,
+          "out": 256,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 256
+        },
+        {
+          "module": "branch3.0.0",
+          "in": 3,
+          "out": 32,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch3.1.0",
+          "in": 32,
+          "out": 32,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 32
+        },
+        {
+          "module": "branch3.2.0",
+          "in": 32,
+          "out": 96,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch3.3.0",
+          "in": 96,
+          "out": 96,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 96
+        },
+        {
+          "module": "branch3.4.0",
+          "in": 96,
+          "out": 192,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch3.5.0",
+          "in": 192,
+          "out": 192,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 192
+        },
+        {
+          "module": "conv.0",
+          "in": 512,
+          "out": 64,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        }
+      ]
+    },
+    "IDWPar_100": {
+      "source": "LiPar-main/new/DW_new/DWpar_new.py",
+      "class": "ParDW_100",
+      "type": "space",
+      "status": "improved",
+      "total": 2430117,
+      "trainable": 2430117,
+      "by_child": {
+        "branch1": 1216,
+        "branch2": 39296,
+        "branch3": 26720,
+        "conv": 2360320,
+        "avgpool": 0,
+        "dropout": 0,
+        "fc": 2565
+      },
+      "convolutions": [
+        {
+          "module": "branch1.conv1.0",
+          "in": 3,
+          "out": 64,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch1.conv2.rbr_dense.conv",
+          "in": 64,
+          "out": 64,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            8,
+            8
+          ],
+          "groups": 64
+        },
+        {
+          "module": "branch1.conv2.rbr_1x1.conv",
+          "in": 64,
+          "out": 64,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            8,
+            8
+          ],
+          "groups": 64
+        },
+        {
+          "module": "branch2.conv1.0",
+          "in": 3,
+          "out": 128,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch2.conv2.rbr_dense.conv",
+          "in": 128,
+          "out": 128,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            4,
+            4
+          ],
+          "groups": 128
+        },
+        {
+          "module": "branch2.conv2.rbr_1x1.conv",
+          "in": 128,
+          "out": 128,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            4,
+            4
+          ],
+          "groups": 128
+        },
+        {
+          "module": "branch2.conv3.0",
+          "in": 128,
+          "out": 256,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch2.conv4.rbr_dense.conv",
+          "in": 256,
+          "out": 256,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 256
+        },
+        {
+          "module": "branch2.conv4.rbr_1x1.conv",
+          "in": 256,
+          "out": 256,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 256
+        },
+        {
+          "module": "branch3.conv1.0",
+          "in": 3,
+          "out": 32,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch3.conv2.rbr_dense.conv",
+          "in": 32,
+          "out": 32,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 32
+        },
+        {
+          "module": "branch3.conv2.rbr_1x1.conv",
+          "in": 32,
+          "out": 32,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 32
+        },
+        {
+          "module": "branch3.conv3.0",
+          "in": 32,
+          "out": 96,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch3.conv4.rbr_dense.conv",
+          "in": 96,
+          "out": 96,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 96
+        },
+        {
+          "module": "branch3.conv4.rbr_1x1.conv",
+          "in": 96,
+          "out": 96,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 96
+        },
+        {
+          "module": "branch3.conv5.0",
+          "in": 96,
+          "out": 192,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch3.conv6.rbr_dense.conv",
+          "in": 192,
+          "out": 192,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 192
+        },
+        {
+          "module": "branch3.conv6.rbr_1x1.conv",
+          "in": 192,
+          "out": 192,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 192
+        },
+        {
+          "module": "conv.0",
+          "in": 512,
+          "out": 512,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        }
+      ]
+    },
+    "IDWPar_075": {
+      "source": "LiPar-main/new/DW_new/DWpar_new.py",
+      "class": "ParDW_075",
+      "type": "space",
+      "status": "improved",
+      "total": 1370045,
+      "trainable": 1370045,
+      "by_child": {
+        "branch1": 912,
+        "branch2": 23328,
+        "branch3": 16008,
+        "conv": 1327872,
+        "avgpool": 0,
+        "dropout": 0,
+        "fc": 1925
+      },
+      "convolutions": [
+        {
+          "module": "branch1.conv1.0",
+          "in": 3,
+          "out": 48,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch1.conv2.rbr_dense.conv",
+          "in": 48,
+          "out": 48,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            8,
+            8
+          ],
+          "groups": 48
+        },
+        {
+          "module": "branch1.conv2.rbr_1x1.conv",
+          "in": 48,
+          "out": 48,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            8,
+            8
+          ],
+          "groups": 48
+        },
+        {
+          "module": "branch2.conv1.0",
+          "in": 3,
+          "out": 96,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch2.conv2.rbr_dense.conv",
+          "in": 96,
+          "out": 96,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            4,
+            4
+          ],
+          "groups": 96
+        },
+        {
+          "module": "branch2.conv2.rbr_1x1.conv",
+          "in": 96,
+          "out": 96,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            4,
+            4
+          ],
+          "groups": 96
+        },
+        {
+          "module": "branch2.conv3.0",
+          "in": 96,
+          "out": 192,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch2.conv4.rbr_dense.conv",
+          "in": 192,
+          "out": 192,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 192
+        },
+        {
+          "module": "branch2.conv4.rbr_1x1.conv",
+          "in": 192,
+          "out": 192,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 192
+        },
+        {
+          "module": "branch3.conv1.0",
+          "in": 3,
+          "out": 24,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch3.conv2.rbr_dense.conv",
+          "in": 24,
+          "out": 24,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 24
+        },
+        {
+          "module": "branch3.conv2.rbr_1x1.conv",
+          "in": 24,
+          "out": 24,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 24
+        },
+        {
+          "module": "branch3.conv3.0",
+          "in": 24,
+          "out": 72,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch3.conv4.rbr_dense.conv",
+          "in": 72,
+          "out": 72,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 72
+        },
+        {
+          "module": "branch3.conv4.rbr_1x1.conv",
+          "in": 72,
+          "out": 72,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 72
+        },
+        {
+          "module": "branch3.conv5.0",
+          "in": 72,
+          "out": 144,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch3.conv6.rbr_dense.conv",
+          "in": 144,
+          "out": 144,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 144
+        },
+        {
+          "module": "branch3.conv6.rbr_1x1.conv",
+          "in": 144,
+          "out": 144,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 144
+        },
+        {
+          "module": "conv.0",
+          "in": 384,
+          "out": 384,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        }
+      ]
+    },
+    "IDWPar_050": {
+      "source": "LiPar-main/new/DW_new/DWpar_new.py",
+      "class": "ParDW_050",
+      "type": "space",
+      "status": "improved",
+      "total": 611669,
+      "trainable": 611669,
+      "by_child": {
+        "branch1": 608,
+        "branch2": 11456,
+        "branch3": 7984,
+        "conv": 590336,
+        "avgpool": 0,
+        "dropout": 0,
+        "fc": 1285
+      },
+      "convolutions": [
+        {
+          "module": "branch1.conv1.0",
+          "in": 3,
+          "out": 32,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch1.conv2.rbr_dense.conv",
+          "in": 32,
+          "out": 32,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            8,
+            8
+          ],
+          "groups": 32
+        },
+        {
+          "module": "branch1.conv2.rbr_1x1.conv",
+          "in": 32,
+          "out": 32,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            8,
+            8
+          ],
+          "groups": 32
+        },
+        {
+          "module": "branch2.conv1.0",
+          "in": 3,
+          "out": 64,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch2.conv2.rbr_dense.conv",
+          "in": 64,
+          "out": 64,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            4,
+            4
+          ],
+          "groups": 64
+        },
+        {
+          "module": "branch2.conv2.rbr_1x1.conv",
+          "in": 64,
+          "out": 64,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            4,
+            4
+          ],
+          "groups": 64
+        },
+        {
+          "module": "branch2.conv3.0",
+          "in": 64,
+          "out": 128,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch2.conv4.rbr_dense.conv",
+          "in": 128,
+          "out": 128,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 128
+        },
+        {
+          "module": "branch2.conv4.rbr_1x1.conv",
+          "in": 128,
+          "out": 128,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 128
+        },
+        {
+          "module": "branch3.conv1.0",
+          "in": 3,
+          "out": 16,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch3.conv2.rbr_dense.conv",
+          "in": 16,
+          "out": 16,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 16
+        },
+        {
+          "module": "branch3.conv2.rbr_1x1.conv",
+          "in": 16,
+          "out": 16,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 16
+        },
+        {
+          "module": "branch3.conv3.0",
+          "in": 16,
+          "out": 48,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch3.conv4.rbr_dense.conv",
+          "in": 48,
+          "out": 48,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 48
+        },
+        {
+          "module": "branch3.conv4.rbr_1x1.conv",
+          "in": 48,
+          "out": 48,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 48
+        },
+        {
+          "module": "branch3.conv5.0",
+          "in": 48,
+          "out": 96,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch3.conv6.rbr_dense.conv",
+          "in": 96,
+          "out": 96,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 96
+        },
+        {
+          "module": "branch3.conv6.rbr_1x1.conv",
+          "in": 96,
+          "out": 96,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 96
+        },
+        {
+          "module": "conv.0",
+          "in": 256,
+          "out": 256,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        }
+      ]
+    },
+    "ISTPar_100": {
+      "source": "LiPar-main/new/ST_new/STpar_new.py",
+      "class": "ParST_100",
+      "type": "spatiotemporal",
+      "status": "improved",
+      "total": 373226,
+      "trainable": 373226,
+      "by_child": {
+        "gru": 10464,
+        "fc1": 165,
+        "branch1": 1216,
+        "branch2": 39296,
+        "branch3": 26720,
+        "conv": 295040,
+        "avgpool": 0,
+        "dropout": 0,
+        "fc2": 325
+      },
+      "convolutions": [
+        {
+          "module": "branch1.conv1.0",
+          "in": 3,
+          "out": 64,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch1.conv2.rbr_dense.conv",
+          "in": 64,
+          "out": 64,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            8,
+            8
+          ],
+          "groups": 64
+        },
+        {
+          "module": "branch1.conv2.rbr_1x1.conv",
+          "in": 64,
+          "out": 64,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            8,
+            8
+          ],
+          "groups": 64
+        },
+        {
+          "module": "branch2.conv1.0",
+          "in": 3,
+          "out": 128,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch2.conv2.rbr_dense.conv",
+          "in": 128,
+          "out": 128,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            4,
+            4
+          ],
+          "groups": 128
+        },
+        {
+          "module": "branch2.conv2.rbr_1x1.conv",
+          "in": 128,
+          "out": 128,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            4,
+            4
+          ],
+          "groups": 128
+        },
+        {
+          "module": "branch2.conv3.0",
+          "in": 128,
+          "out": 256,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch2.conv4.rbr_dense.conv",
+          "in": 256,
+          "out": 256,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 256
+        },
+        {
+          "module": "branch2.conv4.rbr_1x1.conv",
+          "in": 256,
+          "out": 256,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 256
+        },
+        {
+          "module": "branch3.conv1.0",
+          "in": 3,
+          "out": 32,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch3.conv2.rbr_dense.conv",
+          "in": 32,
+          "out": 32,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 32
+        },
+        {
+          "module": "branch3.conv2.rbr_1x1.conv",
+          "in": 32,
+          "out": 32,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 32
+        },
+        {
+          "module": "branch3.conv3.0",
+          "in": 32,
+          "out": 96,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch3.conv4.rbr_dense.conv",
+          "in": 96,
+          "out": 96,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 96
+        },
+        {
+          "module": "branch3.conv4.rbr_1x1.conv",
+          "in": 96,
+          "out": 96,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 96
+        },
+        {
+          "module": "branch3.conv5.0",
+          "in": 96,
+          "out": 192,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch3.conv6.rbr_dense.conv",
+          "in": 192,
+          "out": 192,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 192
+        },
+        {
+          "module": "branch3.conv6.rbr_1x1.conv",
+          "in": 192,
+          "out": 192,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 192
+        },
+        {
+          "module": "conv.0",
+          "in": 512,
+          "out": 64,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        }
+      ]
+    },
+    "ISTPar_075": {
+      "source": "LiPar-main/new/ST_new/STpar_new.py",
+      "class": "ParST_075",
+      "type": "spatiotemporal",
+      "status": "improved",
+      "total": 272514,
+      "trainable": 272514,
+      "by_child": {
+        "gru": 10464,
+        "fc1": 165,
+        "branch1": 912,
+        "branch2": 23328,
+        "branch3": 16008,
+        "conv": 221312,
+        "avgpool": 0,
+        "dropout": 0,
+        "fc2": 325
+      },
+      "convolutions": [
+        {
+          "module": "branch1.conv1.0",
+          "in": 3,
+          "out": 48,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch1.conv2.rbr_dense.conv",
+          "in": 48,
+          "out": 48,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            8,
+            8
+          ],
+          "groups": 48
+        },
+        {
+          "module": "branch1.conv2.rbr_1x1.conv",
+          "in": 48,
+          "out": 48,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            8,
+            8
+          ],
+          "groups": 48
+        },
+        {
+          "module": "branch2.conv1.0",
+          "in": 3,
+          "out": 96,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch2.conv2.rbr_dense.conv",
+          "in": 96,
+          "out": 96,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            4,
+            4
+          ],
+          "groups": 96
+        },
+        {
+          "module": "branch2.conv2.rbr_1x1.conv",
+          "in": 96,
+          "out": 96,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            4,
+            4
+          ],
+          "groups": 96
+        },
+        {
+          "module": "branch2.conv3.0",
+          "in": 96,
+          "out": 192,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch2.conv4.rbr_dense.conv",
+          "in": 192,
+          "out": 192,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 192
+        },
+        {
+          "module": "branch2.conv4.rbr_1x1.conv",
+          "in": 192,
+          "out": 192,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 192
+        },
+        {
+          "module": "branch3.conv1.0",
+          "in": 3,
+          "out": 24,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch3.conv2.rbr_dense.conv",
+          "in": 24,
+          "out": 24,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 24
+        },
+        {
+          "module": "branch3.conv2.rbr_1x1.conv",
+          "in": 24,
+          "out": 24,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 24
+        },
+        {
+          "module": "branch3.conv3.0",
+          "in": 24,
+          "out": 72,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch3.conv4.rbr_dense.conv",
+          "in": 72,
+          "out": 72,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 72
+        },
+        {
+          "module": "branch3.conv4.rbr_1x1.conv",
+          "in": 72,
+          "out": 72,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 72
+        },
+        {
+          "module": "branch3.conv5.0",
+          "in": 72,
+          "out": 144,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch3.conv6.rbr_dense.conv",
+          "in": 144,
+          "out": 144,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 144
+        },
+        {
+          "module": "branch3.conv6.rbr_1x1.conv",
+          "in": 144,
+          "out": 144,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 144
+        },
+        {
+          "module": "conv.0",
+          "in": 384,
+          "out": 64,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        }
+      ]
+    },
+    "ISTPar_050": {
+      "source": "LiPar-main/new/ST_new/STpar_new.py",
+      "class": "ParST_050",
+      "type": "spatiotemporal",
+      "status": "improved",
+      "total": 178586,
+      "trainable": 178586,
+      "by_child": {
+        "gru": 10464,
+        "fc1": 165,
+        "branch1": 608,
+        "branch2": 11456,
+        "branch3": 7984,
+        "conv": 147584,
+        "avgpool": 0,
+        "dropout": 0,
+        "fc2": 325
+      },
+      "convolutions": [
+        {
+          "module": "branch1.conv1.0",
+          "in": 3,
+          "out": 32,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch1.conv2.rbr_dense.conv",
+          "in": 32,
+          "out": 32,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            8,
+            8
+          ],
+          "groups": 32
+        },
+        {
+          "module": "branch1.conv2.rbr_1x1.conv",
+          "in": 32,
+          "out": 32,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            8,
+            8
+          ],
+          "groups": 32
+        },
+        {
+          "module": "branch2.conv1.0",
+          "in": 3,
+          "out": 64,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch2.conv2.rbr_dense.conv",
+          "in": 64,
+          "out": 64,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            4,
+            4
+          ],
+          "groups": 64
+        },
+        {
+          "module": "branch2.conv2.rbr_1x1.conv",
+          "in": 64,
+          "out": 64,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            4,
+            4
+          ],
+          "groups": 64
+        },
+        {
+          "module": "branch2.conv3.0",
+          "in": 64,
+          "out": 128,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch2.conv4.rbr_dense.conv",
+          "in": 128,
+          "out": 128,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 128
+        },
+        {
+          "module": "branch2.conv4.rbr_1x1.conv",
+          "in": 128,
+          "out": 128,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 128
+        },
+        {
+          "module": "branch3.conv1.0",
+          "in": 3,
+          "out": 16,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch3.conv2.rbr_dense.conv",
+          "in": 16,
+          "out": 16,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 16
+        },
+        {
+          "module": "branch3.conv2.rbr_1x1.conv",
+          "in": 16,
+          "out": 16,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 16
+        },
+        {
+          "module": "branch3.conv3.0",
+          "in": 16,
+          "out": 48,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch3.conv4.rbr_dense.conv",
+          "in": 48,
+          "out": 48,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 48
+        },
+        {
+          "module": "branch3.conv4.rbr_1x1.conv",
+          "in": 48,
+          "out": 48,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 48
+        },
+        {
+          "module": "branch3.conv5.0",
+          "in": 48,
+          "out": 96,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "branch3.conv6.rbr_dense.conv",
+          "in": 96,
+          "out": 96,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 96
+        },
+        {
+          "module": "branch3.conv6.rbr_1x1.conv",
+          "in": 96,
+          "out": 96,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 96
+        },
+        {
+          "module": "conv.0",
+          "in": 256,
+          "out": 64,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        }
+      ]
+    },
+    "CANet": {
+      "source": "LiPar-main/BaselineModels/CANet/CANet.py",
+      "class": "CANet",
+      "type": "baseline",
+      "status": "historical",
+      "total": 6125,
+      "trainable": 6125,
+      "by_child": {
+        "lstm": 5504,
+        "fc1": 528,
+        "fc2": 68,
+        "fc3": 25
+      },
+      "convolutions": []
+    },
+    "EfficientNetB0": {
+      "source": "LiPar-main/BaselineModels/EfficientNet/EfficientNet.py",
+      "class": "efficientnet_b0",
+      "type": "baseline",
+      "status": "historical",
+      "total": 4013953,
+      "trainable": 4013953,
+      "by_child": {
+        "features": 4007548,
+        "avgpool": 0,
+        "classifier": 6405
+      },
+      "convolutions": [
+        {
+          "module": "features.stem_conv.0",
+          "in": 3,
+          "out": 32,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.1a.block.dwconv.0",
+          "in": 32,
+          "out": 32,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 32
+        },
+        {
+          "module": "features.1a.block.se.fc1",
+          "in": 32,
+          "out": 8,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.1a.block.se.fc2",
+          "in": 8,
+          "out": 32,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.1a.block.project_conv.0",
+          "in": 32,
+          "out": 16,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.2a.block.expand_conv.0",
+          "in": 16,
+          "out": 96,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.2a.block.dwconv.0",
+          "in": 96,
+          "out": 96,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 96
+        },
+        {
+          "module": "features.2a.block.se.fc1",
+          "in": 96,
+          "out": 4,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.2a.block.se.fc2",
+          "in": 4,
+          "out": 96,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.2a.block.project_conv.0",
+          "in": 96,
+          "out": 24,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.2b.block.expand_conv.0",
+          "in": 24,
+          "out": 144,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.2b.block.dwconv.0",
+          "in": 144,
+          "out": 144,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 144
+        },
+        {
+          "module": "features.2b.block.se.fc1",
+          "in": 144,
+          "out": 6,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.2b.block.se.fc2",
+          "in": 6,
+          "out": 144,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.2b.block.project_conv.0",
+          "in": 144,
+          "out": 24,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.3a.block.expand_conv.0",
+          "in": 24,
+          "out": 144,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.3a.block.dwconv.0",
+          "in": 144,
+          "out": 144,
+          "kernel": [
+            5,
+            5
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 144
+        },
+        {
+          "module": "features.3a.block.se.fc1",
+          "in": 144,
+          "out": 6,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.3a.block.se.fc2",
+          "in": 6,
+          "out": 144,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.3a.block.project_conv.0",
+          "in": 144,
+          "out": 40,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.3b.block.expand_conv.0",
+          "in": 40,
+          "out": 240,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.3b.block.dwconv.0",
+          "in": 240,
+          "out": 240,
+          "kernel": [
+            5,
+            5
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 240
+        },
+        {
+          "module": "features.3b.block.se.fc1",
+          "in": 240,
+          "out": 10,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.3b.block.se.fc2",
+          "in": 10,
+          "out": 240,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.3b.block.project_conv.0",
+          "in": 240,
+          "out": 40,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.4a.block.expand_conv.0",
+          "in": 40,
+          "out": 240,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.4a.block.dwconv.0",
+          "in": 240,
+          "out": 240,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 240
+        },
+        {
+          "module": "features.4a.block.se.fc1",
+          "in": 240,
+          "out": 10,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.4a.block.se.fc2",
+          "in": 10,
+          "out": 240,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.4a.block.project_conv.0",
+          "in": 240,
+          "out": 80,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.4b.block.expand_conv.0",
+          "in": 80,
+          "out": 480,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.4b.block.dwconv.0",
+          "in": 480,
+          "out": 480,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 480
+        },
+        {
+          "module": "features.4b.block.se.fc1",
+          "in": 480,
+          "out": 20,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.4b.block.se.fc2",
+          "in": 20,
+          "out": 480,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.4b.block.project_conv.0",
+          "in": 480,
+          "out": 80,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.4c.block.expand_conv.0",
+          "in": 80,
+          "out": 480,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.4c.block.dwconv.0",
+          "in": 480,
+          "out": 480,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 480
+        },
+        {
+          "module": "features.4c.block.se.fc1",
+          "in": 480,
+          "out": 20,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.4c.block.se.fc2",
+          "in": 20,
+          "out": 480,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.4c.block.project_conv.0",
+          "in": 480,
+          "out": 80,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.5a.block.expand_conv.0",
+          "in": 80,
+          "out": 480,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.5a.block.dwconv.0",
+          "in": 480,
+          "out": 480,
+          "kernel": [
+            5,
+            5
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 480
+        },
+        {
+          "module": "features.5a.block.se.fc1",
+          "in": 480,
+          "out": 20,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.5a.block.se.fc2",
+          "in": 20,
+          "out": 480,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.5a.block.project_conv.0",
+          "in": 480,
+          "out": 112,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.5b.block.expand_conv.0",
+          "in": 112,
+          "out": 672,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.5b.block.dwconv.0",
+          "in": 672,
+          "out": 672,
+          "kernel": [
+            5,
+            5
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 672
+        },
+        {
+          "module": "features.5b.block.se.fc1",
+          "in": 672,
+          "out": 28,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.5b.block.se.fc2",
+          "in": 28,
+          "out": 672,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.5b.block.project_conv.0",
+          "in": 672,
+          "out": 112,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.5c.block.expand_conv.0",
+          "in": 112,
+          "out": 672,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.5c.block.dwconv.0",
+          "in": 672,
+          "out": 672,
+          "kernel": [
+            5,
+            5
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 672
+        },
+        {
+          "module": "features.5c.block.se.fc1",
+          "in": 672,
+          "out": 28,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.5c.block.se.fc2",
+          "in": 28,
+          "out": 672,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.5c.block.project_conv.0",
+          "in": 672,
+          "out": 112,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.6a.block.expand_conv.0",
+          "in": 112,
+          "out": 672,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.6a.block.dwconv.0",
+          "in": 672,
+          "out": 672,
+          "kernel": [
+            5,
+            5
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 672
+        },
+        {
+          "module": "features.6a.block.se.fc1",
+          "in": 672,
+          "out": 28,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.6a.block.se.fc2",
+          "in": 28,
+          "out": 672,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.6a.block.project_conv.0",
+          "in": 672,
+          "out": 192,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.6b.block.expand_conv.0",
+          "in": 192,
+          "out": 1152,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.6b.block.dwconv.0",
+          "in": 1152,
+          "out": 1152,
+          "kernel": [
+            5,
+            5
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1152
+        },
+        {
+          "module": "features.6b.block.se.fc1",
+          "in": 1152,
+          "out": 48,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.6b.block.se.fc2",
+          "in": 48,
+          "out": 1152,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.6b.block.project_conv.0",
+          "in": 1152,
+          "out": 192,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.6c.block.expand_conv.0",
+          "in": 192,
+          "out": 1152,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.6c.block.dwconv.0",
+          "in": 1152,
+          "out": 1152,
+          "kernel": [
+            5,
+            5
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1152
+        },
+        {
+          "module": "features.6c.block.se.fc1",
+          "in": 1152,
+          "out": 48,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.6c.block.se.fc2",
+          "in": 48,
+          "out": 1152,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.6c.block.project_conv.0",
+          "in": 1152,
+          "out": 192,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.6d.block.expand_conv.0",
+          "in": 192,
+          "out": 1152,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.6d.block.dwconv.0",
+          "in": 1152,
+          "out": 1152,
+          "kernel": [
+            5,
+            5
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1152
+        },
+        {
+          "module": "features.6d.block.se.fc1",
+          "in": 1152,
+          "out": 48,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.6d.block.se.fc2",
+          "in": 48,
+          "out": 1152,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.6d.block.project_conv.0",
+          "in": 1152,
+          "out": 192,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.7a.block.expand_conv.0",
+          "in": 192,
+          "out": 1152,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.7a.block.dwconv.0",
+          "in": 1152,
+          "out": 1152,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1152
+        },
+        {
+          "module": "features.7a.block.se.fc1",
+          "in": 1152,
+          "out": 48,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.7a.block.se.fc2",
+          "in": 48,
+          "out": 1152,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.7a.block.project_conv.0",
+          "in": 1152,
+          "out": 320,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.top.0",
+          "in": 320,
+          "out": 1280,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        }
+      ]
+    },
+    "MobileNetV3Small": {
+      "source": "LiPar-main/BaselineModels/MobileNetV3/model_v3.py",
+      "class": "mobilenet_v3_small",
+      "type": "baseline",
+      "status": "historical",
+      "total": 1522981,
+      "trainable": 1522981,
+      "by_child": {
+        "features": 927008,
+        "avgpool": 0,
+        "classifier": 595973
+      },
+      "convolutions": [
+        {
+          "module": "features.0.0",
+          "in": 3,
+          "out": 16,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.1.block.0.0",
+          "in": 16,
+          "out": 16,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 16
+        },
+        {
+          "module": "features.1.block.1.fc1",
+          "in": 16,
+          "out": 8,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.1.block.1.fc2",
+          "in": 8,
+          "out": 16,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.1.block.2.0",
+          "in": 16,
+          "out": 16,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.2.block.0.0",
+          "in": 16,
+          "out": 72,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.2.block.1.0",
+          "in": 72,
+          "out": 72,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 72
+        },
+        {
+          "module": "features.2.block.2.0",
+          "in": 72,
+          "out": 24,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.3.block.0.0",
+          "in": 24,
+          "out": 88,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.3.block.1.0",
+          "in": 88,
+          "out": 88,
+          "kernel": [
+            3,
+            3
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 88
+        },
+        {
+          "module": "features.3.block.2.0",
+          "in": 88,
+          "out": 24,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.4.block.0.0",
+          "in": 24,
+          "out": 96,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.4.block.1.0",
+          "in": 96,
+          "out": 96,
+          "kernel": [
+            5,
+            5
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 96
+        },
+        {
+          "module": "features.4.block.2.fc1",
+          "in": 96,
+          "out": 24,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.4.block.2.fc2",
+          "in": 24,
+          "out": 96,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.4.block.3.0",
+          "in": 96,
+          "out": 40,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.5.block.0.0",
+          "in": 40,
+          "out": 240,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.5.block.1.0",
+          "in": 240,
+          "out": 240,
+          "kernel": [
+            5,
+            5
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 240
+        },
+        {
+          "module": "features.5.block.2.fc1",
+          "in": 240,
+          "out": 64,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.5.block.2.fc2",
+          "in": 64,
+          "out": 240,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.5.block.3.0",
+          "in": 240,
+          "out": 40,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.6.block.0.0",
+          "in": 40,
+          "out": 240,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.6.block.1.0",
+          "in": 240,
+          "out": 240,
+          "kernel": [
+            5,
+            5
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 240
+        },
+        {
+          "module": "features.6.block.2.fc1",
+          "in": 240,
+          "out": 64,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.6.block.2.fc2",
+          "in": 64,
+          "out": 240,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.6.block.3.0",
+          "in": 240,
+          "out": 40,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.7.block.0.0",
+          "in": 40,
+          "out": 120,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.7.block.1.0",
+          "in": 120,
+          "out": 120,
+          "kernel": [
+            5,
+            5
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 120
+        },
+        {
+          "module": "features.7.block.2.fc1",
+          "in": 120,
+          "out": 32,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.7.block.2.fc2",
+          "in": 32,
+          "out": 120,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.7.block.3.0",
+          "in": 120,
+          "out": 48,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.8.block.0.0",
+          "in": 48,
+          "out": 144,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.8.block.1.0",
+          "in": 144,
+          "out": 144,
+          "kernel": [
+            5,
+            5
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 144
+        },
+        {
+          "module": "features.8.block.2.fc1",
+          "in": 144,
+          "out": 40,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.8.block.2.fc2",
+          "in": 40,
+          "out": 144,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.8.block.3.0",
+          "in": 144,
+          "out": 48,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.9.block.0.0",
+          "in": 48,
+          "out": 288,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.9.block.1.0",
+          "in": 288,
+          "out": 288,
+          "kernel": [
+            5,
+            5
+          ],
+          "stride": [
+            2,
+            2
+          ],
+          "groups": 288
+        },
+        {
+          "module": "features.9.block.2.fc1",
+          "in": 288,
+          "out": 72,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.9.block.2.fc2",
+          "in": 72,
+          "out": 288,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.9.block.3.0",
+          "in": 288,
+          "out": 96,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.10.block.0.0",
+          "in": 96,
+          "out": 576,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.10.block.1.0",
+          "in": 576,
+          "out": 576,
+          "kernel": [
+            5,
+            5
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 576
+        },
+        {
+          "module": "features.10.block.2.fc1",
+          "in": 576,
+          "out": 144,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.10.block.2.fc2",
+          "in": 144,
+          "out": 576,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.10.block.3.0",
+          "in": 576,
+          "out": 96,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.11.block.0.0",
+          "in": 96,
+          "out": 576,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.11.block.1.0",
+          "in": 576,
+          "out": 576,
+          "kernel": [
+            5,
+            5
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 576
+        },
+        {
+          "module": "features.11.block.2.fc1",
+          "in": 576,
+          "out": 144,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.11.block.2.fc2",
+          "in": 144,
+          "out": 576,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.11.block.3.0",
+          "in": 576,
+          "out": 96,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        },
+        {
+          "module": "features.12.0",
+          "in": 96,
+          "out": 576,
+          "kernel": [
+            1,
+            1
+          ],
+          "stride": [
+            1,
+            1
+          ],
+          "groups": 1
+        }
+      ]
+    }
+  },
+  "branch_variants": {
+    "status": "NOT_RUN",
+    "error": "ModuleNotFoundError(\"No module named 'torchinfo'\")",
+    "reason": "missing import dependency; no package installation authorized"
+  }
+}

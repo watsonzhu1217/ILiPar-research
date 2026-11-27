@@ -1,0 +1,134 @@
+{
+  "input_matrix_shape": [
+    27,
+    9
+  ],
+  "png_shape_hwc": [
+    9,
+    9,
+    3
+  ],
+  "totensor_shape": [
+    1,
+    3,
+    9,
+    9
+  ],
+  "legacy_reshape_shape": [
+    27,
+    9
+  ],
+  "legacy_exact": false,
+  "legacy_mismatched_elements": 240,
+  "permuted_exact": true,
+  "permuted_mismatched_elements": 0,
+  "first_legacy_row": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24
+  ],
+  "first_original_row": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "mismatch_examples": [
+    {
+      "t": 0,
+      "feature": 1,
+      "expected": 1,
+      "actual": 3,
+      "source_linear_index": 3
+    },
+    {
+      "t": 0,
+      "feature": 2,
+      "expected": 2,
+      "actual": 6,
+      "source_linear_index": 6
+    },
+    {
+      "t": 0,
+      "feature": 3,
+      "expected": 3,
+      "actual": 9,
+      "source_linear_index": 9
+    },
+    {
+      "t": 0,
+      "feature": 4,
+      "expected": 4,
+      "actual": 12,
+      "source_linear_index": 12
+    },
+    {
+      "t": 0,
+      "feature": 5,
+      "expected": 5,
+      "actual": 15,
+      "source_linear_index": 15
+    },
+    {
+      "t": 0,
+      "feature": 6,
+      "expected": 6,
+      "actual": 18,
+      "source_linear_index": 18
+    },
+    {
+      "t": 0,
+      "feature": 7,
+      "expected": 7,
+      "actual": 21,
+      "source_linear_index": 21
+    },
+    {
+      "t": 0,
+      "feature": 8,
+      "expected": 8,
+      "actual": 24,
+      "source_linear_index": 24
+    },
+    {
+      "t": 1,
+      "feature": 0,
+      "expected": 9,
+      "actual": 27,
+      "source_linear_index": 27
+    },
+    {
+      "t": 1,
+      "feature": 1,
+      "expected": 10,
+      "actual": 30,
+      "source_linear_index": 30
+    },
+    {
+      "t": 1,
+      "feature": 2,
+      "expected": 11,
+      "actual": 33,
+      "source_linear_index": 33
+    },
+    {
+      "t": 1,
+      "feature": 3,
+      "expected": 12,
+      "actual": 36,
+      "source_linear_index": 36
+    }
+  ],
+  "formula": "r=9*t+f; c=floor(r/81); p=r mod 81; received=original_flat[3*p+c]"
+}

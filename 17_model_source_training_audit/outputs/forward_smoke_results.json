@@ -1,0 +1,676 @@
+{
+  "environment": {
+    "python": "3.11.9",
+    "torch": "2.7.1+cu128",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU"
+  },
+  "models": {
+    "DWPar": {
+      "cpu": {
+        "status": "PASS",
+        "return_type": "tuple",
+        "logits_shape": [
+          2,
+          5
+        ],
+        "finite": true,
+        "timing": 2.075103998184204,
+        "child_shapes": {
+          "branch1": [
+            2,
+            64,
+            2,
+            2
+          ],
+          "branch2": [
+            2,
+            256,
+            2,
+            2
+          ],
+          "branch3": [
+            2,
+            192,
+            2,
+            2
+          ],
+          "conv": [
+            2,
+            512,
+            2,
+            2
+          ],
+          "avgpool": [
+            2,
+            512,
+            1,
+            1
+          ],
+          "fc": [
+            2,
+            5
+          ]
+        }
+      },
+      "cuda": {
+        "status": "PASS",
+        "return_type": "tuple",
+        "logits_shape": [
+          2,
+          5
+        ],
+        "finite": true,
+        "timing": 10.582559585571289,
+        "child_shapes": {
+          "branch1": [
+            2,
+            64,
+            2,
+            2
+          ],
+          "branch2": [
+            2,
+            256,
+            2,
+            2
+          ],
+          "branch3": [
+            2,
+            192,
+            2,
+            2
+          ],
+          "conv": [
+            2,
+            512,
+            2,
+            2
+          ],
+          "avgpool": [
+            2,
+            512,
+            1,
+            1
+          ],
+          "fc": [
+            2,
+            5
+          ]
+        }
+      }
+    },
+    "STPar": {
+      "cpu": {
+        "status": "FAIL",
+        "error": "RuntimeError: Input and hidden tensors are not at the same device, found input tensor at cpu and hidden tensor at cuda:0",
+        "child_shapes": {}
+      },
+      "cuda": {
+        "status": "PASS",
+        "return_type": "tuple",
+        "logits_shape": [
+          2,
+          5
+        ],
+        "finite": true,
+        "timing": 25.9400634765625,
+        "child_shapes": {
+          "fc1": [
+            2,
+            5
+          ],
+          "branch1": [
+            2,
+            64,
+            2,
+            2
+          ],
+          "branch2": [
+            2,
+            256,
+            2,
+            2
+          ],
+          "branch3": [
+            2,
+            192,
+            2,
+            2
+          ],
+          "conv": [
+            2,
+            64,
+            2,
+            2
+          ],
+          "avgpool": [
+            2,
+            64,
+            1,
+            1
+          ],
+          "fc2": [
+            2,
+            5
+          ]
+        }
+      }
+    },
+    "IDWPar_100": {
+      "cpu": {
+        "status": "PASS",
+        "return_type": "tuple",
+        "logits_shape": [
+          2,
+          5
+        ],
+        "finite": true,
+        "timing": 4.224512100219727,
+        "child_shapes": {
+          "branch1": [
+            2,
+            64,
+            2,
+            2
+          ],
+          "branch2": [
+            2,
+            256,
+            2,
+            2
+          ],
+          "branch3": [
+            2,
+            192,
+            2,
+            2
+          ],
+          "conv": [
+            2,
+            512,
+            2,
+            2
+          ],
+          "avgpool": [
+            2,
+            512,
+            1,
+            1
+          ],
+          "fc": [
+            2,
+            5
+          ]
+        }
+      },
+      "cuda": {
+        "status": "PASS",
+        "return_type": "tuple",
+        "logits_shape": [
+          2,
+          5
+        ],
+        "finite": true,
+        "timing": 1.659551978111267,
+        "child_shapes": {
+          "branch1": [
+            2,
+            64,
+            2,
+            2
+          ],
+          "branch2": [
+            2,
+            256,
+            2,
+            2
+          ],
+          "branch3": [
+            2,
+            192,
+            2,
+            2
+          ],
+          "conv": [
+            2,
+            512,
+            2,
+            2
+          ],
+          "avgpool": [
+            2,
+            512,
+            1,
+            1
+          ],
+          "fc": [
+            2,
+            5
+          ]
+        }
+      }
+    },
+    "IDWPar_075": {
+      "cpu": {
+        "status": "PASS",
+        "return_type": "tuple",
+        "logits_shape": [
+          2,
+          5
+        ],
+        "finite": true,
+        "timing": 0.9415680170059204,
+        "child_shapes": {
+          "branch1": [
+            2,
+            48,
+            2,
+            2
+          ],
+          "branch2": [
+            2,
+            192,
+            2,
+            2
+          ],
+          "branch3": [
+            2,
+            144,
+            2,
+            2
+          ],
+          "conv": [
+            2,
+            384,
+            2,
+            2
+          ],
+          "avgpool": [
+            2,
+            384,
+            1,
+            1
+          ],
+          "fc": [
+            2,
+            5
+          ]
+        }
+      },
+      "cuda": {
+        "status": "PASS",
+        "return_type": "tuple",
+        "logits_shape": [
+          2,
+          5
+        ],
+        "finite": true,
+        "timing": 0.8307520151138306,
+        "child_shapes": {
+          "branch1": [
+            2,
+            48,
+            2,
+            2
+          ],
+          "branch2": [
+            2,
+            192,
+            2,
+            2
+          ],
+          "branch3": [
+            2,
+            144,
+            2,
+            2
+          ],
+          "conv": [
+            2,
+            384,
+            2,
+            2
+          ],
+          "avgpool": [
+            2,
+            384,
+            1,
+            1
+          ],
+          "fc": [
+            2,
+            5
+          ]
+        }
+      }
+    },
+    "IDWPar_050": {
+      "cpu": {
+        "status": "PASS",
+        "return_type": "tuple",
+        "logits_shape": [
+          2,
+          5
+        ],
+        "finite": true,
+        "timing": 0.7464640140533447,
+        "child_shapes": {
+          "branch1": [
+            2,
+            32,
+            2,
+            2
+          ],
+          "branch2": [
+            2,
+            128,
+            2,
+            2
+          ],
+          "branch3": [
+            2,
+            96,
+            2,
+            2
+          ],
+          "conv": [
+            2,
+            256,
+            2,
+            2
+          ],
+          "avgpool": [
+            2,
+            256,
+            1,
+            1
+          ],
+          "fc": [
+            2,
+            5
+          ]
+        }
+      },
+      "cuda": {
+        "status": "PASS",
+        "return_type": "tuple",
+        "logits_shape": [
+          2,
+          5
+        ],
+        "finite": true,
+        "timing": 0.5662400126457214,
+        "child_shapes": {
+          "branch1": [
+            2,
+            32,
+            2,
+            2
+          ],
+          "branch2": [
+            2,
+            128,
+            2,
+            2
+          ],
+          "branch3": [
+            2,
+            96,
+            2,
+            2
+          ],
+          "conv": [
+            2,
+            256,
+            2,
+            2
+          ],
+          "avgpool": [
+            2,
+            256,
+            1,
+            1
+          ],
+          "fc": [
+            2,
+            5
+          ]
+        }
+      }
+    },
+    "ISTPar_100": {
+      "cpu": {
+        "status": "FAIL",
+        "error": "RuntimeError: Input and hidden tensors are not at the same device, found input tensor at cpu and hidden tensor at cuda:0",
+        "child_shapes": {}
+      },
+      "cuda": {
+        "status": "PASS",
+        "return_type": "tuple",
+        "logits_shape": [
+          2,
+          5
+        ],
+        "finite": true,
+        "timing": 2.333983898162842,
+        "child_shapes": {
+          "fc1": [
+            2,
+            5
+          ],
+          "branch1": [
+            2,
+            64,
+            2,
+            2
+          ],
+          "branch2": [
+            2,
+            256,
+            2,
+            2
+          ],
+          "branch3": [
+            2,
+            192,
+            2,
+            2
+          ],
+          "conv": [
+            2,
+            64,
+            2,
+            2
+          ],
+          "avgpool": [
+            2,
+            64,
+            1,
+            1
+          ],
+          "fc2": [
+            2,
+            5
+          ]
+        }
+      }
+    },
+    "ISTPar_075": {
+      "cpu": {
+        "status": "FAIL",
+        "error": "RuntimeError: Input and hidden tensors are not at the same device, found input tensor at cpu and hidden tensor at cuda:0",
+        "child_shapes": {}
+      },
+      "cuda": {
+        "status": "PASS",
+        "return_type": "tuple",
+        "logits_shape": [
+          2,
+          5
+        ],
+        "finite": true,
+        "timing": 0.2024639993906021,
+        "child_shapes": {
+          "fc1": [
+            2,
+            5
+          ],
+          "branch1": [
+            2,
+            48,
+            2,
+            2
+          ],
+          "branch2": [
+            2,
+            192,
+            2,
+            2
+          ],
+          "branch3": [
+            2,
+            144,
+            2,
+            2
+          ],
+          "conv": [
+            2,
+            64,
+            2,
+            2
+          ],
+          "avgpool": [
+            2,
+            64,
+            1,
+            1
+          ],
+          "fc2": [
+            2,
+            5
+          ]
+        }
+      }
+    },
+    "ISTPar_050": {
+      "cpu": {
+        "status": "FAIL",
+        "error": "RuntimeError: Input and hidden tensors are not at the same device, found input tensor at cpu and hidden tensor at cuda:0",
+        "child_shapes": {}
+      },
+      "cuda": {
+        "status": "PASS",
+        "return_type": "tuple",
+        "logits_shape": [
+          2,
+          5
+        ],
+        "finite": true,
+        "timing": 0.18880000710487366,
+        "child_shapes": {
+          "fc1": [
+            2,
+            5
+          ],
+          "branch1": [
+            2,
+            32,
+            2,
+            2
+          ],
+          "branch2": [
+            2,
+            128,
+            2,
+            2
+          ],
+          "branch3": [
+            2,
+            96,
+            2,
+            2
+          ],
+          "conv": [
+            2,
+            64,
+            2,
+            2
+          ],
+          "avgpool": [
+            2,
+            64,
+            1,
+            1
+          ],
+          "fc2": [
+            2,
+            5
+          ]
+        }
+      }
+    },
+    "CANet": {
+      "cpu": {
+        "status": "PASS",
+        "return_type": "Tensor",
+        "logits_shape": [
+          2,
+          5
+        ],
+        "finite": true,
+        "timing": null,
+        "child_shapes": {
+          "fc1": [
+            2,
+            16
+          ],
+          "fc2": [
+            2,
+            4
+          ]
+        }
+      }
+    },
+    "EfficientNetB0": {
+      "cpu": {
+        "status": "PASS",
+        "return_type": "Tensor",
+        "logits_shape": [
+          2,
+          5
+        ],
+        "finite": true,
+        "timing": null,
+        "child_shapes": {
+          "avgpool": [
+            2,
+            1280,
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "MobileNetV3Small": {
+      "cpu": {
+        "status": "PASS",
+        "return_type": "Tensor",
+        "logits_shape": [
+          2,
+          5
+        ],
+        "finite": true,
+        "timing": null,
+        "child_shapes": {
+          "avgpool": [
+            2,
+            576,
+            1,
+            1
+          ]
+        }
+      }
+    }
+  }
+}
