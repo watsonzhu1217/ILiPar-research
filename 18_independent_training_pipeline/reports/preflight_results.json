@@ -1,0 +1,1652 @@
+{
+  "status": "PASS",
+  "generated_utc": "2026-11-27T20:10:33.375705+00:00",
+  "git_base": "69b203110c773b1e1163a6a7cfd790e48014c618",
+  "environment": {
+    "python": "3.11.9",
+    "torch": "2.7.1+cu128",
+    "torchvision": "0.22.1+cu128",
+    "numpy": "2.4.6",
+    "cuda_runtime": "12.8",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "os": "Windows-10-10.0.26200-SP0",
+    "pid": 273144,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": false,
+    "deterministic_algorithms": false
+  },
+  "dataset": {
+    "dataset_run_id": "ilipar-bc-v1-full-20261127-223453",
+    "protocol_version": "ILiPar-B-C-v1.0",
+    "protocol_sha256": "c9db29cc33dec430932b7932c597a73f1ca940420511c5c1f54d4d9859c968c6",
+    "manifest_bytes": 910284916,
+    "manifest_sha256": "2bbbe75dc762093cc3810dd0455f30adb98fd9ccedc01317270d11a7ee3a842d",
+    "complete_images": 509835,
+    "expected_counts": {
+      "train": {
+        "normal": 164301,
+        "dos": 25303,
+        "fuzzy": 32550,
+        "gear": 41765,
+        "rpm": 45076
+      },
+      "val": {
+        "normal": 56110,
+        "dos": 7575,
+        "fuzzy": 6929,
+        "gear": 13658,
+        "rpm": 15194
+      },
+      "test": {
+        "normal": 58073,
+        "dos": 6870,
+        "fuzzy": 7849,
+        "gear": 13465,
+        "rpm": 15117
+      }
+    },
+    "test_pixels_read": false
+  },
+  "build_evidence": {
+    "complete": {
+      "manifest_sha256": "2bbbe75dc762093cc3810dd0455f30adb98fd9ccedc01317270d11a7ee3a842d",
+      "images": 509835,
+      "mode": "full",
+      "verification_sha256": "188e58b463efac5f5909659671b89c63ce3ba2eea29ca95b102abc642cda4ecf"
+    },
+    "run_meta_mode": "full",
+    "verification_images": 509835,
+    "independent_recheck_images": 509835
+  },
+  "sample_summary": {
+    "train": [
+      {
+        "path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/dos/dos_100.png",
+        "label": 1,
+        "shape": [
+          3,
+          9,
+          9
+        ],
+        "dtype": "torch.float32",
+        "min": 0.0,
+        "max": 1.0
+      },
+      {
+        "path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/fuzzy/fuzzy_100.png",
+        "label": 2,
+        "shape": [
+          3,
+          9,
+          9
+        ],
+        "dtype": "torch.float32",
+        "min": 0.0,
+        "max": 1.0
+      },
+      {
+        "path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/gear/gear_100.png",
+        "label": 3,
+        "shape": [
+          3,
+          9,
+          9
+        ],
+        "dtype": "torch.float32",
+        "min": 0.0,
+        "max": 1.0
+      },
+      {
+        "path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/normal/dos_1.png",
+        "label": 0,
+        "shape": [
+          3,
+          9,
+          9
+        ],
+        "dtype": "torch.float32",
+        "min": 0.0,
+        "max": 1.0
+      },
+      {
+        "path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/rpm/rpm_100.png",
+        "label": 4,
+        "shape": [
+          3,
+          9,
+          9
+        ],
+        "dtype": "torch.float32",
+        "min": 0.0,
+        "max": 1.0
+      }
+    ],
+    "val": [
+      {
+        "path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/dos/dos_61953.png",
+        "label": 1,
+        "shape": [
+          3,
+          9,
+          9
+        ],
+        "dtype": "torch.float32",
+        "min": 0.0,
+        "max": 1.0
+      },
+      {
+        "path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/fuzzy/fuzzy_65731.png",
+        "label": 2,
+        "shape": [
+          3,
+          9,
+          9
+        ],
+        "dtype": "torch.float32",
+        "min": 0.0,
+        "max": 1.0
+      },
+      {
+        "path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/gear/gear_100000.png",
+        "label": 3,
+        "shape": [
+          3,
+          9,
+          9
+        ],
+        "dtype": "torch.float32",
+        "min": 0.0,
+        "max": 1.0
+      },
+      {
+        "path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/normal/dos_61964.png",
+        "label": 0,
+        "shape": [
+          3,
+          9,
+          9
+        ],
+        "dtype": "torch.float32",
+        "min": 0.0,
+        "max": 1.0
+      },
+      {
+        "path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/rpm/rpm_100105.png",
+        "label": 4,
+        "shape": [
+          3,
+          9,
+          9
+        ],
+        "dtype": "torch.float32",
+        "min": 0.0,
+        "max": 1.0
+      }
+    ]
+  },
+  "models": {
+    "DWPar": {
+      "structure": {
+        "model": "DWPar",
+        "mode": null,
+        "parameters_original": 2427813,
+        "parameters_adapted": 2427813,
+        "keys_equal": true,
+        "shapes_equal": true
+      },
+      "source_sha256": "4bd33d83f1a79bf614effc067453db9b2f6fce532994819340a9e2ac1bf04582",
+      "temporal_order_mode": null,
+      "devices": {
+        "cpu": {
+          "dummy": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6373512744903564,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            }
+          },
+          "train": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.5951776504516602,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/dos/dos_100.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/fuzzy/fuzzy_100.png"
+            ]
+          },
+          "val": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.5941669940948486,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/dos/dos_61953.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/fuzzy/fuzzy_65731.png"
+            ]
+          }
+        },
+        "cuda:0": {
+          "dummy": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.596436858177185,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            }
+          },
+          "train": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.625539779663086,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/dos/dos_100.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/fuzzy/fuzzy_100.png"
+            ]
+          },
+          "val": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.625814437866211,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/dos/dos_61953.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/fuzzy/fuzzy_65731.png"
+            ]
+          }
+        }
+      }
+    },
+    "STPar": {
+      "structure": {
+        "model": "STPar",
+        "mode": "correct",
+        "parameters_original": 374410,
+        "parameters_adapted": 374410,
+        "keys_equal": true,
+        "shapes_equal": true
+      },
+      "source_sha256": "e25ff0c2d14478150699a193afb58b0fb37c2e18f8bc53da5e44e5cdc8e2476d",
+      "temporal_order_mode": "correct",
+      "devices": {
+        "cpu": {
+          "dummy": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.5973169803619385,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            }
+          },
+          "train": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6769059896469116,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/fuzzy/fuzzy_100.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/gear/gear_100.png"
+            ]
+          },
+          "val": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.675797462463379,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/fuzzy/fuzzy_65731.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/gear/gear_100000.png"
+            ]
+          }
+        },
+        "cuda:0": {
+          "dummy": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.5627918243408203,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            }
+          },
+          "train": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6514685153961182,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/fuzzy/fuzzy_100.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/gear/gear_100.png"
+            ]
+          },
+          "val": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.652646541595459,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/fuzzy/fuzzy_65731.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/gear/gear_100000.png"
+            ]
+          }
+        }
+      }
+    },
+    "IDWPar_100": {
+      "structure": {
+        "model": "IDWPar_100",
+        "mode": null,
+        "parameters_original": 2430117,
+        "parameters_adapted": 2430117,
+        "keys_equal": true,
+        "shapes_equal": true
+      },
+      "source_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+      "temporal_order_mode": null,
+      "devices": {
+        "cpu": {
+          "dummy": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6044600009918213,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            }
+          },
+          "train": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6392840147018433,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/gear/gear_100.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/normal/dos_1.png"
+            ]
+          },
+          "val": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.638339638710022,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/gear/gear_100000.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/normal/dos_61964.png"
+            ]
+          }
+        },
+        "cuda:0": {
+          "dummy": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.603757619857788,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            }
+          },
+          "train": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.598360300064087,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/gear/gear_100.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/normal/dos_1.png"
+            ]
+          },
+          "val": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.598006010055542,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/gear/gear_100000.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/normal/dos_61964.png"
+            ]
+          }
+        }
+      }
+    },
+    "IDWPar_075": {
+      "structure": {
+        "model": "IDWPar_075",
+        "mode": null,
+        "parameters_original": 1370045,
+        "parameters_adapted": 1370045,
+        "keys_equal": true,
+        "shapes_equal": true
+      },
+      "source_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+      "temporal_order_mode": null,
+      "devices": {
+        "cpu": {
+          "dummy": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6299452781677246,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            }
+          },
+          "train": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6280484199523926,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/normal/dos_1.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/rpm/rpm_100.png"
+            ]
+          },
+          "val": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6271638870239258,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/normal/dos_61964.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/rpm/rpm_100105.png"
+            ]
+          }
+        },
+        "cuda:0": {
+          "dummy": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6330450773239136,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            }
+          },
+          "train": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.637609601020813,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/normal/dos_1.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/rpm/rpm_100.png"
+            ]
+          },
+          "val": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6391123533248901,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/normal/dos_61964.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/rpm/rpm_100105.png"
+            ]
+          }
+        }
+      }
+    },
+    "IDWPar_050": {
+      "structure": {
+        "model": "IDWPar_050",
+        "mode": null,
+        "parameters_original": 611669,
+        "parameters_adapted": 611669,
+        "keys_equal": true,
+        "shapes_equal": true
+      },
+      "source_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+      "temporal_order_mode": null,
+      "devices": {
+        "cpu": {
+          "dummy": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6486122608184814,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            }
+          },
+          "train": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.5990726947784424,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/rpm/rpm_100.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/dos/dos_100.png"
+            ]
+          },
+          "val": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.5990979671478271,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/rpm/rpm_100105.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/dos/dos_61953.png"
+            ]
+          }
+        },
+        "cuda:0": {
+          "dummy": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6140766143798828,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            }
+          },
+          "train": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.5884745121002197,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/rpm/rpm_100.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/dos/dos_100.png"
+            ]
+          },
+          "val": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.5878140926361084,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/rpm/rpm_100105.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/dos/dos_61953.png"
+            ]
+          }
+        }
+      }
+    },
+    "ISTPar_100": {
+      "structure": {
+        "model": "ISTPar_100",
+        "mode": "correct",
+        "parameters_original": 373226,
+        "parameters_adapted": 373226,
+        "keys_equal": true,
+        "shapes_equal": true
+      },
+      "source_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+      "temporal_order_mode": "correct",
+      "devices": {
+        "cpu": {
+          "dummy": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.5760403871536255,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            }
+          },
+          "train": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6334154605865479,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/dos/dos_100.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/fuzzy/fuzzy_100.png"
+            ]
+          },
+          "val": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6304714679718018,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/dos/dos_61953.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/fuzzy/fuzzy_65731.png"
+            ]
+          }
+        },
+        "cuda:0": {
+          "dummy": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.5678198337554932,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            }
+          },
+          "train": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6840215921401978,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/dos/dos_100.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/fuzzy/fuzzy_100.png"
+            ]
+          },
+          "val": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6947797536849976,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/dos/dos_61953.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/fuzzy/fuzzy_65731.png"
+            ]
+          }
+        }
+      }
+    },
+    "ISTPar_075": {
+      "structure": {
+        "model": "ISTPar_075",
+        "mode": "correct",
+        "parameters_original": 272514,
+        "parameters_adapted": 272514,
+        "keys_equal": true,
+        "shapes_equal": true
+      },
+      "source_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+      "temporal_order_mode": "correct",
+      "devices": {
+        "cpu": {
+          "dummy": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6128555536270142,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            }
+          },
+          "train": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6493114233016968,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/fuzzy/fuzzy_100.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/gear/gear_100.png"
+            ]
+          },
+          "val": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6630756855010986,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/fuzzy/fuzzy_65731.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/gear/gear_100000.png"
+            ]
+          }
+        },
+        "cuda:0": {
+          "dummy": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.591764211654663,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            }
+          },
+          "train": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6041886806488037,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/fuzzy/fuzzy_100.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/gear/gear_100.png"
+            ]
+          },
+          "val": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6127077341079712,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/fuzzy/fuzzy_65731.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/gear/gear_100000.png"
+            ]
+          }
+        }
+      }
+    },
+    "ISTPar_050": {
+      "structure": {
+        "model": "ISTPar_050",
+        "mode": "correct",
+        "parameters_original": 178586,
+        "parameters_adapted": 178586,
+        "keys_equal": true,
+        "shapes_equal": true
+      },
+      "source_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+      "temporal_order_mode": "correct",
+      "devices": {
+        "cpu": {
+          "dummy": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.587842345237732,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            }
+          },
+          "train": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.5184142589569092,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/gear/gear_100.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/normal/dos_1.png"
+            ]
+          },
+          "val": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.5281226634979248,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/gear/gear_100000.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/normal/dos_61964.png"
+            ]
+          }
+        },
+        "cuda:0": {
+          "dummy": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.5984039306640625,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            }
+          },
+          "train": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6980557441711426,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/gear/gear_100.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/normal/dos_1.png"
+            ]
+          },
+          "val": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6979007720947266,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/gear/gear_100000.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/normal/dos_61964.png"
+            ]
+          }
+        }
+      }
+    },
+    "CANet": {
+      "structure": {
+        "model": "CANet",
+        "mode": "correct",
+        "parameters_original": 6125,
+        "parameters_adapted": 6125,
+        "keys_equal": true,
+        "shapes_equal": true
+      },
+      "source_sha256": "defaa6c3e44cf5de1f4fdc27d45ffd4cdcdfdfe961ebf57b61d1f061d1108c1d",
+      "temporal_order_mode": "correct",
+      "devices": {
+        "cpu": {
+          "dummy": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6777325868606567,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            }
+          },
+          "train": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6777039766311646,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/normal/dos_1.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/rpm/rpm_100.png"
+            ]
+          },
+          "val": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6767768859863281,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/normal/dos_61964.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/rpm/rpm_100105.png"
+            ]
+          }
+        },
+        "cuda:0": {
+          "dummy": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.8320566415786743,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            }
+          },
+          "train": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.8345587253570557,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/normal/dos_1.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/rpm/rpm_100.png"
+            ]
+          },
+          "val": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.8345993757247925,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/normal/dos_61964.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/rpm/rpm_100105.png"
+            ]
+          }
+        }
+      }
+    },
+    "EfficientNetB0": {
+      "structure": {
+        "model": "EfficientNetB0",
+        "mode": null,
+        "parameters_original": 4013953,
+        "parameters_adapted": 4013953,
+        "keys_equal": true,
+        "shapes_equal": true
+      },
+      "source_sha256": "82ab00b845962b8fe7656c6c2f6d5ec5b6d3c623663218a6ac0d346789ad15e2",
+      "temporal_order_mode": null,
+      "devices": {
+        "cpu": {
+          "dummy": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6094379425048828,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            }
+          },
+          "train": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6094379425048828,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/rpm/rpm_100.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/dos/dos_100.png"
+            ]
+          },
+          "val": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6094379425048828,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/rpm/rpm_100105.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/dos/dos_61953.png"
+            ]
+          }
+        },
+        "cuda:0": {
+          "dummy": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6094379425048828,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            }
+          },
+          "train": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6094379425048828,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/rpm/rpm_100.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/dos/dos_100.png"
+            ]
+          },
+          "val": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6094379425048828,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/rpm/rpm_100105.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/dos/dos_61953.png"
+            ]
+          }
+        }
+      }
+    },
+    "MobileNetV3Small": {
+      "structure": {
+        "model": "MobileNetV3Small",
+        "mode": null,
+        "parameters_original": 1522981,
+        "parameters_adapted": 1522981,
+        "keys_equal": true,
+        "shapes_equal": true
+      },
+      "source_sha256": "41b786d5a5c62a0a9ea9cefca4e8e5bf6c5ffb33d00c3c67defdd65672e1819b",
+      "temporal_order_mode": null,
+      "devices": {
+        "cpu": {
+          "dummy": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6094379425048828,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            }
+          },
+          "train": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6094379425048828,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/dos/dos_100.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/fuzzy/fuzzy_100.png"
+            ]
+          },
+          "val": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6094379425048828,
+            "devices": {
+              "model": "cpu",
+              "input": "cpu",
+              "labels": "cpu",
+              "logits": "cpu",
+              "loss": "cpu"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/dos/dos_61953.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/fuzzy/fuzzy_65731.png"
+            ]
+          }
+        },
+        "cuda:0": {
+          "dummy": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6094379425048828,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            }
+          },
+          "train": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6094379425048828,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/dos/dos_100.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/fuzzy/fuzzy_100.png"
+            ]
+          },
+          "val": {
+            "logits_shape": [
+              2,
+              5
+            ],
+            "finite_loss": true,
+            "loss_value": 1.6094379425048828,
+            "devices": {
+              "model": "cuda:0",
+              "input": "cuda:0",
+              "labels": "cuda:0",
+              "logits": "cuda:0",
+              "loss": "cuda:0"
+            },
+            "sample_paths": [
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/dos/dos_61953.png",
+              "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/fuzzy/fuzzy_65731.png"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "temporal_matrix": {
+    "raw_shape": [
+      27,
+      9
+    ],
+    "tensor_shape": [
+      1,
+      3,
+      9,
+      9
+    ],
+    "correct_shape": [
+      1,
+      27,
+      9
+    ],
+    "correct_matches": 243,
+    "historical_matches": 3,
+    "historical_mismatches": 240
+  },
+  "historical_order_equivalence": {
+    "DWPar": {
+      "status": "PASS",
+      "device": "cuda:0",
+      "max_abs": 0.0,
+      "rtol": 1e-05,
+      "atol": 1e-06,
+      "state_keys_equal": true
+    },
+    "STPar": {
+      "status": "PASS",
+      "device": "cuda:0",
+      "max_abs": 0.0,
+      "rtol": 1e-05,
+      "atol": 1e-06,
+      "state_keys_equal": true
+    },
+    "IDWPar_100": {
+      "status": "PASS",
+      "device": "cuda:0",
+      "max_abs": 0.0,
+      "rtol": 1e-05,
+      "atol": 1e-06,
+      "state_keys_equal": true
+    },
+    "IDWPar_075": {
+      "status": "PASS",
+      "device": "cuda:0",
+      "max_abs": 0.0,
+      "rtol": 1e-05,
+      "atol": 1e-06,
+      "state_keys_equal": true
+    },
+    "IDWPar_050": {
+      "status": "PASS",
+      "device": "cuda:0",
+      "max_abs": 0.0,
+      "rtol": 1e-05,
+      "atol": 1e-06,
+      "state_keys_equal": true
+    },
+    "ISTPar_100": {
+      "status": "PASS",
+      "device": "cuda:0",
+      "max_abs": 0.0,
+      "rtol": 1e-05,
+      "atol": 1e-06,
+      "state_keys_equal": true
+    },
+    "ISTPar_075": {
+      "status": "PASS",
+      "device": "cuda:0",
+      "max_abs": 0.0,
+      "rtol": 1e-05,
+      "atol": 1e-06,
+      "state_keys_equal": true
+    },
+    "ISTPar_050": {
+      "status": "PASS",
+      "device": "cuda:0",
+      "max_abs": 0.0,
+      "rtol": 1e-05,
+      "atol": 1e-06,
+      "state_keys_equal": true
+    },
+    "CANet": {
+      "status": "PASS",
+      "device": "cpu",
+      "max_abs": 0.0,
+      "rtol": 1e-05,
+      "atol": 1e-06,
+      "state_keys_equal": true
+    }
+  },
+  "test_pixels_read": false,
+  "backward_calls": 0,
+  "optimizer_steps": 0,
+  "formal_checkpoints_written": 0
+}

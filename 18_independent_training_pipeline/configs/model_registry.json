@@ -1,0 +1,245 @@
+{
+  "schema_version": "round18-model-registry-v1",
+  "round17_base": "69b203110c773b1e1163a6a7cfd790e48014c618",
+  "models": {
+    "DWPar": {
+      "source": "LiPar-main/DWParNet/par_DWconv2.py",
+      "source_sha256": "4bd33d83f1a79bf614effc067453db9b2f6fce532994819340a9e2ac1bf04582",
+      "class_or_factory": "ParDW",
+      "category": "space",
+      "constructor_positional_args": [
+        5
+      ],
+      "adapter": "spatial",
+      "parameters": 2427813,
+      "trainable": 2427813,
+      "input_shape_chw": [
+        3,
+        9,
+        9
+      ],
+      "output_classes": 5,
+      "temporal_modes": []
+    },
+    "STPar": {
+      "source": "LiPar-main/STParNet/par_DW_LSTM4.py",
+      "source_sha256": "e25ff0c2d14478150699a193afb58b0fb37c2e18f8bc53da5e44e5cdc8e2476d",
+      "class_or_factory": "ParDWLSTM",
+      "category": "spatiotemporal",
+      "constructor_positional_args": [
+        9,
+        32,
+        2,
+        5
+      ],
+      "adapter": "temporal",
+      "parameters": 374410,
+      "trainable": 374410,
+      "input_shape_chw": [
+        3,
+        9,
+        9
+      ],
+      "output_classes": 5,
+      "temporal_modes": [
+        "historical",
+        "correct"
+      ]
+    },
+    "IDWPar_100": {
+      "source": "LiPar-main/new/DW_new/DWpar_new.py",
+      "source_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+      "class_or_factory": "ParDW_100",
+      "category": "space",
+      "constructor_positional_args": [
+        5
+      ],
+      "adapter": "spatial",
+      "parameters": 2430117,
+      "trainable": 2430117,
+      "input_shape_chw": [
+        3,
+        9,
+        9
+      ],
+      "output_classes": 5,
+      "temporal_modes": []
+    },
+    "IDWPar_075": {
+      "source": "LiPar-main/new/DW_new/DWpar_new.py",
+      "source_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+      "class_or_factory": "ParDW_075",
+      "category": "space",
+      "constructor_positional_args": [
+        5
+      ],
+      "adapter": "spatial",
+      "parameters": 1370045,
+      "trainable": 1370045,
+      "input_shape_chw": [
+        3,
+        9,
+        9
+      ],
+      "output_classes": 5,
+      "temporal_modes": []
+    },
+    "IDWPar_050": {
+      "source": "LiPar-main/new/DW_new/DWpar_new.py",
+      "source_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+      "class_or_factory": "ParDW_050",
+      "category": "space",
+      "constructor_positional_args": [
+        5
+      ],
+      "adapter": "spatial",
+      "parameters": 611669,
+      "trainable": 611669,
+      "input_shape_chw": [
+        3,
+        9,
+        9
+      ],
+      "output_classes": 5,
+      "temporal_modes": []
+    },
+    "ISTPar_100": {
+      "source": "LiPar-main/new/ST_new/STpar_new.py",
+      "source_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+      "class_or_factory": "ParST_100",
+      "category": "spatiotemporal",
+      "constructor_positional_args": [
+        9,
+        32,
+        2,
+        5
+      ],
+      "adapter": "temporal",
+      "parameters": 373226,
+      "trainable": 373226,
+      "input_shape_chw": [
+        3,
+        9,
+        9
+      ],
+      "output_classes": 5,
+      "temporal_modes": [
+        "historical",
+        "correct"
+      ]
+    },
+    "ISTPar_075": {
+      "source": "LiPar-main/new/ST_new/STpar_new.py",
+      "source_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+      "class_or_factory": "ParST_075",
+      "category": "spatiotemporal",
+      "constructor_positional_args": [
+        9,
+        32,
+        2,
+        5
+      ],
+      "adapter": "temporal",
+      "parameters": 272514,
+      "trainable": 272514,
+      "input_shape_chw": [
+        3,
+        9,
+        9
+      ],
+      "output_classes": 5,
+      "temporal_modes": [
+        "historical",
+        "correct"
+      ]
+    },
+    "ISTPar_050": {
+      "source": "LiPar-main/new/ST_new/STpar_new.py",
+      "source_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+      "class_or_factory": "ParST_050",
+      "category": "spatiotemporal",
+      "constructor_positional_args": [
+        9,
+        32,
+        2,
+        5
+      ],
+      "adapter": "temporal",
+      "parameters": 178586,
+      "trainable": 178586,
+      "input_shape_chw": [
+        3,
+        9,
+        9
+      ],
+      "output_classes": 5,
+      "temporal_modes": [
+        "historical",
+        "correct"
+      ]
+    },
+    "CANet": {
+      "source": "LiPar-main/BaselineModels/CANet/CANet.py",
+      "source_sha256": "defaa6c3e44cf5de1f4fdc27d45ffd4cdcdfdfe961ebf57b61d1f061d1108c1d",
+      "class_or_factory": "CANet",
+      "category": "baseline",
+      "constructor_positional_args": [
+        9,
+        32,
+        1,
+        5
+      ],
+      "adapter": "canet",
+      "parameters": 6125,
+      "trainable": 6125,
+      "input_shape_chw": [
+        3,
+        9,
+        9
+      ],
+      "output_classes": 5,
+      "temporal_modes": [
+        "historical",
+        "correct"
+      ]
+    },
+    "EfficientNetB0": {
+      "source": "LiPar-main/BaselineModels/EfficientNet/EfficientNet.py",
+      "source_sha256": "82ab00b845962b8fe7656c6c2f6d5ec5b6d3c623663218a6ac0d346789ad15e2",
+      "class_or_factory": "efficientnet_b0",
+      "category": "baseline",
+      "constructor_positional_args": [
+        5
+      ],
+      "adapter": "none",
+      "parameters": 4013953,
+      "trainable": 4013953,
+      "input_shape_chw": [
+        3,
+        9,
+        9
+      ],
+      "output_classes": 5,
+      "temporal_modes": []
+    },
+    "MobileNetV3Small": {
+      "source": "LiPar-main/BaselineModels/MobileNetV3/model_v3.py",
+      "source_sha256": "41b786d5a5c62a0a9ea9cefca4e8e5bf6c5ffb33d00c3c67defdd65672e1819b",
+      "class_or_factory": "mobilenet_v3_small",
+      "category": "baseline",
+      "constructor_positional_args": [
+        5
+      ],
+      "adapter": "none",
+      "parameters": 1522981,
+      "trainable": 1522981,
+      "input_shape_chw": [
+        3,
+        9,
+        9
+      ],
+      "output_classes": 5,
+      "temporal_modes": []
+    }
+  }
+}
