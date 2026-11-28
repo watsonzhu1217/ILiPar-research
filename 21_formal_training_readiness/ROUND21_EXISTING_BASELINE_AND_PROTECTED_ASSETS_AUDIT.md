@@ -1,0 +1,7 @@
+# Round 21 baseline and protected assets
+
+The starting local and authenticated Private remote branch were both `d4d2a034e5f3c171d3b478e0bdd0f0d3ee9f08d2`; its parent is Round 20 source commit `9ba3ffb152b54e9bb6f31f66d70170befc60fb8b`. Remote `main` remains `15a35b9944cc11ed698324566dcc13b9481a8dac`. The initial worktree was clean. Round 21 branch `audit/21-formal-training-readiness` was created directly from that result commit.
+
+Protected sources are `18_independent_training_pipeline/`, `19_training_chain_validation/`, `20_training_protocol_hardening/`, `LiPar-main/` and `LiPar-main_new/`. Frozen protocol is `11_dataset_builder_pilot/frozen_protocol_v1.json`; official dataset and full manifest are in Git-ignored `data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/`. New probes only read them. Round 21's `outputs/` is independently ignored and may contain only new run IDs. No historical checkpoint is loaded, modified or overwritten.
+
+Current environment read on 2026-11-28: Python 3.11.9, torch 2.7.1+cu128, torchvision 0.22.1+cu128, NumPy 2.4.6, CUDA 12.8, RTX 5060 Laptop GPU, 8,546,484,224 total GPU bytes, 7,283,408,896 free bytes at check, cuDNN 90701, NVIDIA driver 573.22, Windows build 26200. The ordinary inspection process had no `CUBLAS_WORKSPACE_CONFIG` or `PYTHONHASHSEED`, deterministic algorithms were off and cuDNN TF32 was on. Strict probe children must set these variables before torch import and use Round 20 `seed_strict()`; this ordinary-process observation is not itself a strict CUDA probe.
