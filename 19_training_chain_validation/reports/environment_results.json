@@ -1,0 +1,22 @@
+{
+  "code_commit": "4b4f5a8c334689e42110bc83cd798bb56173a857",
+  "run_id": "r19-gradient-20261128-153557",
+  "runtime_environment_record_before_seed_all": {
+    "python": "3.11.9",
+    "torch": "2.7.1+cu128",
+    "torchvision": "0.22.1+cu128",
+    "numpy": "2.4.6",
+    "cuda_runtime": "12.8",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "os": "Windows-10-10.0.26200-SP0",
+    "pid": 273912,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": false,
+    "deterministic_algorithms": false
+  },
+  "warning": "cuBLAS deterministic behavior warning during first backward; seed_all enables warn_only deterministic mode after environment record",
+  "powershell_wrapper_exit_code": 1,
+  "synthetic_stderr_probe_reproduced_exit_code_1_without_child_failure": true,
+  "test_pixels_read": false
+}

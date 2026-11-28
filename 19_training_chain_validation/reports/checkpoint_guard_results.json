@@ -1,0 +1,99 @@
+{
+  "status": "PASS",
+  "identity_negative_fields_tested": [
+    "model_name",
+    "model_source_sha256",
+    "experiment_id",
+    "git_commit",
+    "temporal_order_mode",
+    "class_order",
+    "class_to_index",
+    "dataset_run_id",
+    "protocol_version",
+    "protocol_sha256",
+    "manifest_sha256",
+    "transform_config",
+    "seed"
+  ],
+  "unit_test": "test_checkpoint_full_identity_and_all_negative_fields",
+  "models": [
+    {
+      "model_name": "DWPar",
+      "checkpoint_sha256": "de6657ca05364f95e7d21da592e8a6d4cc66c64853ee40df48e5dd047a05a5b1",
+      "checkpoint_bytes": 9755635,
+      "restored_exact": true,
+      "temporary_removed": true
+    },
+    {
+      "model_name": "STPar",
+      "checkpoint_sha256": "440ce1686d7f0931ddf854320070fcf6c1f5fc0f9a84332aad53ade70b7d6062",
+      "checkpoint_bytes": 1540138,
+      "restored_exact": true,
+      "temporary_removed": true
+    },
+    {
+      "model_name": "IDWPar_100",
+      "checkpoint_sha256": "5e7d004591af8da92ffa8e5f7efc75b40b5d01e9c6d4a5554320496832a969a6",
+      "checkpoint_bytes": 9784727,
+      "restored_exact": true,
+      "temporary_removed": true
+    },
+    {
+      "model_name": "IDWPar_075",
+      "checkpoint_sha256": "c950241816f8be08cb343617cbfa678bc11829ab301e15eeb850545658b3a744",
+      "checkpoint_bytes": 5537879,
+      "restored_exact": true,
+      "temporary_removed": true
+    },
+    {
+      "model_name": "IDWPar_050",
+      "checkpoint_sha256": "20b35acc161a6ef51fa86a4a5f19dea2c0760f14aee01b37752562d5d1c61b70",
+      "checkpoint_bytes": 2499671,
+      "restored_exact": true,
+      "temporary_removed": true
+    },
+    {
+      "model_name": "ISTPar_100",
+      "checkpoint_sha256": "0ffb12cb63b47c12b8c395ddf255013d2355915eb96ba707edb828fafa21ac8f",
+      "checkpoint_bytes": 1555281,
+      "restored_exact": true,
+      "temporary_removed": true
+    },
+    {
+      "model_name": "ISTPar_075",
+      "checkpoint_sha256": "6fb5e396f12177641797775b5170bff829445d1b2e9507546052f3285f3bbd61",
+      "checkpoint_bytes": 1146897,
+      "restored_exact": true,
+      "temporary_removed": true
+    },
+    {
+      "model_name": "ISTPar_050",
+      "checkpoint_sha256": "edf89f687b8bbb86213a91662b33d2135067bbc9512d2a556dba850ceac9e32f",
+      "checkpoint_bytes": 767505,
+      "restored_exact": true,
+      "temporary_removed": true
+    },
+    {
+      "model_name": "CANet",
+      "checkpoint_sha256": "bd9065b1d3e9a7c88ca564e154628d30bb9162a1292757688b20d368b18f5302",
+      "checkpoint_bytes": 29265,
+      "restored_exact": true,
+      "temporary_removed": true
+    },
+    {
+      "model_name": "EfficientNetB0",
+      "checkpoint_sha256": "dd5c1b369eed0c3878188cec28122b287973b3cfe7c8a02b32cea5cfc4f1e2d4",
+      "checkpoint_bytes": 16358127,
+      "restored_exact": true,
+      "temporary_removed": true
+    },
+    {
+      "model_name": "MobileNetV3Small",
+      "checkpoint_sha256": "494cfefe8ca437495d03cd7f2569a60c2a80fe082a9c7876d3754fc6659d4f4c",
+      "checkpoint_bytes": 6225879,
+      "restored_exact": true,
+      "temporary_removed": true
+    }
+  ],
+  "temp_checkpoint_files_remaining": 0
+}

@@ -16,4 +16,4 @@ Expected counts from `18_independent_training_pipeline/pipeline/constants.py:17-
 | Val | 56110 | 7575 | 6929 | 13658 | 15194 | 99466 |
 | Test | 58073 | 6870 | 7849 | 13465 | 15117 | 101374 |
 
-These are **expected** counts until `scripts/run_inventory.py` finishes its real filesystem enumeration. Count mismatch stops the gradient stage; metadata alone is insufficient.
+These frozen expected counts were independently matched against all 15 actual filesystem cells by `scripts/run_inventory.py` before the gradient run. The measured counts, per-cell enumeration times, file-type checks and reader results are in `reports/dataset_inventory.json`; the full result is described in `ROUND19_DATA_INVENTORY_AUDIT.md`. Count mismatch would have stopped the gradient stage; metadata alone was insufficient.

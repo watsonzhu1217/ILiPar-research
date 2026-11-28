@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "code_commit": "4b4f5a8c334689e42110bc83cd798bb56173a857",
+  "run_id": "r19-gradient-20261128-153557",
+  "checks": {
+    "actual_cell_counts": 15,
+    "actual_png": 509835,
+    "train_loader_samples": 308995,
+    "val_loader_samples": 99466,
+    "fixed_samples": 10,
+    "registered_models": 11,
+    "models_one_step_passed": 11,
+    "temporary_checkpoint_files_remaining": 0,
+    "unit_tests_passed": 12,
+    "early_stopping_tests_passed": 6,
+    "test_pixels_read": false,
+    "formal_training_executed": false,
+    "result_copies_byte_identical": true
+  },
+  "artifact_sha256": {
+    "dataset_inventory": "65300eeb14ac4369b0cf354ee77d2f907c52266cbfd7317aaa8c84c86845c2ea",
+    "fixed_sample_manifest": "e15ac922a91f267b49c377e85fddbd5b40c22b6c7dd08767d7d5656c36b128cb",
+    "gradient_smoke_results": "c98f2e74d65eda4bac52c1feca301d41dac63d9f73ab0c8c497f40558d9fdd21"
+  },
+  "limitations": [
+    "No full epoch or test inference",
+    "Original Python child exit code not captured independently from PowerShell Tee-Object wrapper",
+    "cuBLAS deterministic warning; bitwise reproducibility not established"
+  ]
+}

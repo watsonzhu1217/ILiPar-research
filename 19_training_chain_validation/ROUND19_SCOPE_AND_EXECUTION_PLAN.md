@@ -14,3 +14,7 @@ No complete epoch, multi-batch training, hyperparameter search, historical-weigh
 ## Stop conditions
 
 `r19/config_guard.py:git_guard()` requires exact Round 19 branch/SHA, empty porcelain status and ignored outputs. `r19/inventory.py:inventory_all_cells()` checks 15 actual filesystem cells and aborts on count/format/reparse/zero-byte anomalies. `scripts/gradient_smoke.py` aborts before updates on identity, CUDA or sample mismatch; a used run ID cannot be reused. A model-specific failure is logged once without retry; CUDA/OOM/driver failure stops the entire sequence.
+
+## Actual staged execution
+
+The source-stage commit is `4b4f5a8c334689e42110bc83cd798bb56173a857`, directly descended from the required baseline and independently confirmed at `origin/audit/19-training-chain-validation` before any gradient operation. Twelve unit tests and 11 model source/state checks passed (`reports/unit_test_results.json`, `reports/model_registry_check.json`). The second-stage run ID is `r19-gradient-20261128-153557`; its ignored config records the source SHA and keeps `training_authorized=false` (`outputs/configs/r19-gradient-20261128-153557.json`). Actual inventory and gradient findings are in `reports/dataset_inventory.json` and `reports/gradient_smoke_results.json`. No model was retried.

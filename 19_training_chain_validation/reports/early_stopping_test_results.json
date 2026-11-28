@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "tests_run": 6,
+  "test_names": [
+    "test_continuous_improvement",
+    "test_decline_counts_bad_epochs",
+    "test_equal_scores_do_not_reset",
+    "test_exact_patience_boundary",
+    "test_improvement_after_plateau_resets",
+    "test_min_delta_and_invalid_values"
+  ],
+  "unit_test_results_source": "reports/unit_test_results.json",
+  "gradient_steps": 0
+}

@@ -2,10 +2,10 @@
 
 ## CURRENT PROJECT STATUS
 
-- Latest completed work: Round 18 independent training pipeline and bounded pre-training validation, `18_independent_training_pipeline/`.
+- Latest completed work: Round 19 bounded training-chain validation, `../19_training_chain_validation/`.
 - Formal dataset: 509,835 RGB 9x9 PNGs, `ILiPar-B-C-v1.0`, at `../data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/`; source build archived in `../16_full_build_execution/`.
-- Eleven registered models passed CPU/CUDA no-grad forward/loss checks; 15 unit tests passed. Engineering verdict: CONDITIONAL GO. Formal training: NOT AUTHORIZED / NOT EXECUTED.
-- Next decision: approve explicit research settings and a separate bounded training-chain test before formal model comparison.
+- Fifteen actual filesystem cells matched the frozen counts. All 11 registered models completed one CUDA backward/Adam step and temporary checkpoint restore. Twelve unit tests passed. The engineering verdict is `BOUNDED GRADIENT SMOKE TEST PASSED` with documented reproducibility caveats. Formal full-epoch training remains NOT AUTHORIZED / NOT EXECUTED.
+- Next decision: review formal research settings, deterministic CUDA setup and trainer integration, then seek separate authorization.
 
 ## HISTORICAL PROJECT STATUS (ROUND 16 SNAPSHOT)
 
@@ -37,6 +37,7 @@
 | 16 正式构建成果归档 | `16_full_build_execution/` | 归档 509,835 图正式构建的小型证据并更新项目索引 | `ROUND16_SUMMARY.md`、`SHA256SUMS.txt`、`ROUND16_ARCHIVE_AND_SYNC_REPORT.md` | 已归档；`data/16-full-build-execution-archive` `16ed79579e13a3cedbec08dafb2f03626a930bd6`；同步报告另作后续文档提交 | → 后续数据集复核与模型实验 |
 | 17 模型源码与训练链路审计 | `17_model_source_training_audit/` | 映射原始/改进/基线模型，核查权重、标签、时序输入与训练阻断项 | `ROUND17_FINAL_SUMMARY.md`、`ROUND17_MODEL_ARCHITECTURE_AUDIT.md`、`ROUND17_BLOCKERS_AND_GO_NO_GO.md`、小型 JSON/CSV | 已归档；`audit/17-model-source-training-chain` 审计成果提交 `bdf40f4b509df29a1991d2b347957294b865be6b`，父提交 `be53856863ae0f0cdb66219dd069bcce8b0551dd`；本索引 SHA 记录另作后续文档提交 | → 后续独立训练入口和科研方案审核 |
 | 18 Independent training pipeline | `18_independent_training_pipeline/` | Bind frozen data/labels, 11-model registry, temporal and device adapters, guarded trainer and bounded preflight | `ROUND18_FINAL_SUMMARY.md`, `ROUND18_PRETRAINING_VALIDATION_REPORT.md`, `reports/preflight_results.json` | Archived; `audit/18-independent-training-pipeline` audit commit `670d2e43408adddad63615ad3c2606fe7c05947b`; index update is a subsequent document commit | -> Separate research settings review and training authorization |
+| 19 Bounded gradient-chain validation | `19_training_chain_validation/` | Verify actual dataset files, train/val loaders, guards and one CUDA Adam step in each of 11 models | `ROUND19_FINAL_GO_NO_GO.md`, `ROUND19_TRAINING_CHAIN_VALIDATION.md`, small JSON results | Source-stage commit `4b4f5a8c334689e42110bc83cd798bb56173a857`; result-stage commit is the final tip of `audit/19-training-chain-validation` (see Git remote ref); bounded engineering PASS, formal training not authorized | -> Separate formal experiment protocol review |
 
 第 01–12 轮使用原有根目录文件夹。第 13–15 轮脚本涉及相对路径、导入或配置引用；如未来拟迁移，应逐项审查这些依赖并制定迁移方案，本轮不执行物理迁移。正式数据集和历史 `outputs/` 均保留原位。
 
