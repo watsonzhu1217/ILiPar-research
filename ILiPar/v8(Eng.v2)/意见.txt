@@ -1,0 +1,3 @@
+1、考虑一下在摘要以及引言部分补充一句：“Unlike traditional pruning methods, ILiPar preserves original data information through multi-scale feature fusion and re-parameterization.”以强化方法创新与问题解决的逻辑关联。
+2、“In the face of such security threats, lightweight intrusion detection models are typically utilized to address them.”可否改为“To mitigate these threats, lightweight intrusion detection models are widely adopted.”更简洁些。
+3、建议“effectively differentiating all positive and negative samples” 中的“all”改为“nearly all”或补充实验条件（如交叉验证结果）

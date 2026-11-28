@@ -1,0 +1,85 @@
+F:\anaconda3\envs\pytorch\python.exe D:/研究方向/LiPar/LiPar-main/new/ST_new/STprediction_new.py
+D:\研究方向\LiPar\LiPar-main
+D:\研究方向\LiPar\LiPar-main\DataProcessing\data_sequential_img
+Using 8 dataloader workers every process
+<torch.utils.data.dataloader.DataLoader object at 0x000001A1D99E3520>
+cuda
+cuda:0
+==========================================================================================
+Layer (type:depth-idx)                   Output Shape              Param #
+==========================================================================================
+ParST_075                                [32, 5]                   --
+├─GRU: 1-1                               [32, 27, 32]              10,464
+├─Linear: 1-2                            [32, 5]                   165
+├─Sequential: 1-3                        [32, 48, 2, 2]            --
+│    └─ConvBNReLU: 2-1                   [32, 48, 9, 9]            --
+│    │    └─Conv2d: 3-1                  [32, 48, 9, 9]            144
+│    │    └─BatchNorm2d: 3-2             [32, 48, 9, 9]            96
+│    │    └─ReLU6: 3-3                   [32, 48, 9, 9]            --
+│    └─CBRblock: 2-2                     [32, 48, 2, 2]            --
+│    │    └─Conv2d: 3-4                  [32, 48, 2, 2]            (480)
+│    │    └─ReLU6: 3-5                   [32, 48, 2, 2]            --
+├─Sequential: 1-4                        [32, 192, 2, 2]           --
+│    └─ConvBNReLU: 2-3                   [32, 96, 9, 9]            --
+│    │    └─Conv2d: 3-6                  [32, 96, 9, 9]            288
+│    │    └─BatchNorm2d: 3-7             [32, 96, 9, 9]            192
+│    │    └─ReLU6: 3-8                   [32, 96, 9, 9]            --
+│    └─CBRblock: 2-4                     [32, 96, 3, 3]            --
+│    │    └─Conv2d: 3-9                  [32, 96, 3, 3]            (960)
+│    │    └─ReLU6: 3-10                  [32, 96, 3, 3]            --
+│    └─ConvBN: 2-5                       [32, 192, 3, 3]           --
+│    │    └─Conv2d: 3-11                 [32, 192, 3, 3]           18,432
+│    │    └─BatchNorm2d: 3-12            [32, 192, 3, 3]           384
+│    └─CBRblock: 2-6                     [32, 192, 2, 2]           --
+│    │    └─Conv2d: 3-13                 [32, 192, 2, 2]           (1,920)
+│    │    └─ReLU6: 3-14                  [32, 192, 2, 2]           --
+├─Sequential: 1-5                        [32, 144, 2, 2]           --
+│    └─ConvBNReLU: 2-7                   [32, 24, 9, 9]            --
+│    │    └─Conv2d: 3-15                 [32, 24, 9, 9]            72
+│    │    └─BatchNorm2d: 3-16            [32, 24, 9, 9]            48
+│    │    └─ReLU6: 3-17                  [32, 24, 9, 9]            --
+│    └─CBRblock: 2-8                     [32, 24, 5, 5]            --
+│    │    └─Conv2d: 3-18                 [32, 24, 5, 5]            (240)
+│    │    └─ReLU6: 3-19                  [32, 24, 5, 5]            --
+│    └─ConvBN: 2-9                       [32, 72, 5, 5]            --
+│    │    └─Conv2d: 3-20                 [32, 72, 5, 5]            1,728
+│    │    └─BatchNorm2d: 3-21            [32, 72, 5, 5]            144
+│    └─CBRblock: 2-10                    [32, 72, 3, 3]            --
+│    │    └─Conv2d: 3-22                 [32, 72, 3, 3]            (720)
+│    │    └─ReLU6: 3-23                  [32, 72, 3, 3]            --
+│    └─ConvBN: 2-11                      [32, 144, 3, 3]           --
+│    │    └─Conv2d: 3-24                 [32, 144, 3, 3]           10,368
+│    │    └─BatchNorm2d: 3-25            [32, 144, 3, 3]           288
+│    └─CBRblock: 2-12                    [32, 144, 2, 2]           --
+│    │    └─Conv2d: 3-26                 [32, 144, 2, 2]           (1,440)
+│    │    └─ReLU6: 3-27                  [32, 144, 2, 2]           --
+├─ConvBN: 1-6                            [32, 64, 2, 2]            --
+│    └─Conv2d: 2-13                      [32, 64, 2, 2]            221,184
+│    └─BatchNorm2d: 2-14                 [32, 64, 2, 2]            128
+├─AdaptiveAvgPool2d: 1-7                 [32, 64, 1, 1]            --
+├─Dropout: 1-8                           [32, 64]                  --
+├─Linear: 1-9                            [32, 5]                   325
+==========================================================================================
+Total params: 270,210
+Trainable params: 264,450
+Non-trainable params: 5,760
+Total mult-adds (M): 49.56
+==========================================================================================
+Input size (MB): 0.03
+Forward/backward pass size (MB): 10.73
+Params size (MB): 1.08
+Estimated Total Size (MB): 11.84
+==========================================================================================
+100%|██████████| 848/848 [00:43<00:00, 19.47it/s]
+torch metrics acc: tensor(0.9997, device='cuda:0')
+recall of every test dataset class:  tensor([0.9995, 0.9998, 0.9996, 0.9996, 0.9999], device='cuda:0')
+precision of every test dataset class:  tensor([0.9995, 0.9998, 0.9996, 1.0000, 0.9995], device='cuda:0')
+F1-score of every test dataset class:  tensor([0.9995, 0.9998, 0.9996, 0.9998, 0.9997], device='cuda:0')
+auc: 1.0
+confusion metrics: tensor([[3660,    0,    1,    0,    1],
+        [   0, 4019,    0,    0,    1],
+        [   1,    0, 4774,    0,    1],
+        [   1,    1,    0, 7006,    1],
+        [   0,    0,    1,    0, 7662]], device='cuda:0')
+
+进程已结束,退出代码0
