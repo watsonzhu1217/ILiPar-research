@@ -1,0 +1,72 @@
+{
+  "round": 20,
+  "status": "CONDITIONAL_GO_FOR_FORMAL_TRAINING_REVIEW_ONLY",
+  "source_commit": "9ba3ffb152b54e9bb6f31f66d70170befc60fb8b",
+  "source_parent": "8f6f360dd685a1f03aac6a151b769aa92e9d454f",
+  "source_remote_sha_verified": "9ba3ffb152b54e9bb6f31f66d70170befc60fb8b",
+  "protocol_version": "ILiPar-B-C-v1.0",
+  "dataset_target_images": 509835,
+  "proposal_status": "PROPOSAL_ONLY",
+  "training_authorized": false,
+  "formal_training_executed": false,
+  "official_model_optimizer_steps_round20": 0,
+  "test_pixels_read": false,
+  "cpu_unit_tests": {
+    "run": 31,
+    "passed": 31,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "synthetic_integration": {
+    "status": "PASS",
+    "checks": {
+      "model_state_exact": true,
+      "optimizer_state_exact": true,
+      "scheduler_state_exact": true,
+      "rng_state_exact": true,
+      "second_epoch_order_exact": true,
+      "second_epoch_loss_exact": true,
+      "second_epoch_lr_exact": true,
+      "continuous_complete": true,
+      "resumed_complete": true,
+      "failure_marker_correct": true,
+      "best_and_last_separate": true
+    },
+    "continuous_epochs": 2,
+    "resumed_epochs": 2
+  },
+  "cuda_determinism": {
+    "status": "PASS",
+    "models_attempted": 11,
+    "models_passed": 11,
+    "strict_algorithms": true,
+    "cublas_workspace_config": ":4096:8",
+    "native_returncode": 0,
+    "launcher_exit_code": 0,
+    "gpu_peak_allocated_bytes_max": 117725696,
+    "worker_peak_working_set_bytes": 1528217600
+  },
+  "loader": {
+    "sandbox_attempt": "FAIL_WINERROR_5_AT_2_WORKERS",
+    "normal_windows_status": "PASS",
+    "normal_windows_worker_settings": [
+      0,
+      2,
+      4
+    ],
+    "normal_windows_measurements": 6,
+    "splits": [
+      "train",
+      "val"
+    ],
+    "test_pixels_read": false
+  },
+  "tracked_result_sha256": {
+    "determinism_probe_results.json": "a3174f7628fb9c1f29977f7b4de412252b3527a3893549b5d2a0d14327b23a4b",
+    "protocol_proposal.json": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+    "synthetic_resume_equivalence.json": "f8b8a083050b29bbb87ae535aa0da794e9a52ad319e9c07be8c1667bdc3e59f2",
+    "unit_test_results.json": "28b1e8e4c07477f0f0dd1563cec41d3c5588b69c475c808b1729e79f0ab76a21"
+  },
+  "untracked_raw_outputs_ignored": true
+}
