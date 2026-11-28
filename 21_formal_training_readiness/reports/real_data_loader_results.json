@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "measurements": [
+    {
+      "workers": 0,
+      "split": "train",
+      "batch_size": 16,
+      "first_batch_seconds": 0.029701000079512596,
+      "second_batch_seconds": 0.010428100125864148,
+      "sampler": "RandomSampler",
+      "status": "PASS"
+    },
+    {
+      "workers": 0,
+      "split": "val",
+      "batch_size": 16,
+      "first_batch_seconds": 0.00813270010985434,
+      "second_batch_seconds": 0.007257699966430664,
+      "sampler": "SequentialSampler",
+      "status": "PASS"
+    },
+    {
+      "workers": 2,
+      "split": "train",
+      "batch_size": 16,
+      "first_batch_seconds": 0.021998800104483962,
+      "second_batch_seconds": 0.00459330016747117,
+      "sampler": "RandomSampler",
+      "status": "PASS"
+    },
+    {
+      "workers": 2,
+      "split": "val",
+      "batch_size": 16,
+      "first_batch_seconds": 0.013219899963587523,
+      "second_batch_seconds": 0.03383089997805655,
+      "sampler": "SequentialSampler",
+      "status": "PASS"
+    },
+    {
+      "workers": 4,
+      "split": "train",
+      "batch_size": 16,
+      "first_batch_seconds": 0.016399499960243702,
+      "second_batch_seconds": 0.0002038001548498869,
+      "sampler": "RandomSampler",
+      "status": "PASS"
+    },
+    {
+      "workers": 4,
+      "split": "val",
+      "batch_size": 16,
+      "first_batch_seconds": 0.012953200144693255,
+      "second_batch_seconds": 0.00017939996905624866,
+      "sampler": "SequentialSampler",
+      "status": "PASS"
+    }
+  ],
+  "test_pixels_read": false,
+  "batch_size": 16,
+  "batches_per_setting": 2
+}

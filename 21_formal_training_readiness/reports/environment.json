@@ -1,0 +1,28 @@
+{
+  "python": "3.11.9",
+  "torch": "2.7.1+cu128",
+  "torchvision": "0.22.1+cu128",
+  "numpy": "2.4.6",
+  "cuda_runtime": "12.8",
+  "cudnn_version": 90701,
+  "cuda_available": true,
+  "cuda_initialized": true,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "gpu_total_bytes": 8546484224,
+  "driver_version": "573.22",
+  "os": "Windows-10-10.0.26200-SP0",
+  "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+  "PYTHONHASHSEED": "20261128",
+  "cudnn_benchmark": false,
+  "cudnn_deterministic": true,
+  "deterministic_algorithms": true,
+  "deterministic_warn_only": false,
+  "matmul_allow_tf32": false,
+  "cudnn_allow_tf32": false,
+  "amp_enabled": false,
+  "precision": "fp32",
+  "seed": 20261128,
+  "dataloader_config": {
+    "fixed_train_val_samples": 10
+  }
+}

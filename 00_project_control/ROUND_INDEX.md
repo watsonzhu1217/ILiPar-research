@@ -2,16 +2,17 @@
 
 ## CURRENT PROJECT STATUS
 
-- Latest completed work: Round 20 training protocol hardening and bounded synthetic validation, `../20_training_protocol_hardening/`.
+- Latest completed work: Round 21 formal training readiness and bounded real-data engineering validation, `../21_formal_training_readiness/`.
 - Formal dataset: 509,835 RGB 9x9 PNGs, `ILiPar-B-C-v1.0`, at `../data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/`; source build archived in `../16_full_build_execution/`.
-- The earlier Round 19 bounded gradient result remains archived. Round 20 added 31 passing CPU tests, exact tiny-synthetic resume, strict deterministic CUDA synthetic forward/backward exact repeats for 11 models with no optimizer update, and fixed Train/Val 0/2/4-worker loading. Its proposed settings remain `PROPOSAL_ONLY`; formal full-epoch training is NOT AUTHORIZED / NOT EXECUTED.
-- Next decision: independently review and approve a specific formal research protocol, budget and authorized entry point before any official training.
+- Earlier Round 19/20 evidence remains archived. Round 21 added 12 passing CPU tests, cross-process synthetic CUDA resume, frozen Train/Val identity and loaders, 11 bounded official-model real-data gradient checks and 33 batch-size resource checks. Official optimizer steps and Test pixel reads remained zero. Formal full-epoch training remains NOT AUTHORIZED / NOT EXECUTED.
+- Next decision: independently approve a specific formal research protocol, budget and authorized training implementation before any official epoch.
 
 ## ROUND 20 INDEX ENTRY
 
 | Round and directory | Purpose and main work | Main deliverables | Status and Git | Transition |
 | --- | --- | --- | --- | --- |
 | 20 Training protocol hardening, `../20_training_protocol_hardening/` | Audit Round 18/19 gaps; propose shared 11-model settings; add guarded synthetic engine, strict CUDA process launcher, metrics and checkpoint resume checks | `ROUND20_EXISTING_PIPELINE_GAP_AUDIT.md`, `ROUND20_FORMAL_TRAINING_PROTOCOL_PROPOSAL.md`, `ROUND20_FINAL_GO_NO_GO.md`, `reports/round20_summary.json` | Source-stage commit `9ba3ffb152b54e9bb6f31f66d70170befc60fb8b` on `audit/20-training-protocol-hardening`; result-stage SHA is the final remote branch tip. Engineering checks passed; formal training unapproved | Independent protocol review and explicit training authorization |
+| 21 Formal training readiness, `../21_formal_training_readiness/` | Verify new-process synthetic CUDA resume, frozen Train/Val loaders, 11 real-data official-model gradient chains without optimizer, and 8/16/32 resource feasibility | `ROUND21_CUDA_SYNTHETIC_RESUME_REPORT.md`, `ROUND21_OFFICIAL_MODEL_PREFLIGHT_REPORT.md`, `ROUND21_GPU_RESOURCE_AND_THROUGHPUT_REPORT.md`, `ROUND21_FINAL_GO_NO_GO.md`, `reports/r21_summary.json` | Source-stage commit `7da6add2f5b070f92019c7682e3ba40abed2f11b` on `audit/21-formal-training-readiness`; result-stage SHA is the final remote branch tip. Engineering conditional GO; training unapproved | Final research-protocol decision and separate formal training authorization |
 
 ## HISTORICAL PROJECT STATUS (ROUND 16 SNAPSHOT)
 
