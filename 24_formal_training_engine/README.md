@@ -1,6 +1,6 @@
 # Round 24-A: independent formal training engine
 
-Current status: **Stage A CPU synthetic implementation only. Formal training is not authorized.** The inherited Round 20 proposal remains `PROPOSAL_ONLY` with `training_authorized=false`; the Round 22 ablation registry remains `SYNTHETIC_PREFLIGHT_ONLY`.
+Current status (2026-11-30): **Stage A CPU synthetic tests passed; Stage B CUDA/Windows synthetic tests passed; Round 24-C Windows concurrency hardening passed independent review. Round 25-A engineering audit is underway. Formal training is not authorized.** The inherited Round 20 proposal remains `PROPOSAL_ONLY` with `training_authorized=false`; the Round 22 ablation registry remains `SYNTHETIC_PREFLIGHT_ONLY`.
 
 ## Layout
 

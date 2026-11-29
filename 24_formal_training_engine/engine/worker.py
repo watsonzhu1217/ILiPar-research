@@ -184,13 +184,17 @@ def run_task(task, code, matrix_dir, *, authorization_path=None, confirmation=Fa
     environment = record_environment(task["seed"],
                                      {"batch_size": proposal["batch_size"], "num_workers": proposal["num_workers"],
                                       "pin_memory": proposal["pin_memory"]}, proposal["precision"])
+    from .environment import check_matrix
     run_dir = Path(matrix_dir) / "runs" / task["experiment_id"]
     if not run_dir.exists():
+        check_matrix(matrix_dir, environment)
         state = tx.prepare_run(run_dir, identity, proposal, environment)
     else:
-        if tx.reconcile_complete(run_dir, identity, proposal):
+        if tx.reconcile_complete(run_dir, identity, proposal, expected_environment=environment):
             return "COMPLETE"
-        state, last = tx.verify_committed_state(run_dir, identity, proposal)
+        state, last = tx.verify_committed_state(run_dir, identity, proposal,
+                                                expected_environment=environment)
+        check_matrix(matrix_dir, environment)
         if state["status"] == "FAILED":
             approval = run_dir / "retry_approval.json"
             if not approval.is_file():
@@ -267,6 +271,9 @@ def run_task(task, code, matrix_dir, *, authorization_path=None, confirmation=Fa
 
 def record_failure(run_dir, error):
     run_dir = Path(run_dir)
+    from .environment import EnvironmentDriftError
+    if isinstance(error, EnvironmentDriftError):
+        return  # Attempt ledger records refusal; historical run state stays untouched.
     if not run_dir.is_dir() or not (run_dir / "run_state.json").is_file():
         return
     tx.set_status(run_dir, "FAILED")

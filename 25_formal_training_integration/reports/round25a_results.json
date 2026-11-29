@@ -1,0 +1,80 @@
+{
+  "baseline_commit": "db35dd174ce5039821146d40501d71ca48cfd78e",
+  "scope": "ROUND25A_ENGINEERING_ONLY",
+  "cpu_synthetic_round25a": {
+    "tests": 11,
+    "passed": 11
+  },
+  "cpu_synthetic_round24a": {
+    "tests": 28,
+    "passed": 28
+  },
+  "cuda_synthetic_round24b": {
+    "groups": 8,
+    "passed": 8,
+    "raw_result_sha256": "ce8ab7a5296114e429884a5eb918b297d4abc3e0e1ded16004870112aa531f86"
+  },
+  "round24c_io": {
+    "tests": 4,
+    "passed": 4
+  },
+  "train_val_readonly": {
+    "protocol_sha256": "c9db29cc33dec430932b7932c597a73f1ca940420511c5c1f54d4d9859c968c6",
+    "manifest_sha256": "2bbbe75dc762093cc3810dd0455f30adb98fd9ccedc01317270d11a7ee3a842d",
+    "manifest_bytes": 910284916,
+    "train_val_png_verified": 408461,
+    "counts": {
+      "train/normal": 164301,
+      "train/dos": 25303,
+      "train/fuzzy": 32550,
+      "train/gear": 41765,
+      "train/rpm": 45076,
+      "val/normal": 56110,
+      "val/dos": 7575,
+      "val/fuzzy": 6929,
+      "val/gear": 13658,
+      "val/rpm": 15194
+    },
+    "test_lines_split_only_skipped": 101374,
+    "test_png_opened": false
+  },
+  "unit_regression_log_sha256": "02b698d3d4270efe5f59521bcb19ba77b964a337aa4beb4d5b52a5866057c4d7",
+  "protected": {
+    "20_training_protocol_hardening/configs/training_protocol_proposal.json": {
+      "sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "matches_baseline": true
+    },
+    "22_core_ablation/configs/ablation_registry.json": {
+      "sha256": "24a2df0bfe9e086587f5d50b05c6fcb550bc40d6d2d3fdd832cfa6f01495179e",
+      "matches_baseline": true
+    },
+    "11_dataset_builder_pilot/frozen_protocol_v1.json": {
+      "sha256": "c9db29cc33dec430932b7932c597a73f1ca940420511c5c1f54d4d9859c968c6",
+      "matches_baseline": true
+    },
+    "18_independent_training_pipeline/pipeline/data_io.py": {
+      "sha256": "f296a34fbf1d22f8dcb27f997d11ae193073dc372e8c79d6bc07494c1cfba542",
+      "matches_baseline": true
+    },
+    "19_training_chain_validation/r19/early_stopping.py": {
+      "sha256": "4b26e30e8829ef5313e3a5bf392f4145e137fa24ba579b9576eeae8f77471492",
+      "matches_baseline": true
+    },
+    "20_training_protocol_hardening/r20/reproducibility.py": {
+      "sha256": "10269d4548c29aa8cc5c0c361f5fdfe2eb349daa5bae7cf793f4003236c5a4f8",
+      "matches_baseline": true
+    },
+    "21_formal_training_readiness/r21/cuda_resume.py": {
+      "sha256": "c446e54f221851385942954bcc87b07cd11a1086887f90de811d519a925c23f5",
+      "matches_baseline": true
+    },
+    "24_formal_training_engine/configs/engine_policy.json": {
+      "sha256": "5a440ef908be20a19d3ad9c0539ae295b9de22e761abf170f79eb549c821803a",
+      "matches_baseline": true
+    }
+  },
+  "training_authorized": false,
+  "formal_optimizer_steps": 0,
+  "test_png_opened": false,
+  "decision": "CONDITIONAL_GO_FOR_ROUND25B_INDEPENDENT_INTEGRATION_REVIEW_ONLY"
+}

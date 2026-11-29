@@ -135,7 +135,7 @@ def _ref(directory, path):
             "sha256": sha(path), "bytes": path.stat().st_size}
 
 
-def verify_committed_state(directory, identity, training_config, *, verify_chain=True):
+def verify_committed_state(directory, identity, training_config, *, verify_chain=True, expected_environment=None):
     """Only run_state points to committed epochs; orphan files are never resumed."""
     directory = Path(directory)
     state = read_json(directory / "run_state.json")
@@ -143,6 +143,9 @@ def verify_committed_state(directory, identity, training_config, *, verify_chain
     if state.get("training_config_sha256") != digest(training_config):
         raise ValueError("Run training config changed")
     meta = read_json(directory / "run_meta.json")
+    if expected_environment is not None:
+        from .environment import compare
+        compare(meta.get("environment"), expected_environment)
     _identity(meta.get("identity"), identity)
     if meta.get("training_config_sha256") != digest(training_config) or meta.get("training_config") != training_config:
         raise ValueError("Run metadata/config changed")
@@ -174,6 +177,8 @@ def verify_committed_state(directory, identity, training_config, *, verify_chain
         # retain their SHA while only the most recent two payloads are required.
         if expected_epoch >= epoch - 1:
             payload = load_checkpoint(_checked_ref(directory, last), last["sha256"], identity, "last")
+            if expected_environment is not None:
+                compare(payload.get("environment"), expected_environment)
             if payload["completed_epoch"] != expected_epoch or payload["training_config"] != training_config:
                 raise ValueError("Last checkpoint epoch/config mismatch")
         if expected_epoch == epoch:
@@ -289,13 +294,14 @@ def mark_complete(directory, identity, training_config):
     return marker
 
 
-def reconcile_complete(directory, identity, training_config):
+def reconcile_complete(directory, identity, training_config, *, expected_environment=None):
     """Finish only an already verified completion marker after a process crash."""
     directory = Path(directory)
     marker_path = directory / "COMPLETE.json"
     if not marker_path.exists():
         return False
-    state, last = verify_committed_state(directory, identity, training_config)
+    state, last = verify_committed_state(directory, identity, training_config,
+                                         expected_environment=expected_environment)
     marker = read_json(marker_path)
     if (last is None or marker.get("status") != "COMPLETE" or marker.get("identity") != identity
             or marker.get("head_commit") != state["head_commit"]

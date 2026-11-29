@@ -1,0 +1,20 @@
+{
+  "protocol_sha256": "c9db29cc33dec430932b7932c597a73f1ca940420511c5c1f54d4d9859c968c6",
+  "manifest_sha256": "2bbbe75dc762093cc3810dd0455f30adb98fd9ccedc01317270d11a7ee3a842d",
+  "manifest_bytes": 910284916,
+  "train_val_png_verified": 408461,
+  "counts": {
+    "train/normal": 164301,
+    "train/dos": 25303,
+    "train/fuzzy": 32550,
+    "train/gear": 41765,
+    "train/rpm": 45076,
+    "val/normal": 56110,
+    "val/dos": 7575,
+    "val/fuzzy": 6929,
+    "val/gear": 13658,
+    "val/rpm": 15194
+  },
+  "test_lines_split_only_skipped": 101374,
+  "test_png_opened": false
+}

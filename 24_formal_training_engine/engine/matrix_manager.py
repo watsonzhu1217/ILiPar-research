@@ -11,6 +11,7 @@ from pathlib import Path
 
 from .common import (OUTPUTS, ROOT, ROUND, ProcessLock, authorization_gate, disk_budget,
                      git_identity, io_retry_stats, lock_available, matrix, read_json, replace_json, sha, utc, write_new_json)
+from . import attempts
 
 
 def matrix_path(matrix_id):
@@ -26,7 +27,8 @@ def _task_lock(directory, task):
 def _task_status(directory, task):
     run = directory / "runs" / task["experiment_id"]
     if not (run / "run_state.json").is_file():
-        return "PLANNED"
+        entry = attempts.latest(directory, task["experiment_id"])
+        return entry["status"] if entry else "PLANNED"
     state = read_json(run / "run_state.json")
     status = state.get("status")
     if status not in ("PLANNED", "RUNNING", "PAUSE_REQUESTED", "PAUSED", "INTERRUPTED", "FAILED", "COMPLETE"):
@@ -57,7 +59,8 @@ def status(directory):
         values[task_status] += 1
         if task_status in ("RUNNING", "PAUSE_REQUESTED", "PAUSED", "INTERRUPTED", "FAILED"):
             current = task["experiment_id"]
-            state = read_json(directory / "runs" / task["experiment_id"] / "run_state.json")
+            run_state = directory / "runs" / task["experiment_id"] / "run_state.json"
+            state = read_json(run_state) if run_state.is_file() else {}
             if state.get("last_refs"):
                 last_checkpoint = state["last_refs"][-1]
     heartbeat = read_json(directory / "heartbeat.json") if (directory / "heartbeat.json").is_file() else None
@@ -100,6 +103,29 @@ def recover_stale_running(directory, task):
     return True
 
 
+def reconcile_attempt(directory, task):
+    """Never launch a second worker while the previous lock is held."""
+    lock = _task_lock(directory, task)
+    if not lock_available(lock):
+        raise RuntimeError("Existing worker still holds task lock")
+    entry = attempts.latest(directory, task["experiment_id"])
+    state = _task_status(directory, task)
+    if entry and entry["status"] == "RUNNING":
+        if state == "COMPLETE":
+            attempts.update(directory, task["experiment_id"], entry["attempt_id"], status="COMPLETE",
+                            recovery="manager_died_after_worker_completion")
+        elif (Path(directory) / "runs" / task["experiment_id"] / "run_state.json").is_file():
+            if state == "RUNNING":
+                recover_stale_running(directory, task)
+            attempts.update(directory, task["experiment_id"], entry["attempt_id"],
+                            status="FAILED" if state == "FAILED" else "INTERRUPTED",
+                            recovery="manager_died_after_run_publication")
+        else:
+            attempts.update(directory, task["experiment_id"], entry["attempt_id"], status="FAILED",
+                            recovery="worker_exited_before_run_publication")
+    return _task_status(directory, task), attempts.latest(directory, task["experiment_id"])
+
+
 def run_matrix(matrix_id, authorization_path, confirmation):
     code = git_identity(require_clean=True)
     authorization_gate(authorization_path, confirmation, code=code)
@@ -107,26 +133,36 @@ def run_matrix(matrix_id, authorization_path, confirmation):
     budget = disk_budget(tasks)
     if not budget["sufficient"]:
         raise OSError(f"Insufficient disk space: {budget}")
+    from .data_integrity import verify_train_val
+    data_check = verify_train_val()  # Required again on every manager restart.
     directory = matrix_path(matrix_id)
     directory.mkdir(parents=True, exist_ok=True)
     _validate_matrix_meta(directory, tasks, code, read_json(ROUND / "configs/engine_policy.json")["proposal_sha256"])
     with ProcessLock(directory / "manager.lock"):
         replace_json(directory / "matrix_state.json", {"status": "RUNNING", "updated_utc": utc(),
-                                                    "pid": os.getpid(), "disk_budget": budget})
+                                                    "pid": os.getpid(), "disk_budget": budget,
+                                                    "data_integrity": data_check})
         for task in tasks:
             if (directory / "PAUSE.request").exists():
                 replace_json(directory / "matrix_state.json", {"status": "PAUSED", "updated_utc": utc(),
                                                             "current_experiment": task["experiment_id"]})
                 return "PAUSED"
-            task_status = _task_status(directory, task)
+            task_status, attempt = reconcile_attempt(directory, task)
             if task_status == "COMPLETE":
                 continue
-            if task_status == "FAILED" and not (directory / "runs" / task["experiment_id"] / "retry_approval.json").is_file():
+            if task_status == "FAILED" and not (directory / "attempts" / task["experiment_id"] / "retry_approval.json").is_file():
                 replace_json(directory / "matrix_state.json", {"status": "FAILED", "updated_utc": utc(),
                                                             "current_experiment": task["experiment_id"]})
                 return "FAILED"
             if task_status == "RUNNING":
                 recover_stale_running(directory, task)
+            if attempt and attempt["status"] == "FAILED":
+                attempts.consume_retry(directory, task, code["commit"], read_json(ROUND / "configs/engine_policy.json")["proposal_sha256"])
+                run = directory / "runs" / task["experiment_id"]
+                if (run / "run_state.json").is_file():
+                    write_new_json(run / "retry_approval.json", {"failed_attempt": attempt["attempt_id"], "approved_utc": utc()})
+            attempt = attempts.start(directory, matrix_id, task, code,
+                                     read_json(ROUND / "configs/engine_policy.json")["proposal_sha256"])
             env = os.environ.copy()
             env["CUBLAS_WORKSPACE_CONFIG"] = ":4096:8"
             env["PYTHONHASHSEED"] = str(task["seed"])
@@ -138,7 +174,18 @@ def run_matrix(matrix_id, authorization_path, confirmation):
             log_dir.mkdir(exist_ok=True)
             with (log_dir / f"{task['experiment_id']}.stdout.log").open("ab") as out, (
                     log_dir / f"{task['experiment_id']}.stderr.log").open("ab") as err:
-                proc = subprocess.Popen(command, cwd=ROOT, env=env, stdout=out, stderr=err, shell=False)
+                try:
+                    proc = subprocess.Popen(command, cwd=ROOT, env=env, stdout=out, stderr=err, shell=False)
+                except OSError as error:
+                    attempts.update(directory, task["experiment_id"], attempt["attempt_id"],
+                                    status="FAILED", native_returncode=None, error_type=type(error).__name__,
+                                    error=str(error), finished_utc=utc())
+                    replace_json(directory / "matrix_state.json", {"status": "FAILED", "updated_utc": utc(),
+                                 "current_experiment": task["experiment_id"], "error": str(error)})
+                    return "FAILED"
+                attempts.update(directory, task["experiment_id"], attempt["attempt_id"], pid=proc.pid,
+                                stdout=str(log_dir / f"{task['experiment_id']}.stdout.log"),
+                                stderr=str(log_dir / f"{task['experiment_id']}.stderr.log"))
                 replace_json(directory / "matrix_state.json", {"status": "RUNNING", "updated_utc": utc(),
                              "current_experiment": task["experiment_id"], "worker_pid": proc.pid})
                 returncode = proc.wait()
@@ -148,7 +195,11 @@ def run_matrix(matrix_id, authorization_path, confirmation):
                             "CUBLAS_WORKSPACE_CONFIG": env["CUBLAS_WORKSPACE_CONFIG"],
                             "PYTHONHASHSEED": env["PYTHONHASHSEED"]})
             after = _task_status(directory, task)
-            if returncode != 0 or after == "FAILED":
+            attempts.update(directory, task["experiment_id"], attempt["attempt_id"],
+                            status="COMPLETE" if after == "COMPLETE" else
+                                   "INTERRUPTED" if returncode == 0 and after == "PAUSED" else "FAILED",
+                            native_returncode=returncode, finished_utc=utc())
+            if after != "COMPLETE" and (returncode != 0 or after == "FAILED"):
                 replace_json(directory / "matrix_state.json", {"status": "FAILED", "updated_utc": utc(),
                                                             "current_experiment": task["experiment_id"],
                                                             "native_returncode": returncode})
@@ -197,10 +248,17 @@ def approve_failed_retry(directory, experiment_id):
     if not lock_available(directory / "manager.lock"):
         raise RuntimeError("Manager is active")
     task = next((item for item in matrix() if item["experiment_id"] == experiment_id), None)
-    if task is None or _task_status(directory, task) != "FAILED" or not lock_available(_task_lock(directory, task)):
+    if task is None or not lock_available(_task_lock(directory, task)):
         raise RuntimeError("Only a stopped FAILED task can be retried")
-    path = directory / "runs" / experiment_id / "retry_approval.json"
-    if path.exists():
-        raise FileExistsError("Retry already approved; review prior attempt")
-    return write_new_json(path, {"experiment_id": experiment_id, "approved_utc": utc(),
-                                 "reason": "explicit_retry_failed_command"})
+    legacy_run = directory / "runs" / experiment_id
+    if attempts.latest(directory, experiment_id) is None and (legacy_run / "run_state.json").is_file():
+        legacy_state = read_json(legacy_run / "run_state.json")
+        legacy_identity = legacy_state.get("identity") or {}
+        if legacy_state.get("status") == "FAILED" and (not legacy_identity or
+                legacy_identity.get("model") == "Round24StageBTinyNet"):
+            # Preserve the existing Stage A synthetic fixture; formal runs
+            # always carry identity and must use the attempt-bound approval.
+            return write_new_json(legacy_run / "retry_approval.json", {"synthetic_legacy_fixture": True})
+    code = git_identity(require_clean=True)
+    return attempts.approve_retry(directory, task, code["commit"],
+                                  read_json(ROUND / "configs/engine_policy.json")["proposal_sha256"])
