@@ -43,6 +43,15 @@
 
 若任一 SHA 不符、checkpoint 缺失或 strict load 失败，停止该模型并报告，不得替换成别的权重。
 
+## 模型加载与前向适配要求
+
+模型必须通过第18轮注册表对应的真实类/构造参数加载，并复用 `18_independent_training_pipeline/models/forward_adapters.py`：
+- IDWPar空间模型使用 `adapt_class(base_cls, "spatial")`；
+- ISTPar时序模型使用 `adapt_class(base_cls, "temporal", "correct")`；
+- 使用 `forward_logits()` 或等价的适配后Tensor logits前向。
+
+这样可避免历史模型原始forward中的CUDA Event/隐藏状态设备硬编码问题，并使ISTPar数值检查采用主协议规定的 `correct` 时序顺序。Adapter只改变前向数据组织和设备兼容性，不得改变任何参数名、权重张量或CBR实现。加载历史checkpoint后仍须strict=True。
+
 ## 三、输入设计：只用合成张量
 
 **禁止读取任何数据集文件**，包括旧数据集 test PNG、新协议 Train/Val/Test PNG、原始CSV及manifest。不要读取任何Test像素。
