@@ -1,0 +1,15 @@
+﻿{
+    "batch_seen":  958,
+    "successful_queries":  958,
+    "elapsed_seconds":  120.01617189999999,
+    "checkpoint_seen":  958,
+    "epoch_seen":  958,
+    "read_retries":  0,
+    "errors":  0,
+    "error_samples":  [
+
+                      ],
+    "model_seen":  958,
+    "heartbeat_seen":  958,
+    "seed_seen":  958
+}

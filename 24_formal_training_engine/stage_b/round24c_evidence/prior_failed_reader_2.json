@@ -1,0 +1,15 @@
+﻿{
+    "batch_seen":  949,
+    "successful_queries":  949,
+    "elapsed_seconds":  120.0927253,
+    "checkpoint_seen":  949,
+    "epoch_seen":  949,
+    "read_retries":  0,
+    "errors":  1,
+    "error_samples":  [
+                          "Traceback (most recent call last):"
+                      ],
+    "model_seen":  949,
+    "heartbeat_seen":  949,
+    "seed_seen":  949
+}

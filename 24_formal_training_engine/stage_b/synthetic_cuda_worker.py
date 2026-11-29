@@ -25,12 +25,13 @@ from torch import nn  # noqa: E402
 from torch.utils.data import DataLoader, TensorDataset  # noqa: E402
 
 from engine import checkpoints as tx  # noqa: E402
-from engine.common import ProcessLock, canonical, digest, read_json, replace_json, sha, utc, write_new_json  # noqa: E402
+from engine.common import ProcessLock, canonical, digest, io_retry_stats, read_json, replace_json, sha, utc, write_new_json  # noqa: E402
 from r19.early_stopping import EarlyStopping  # noqa: E402
 from r20.metrics import FiveClassAccumulator  # noqa: E402
 from r20.reproducibility import capture_rng, restore_rng, seed_strict  # noqa: E402
 
 SEED = 20261128
+HEARTBEAT_BURST = 1
 CONFIG = {"scope": "ROUND24_STAGE_B_SYNTHETIC_ONLY", "epochs": 3, "seed": SEED,
           "batch_size": 4, "optimizer": "Adam", "learning_rate": 0.005,
           "scheduler": "ReduceLROnPlateau", "patience": 5, "min_delta": 0.0,
@@ -105,10 +106,11 @@ def _data(generator):
 
 
 def _heartbeat(matrix_dir, experiment_id, epoch, batch, phase, last_sha):
-    replace_json(Path(matrix_dir) / "heartbeat.json",
-                 {"experiment_id": experiment_id, "model": "Round24StageBTinyNet", "seed": SEED,
-                  "epoch": epoch, "batch": batch, "phase": phase,
-                  "last_checkpoint_sha256": last_sha, "updated_utc": utc(), "pid": os.getpid()})
+    for _ in range(HEARTBEAT_BURST):
+        replace_json(Path(matrix_dir) / "heartbeat.json",
+                     {"experiment_id": experiment_id, "model": "Round24StageBTinyNet", "seed": SEED,
+                      "epoch": epoch, "batch": batch, "phase": phase,
+                      "last_checkpoint_sha256": last_sha, "updated_utc": utc(), "pid": os.getpid()})
 
 
 def _train_epoch(model, optimizer, loader, matrix_dir, experiment_id, epoch, last_sha, delay):
@@ -249,7 +251,8 @@ def run(matrix_dir, experiment_id, *, stop_after=None, fail_after=None, batch_de
                             "restored_rng_exact": restored_rng_exact}
             tx.mark_complete(run_dir, ident, CONFIG)
             return {"status": "COMPLETE", "completed_epoch": CONFIG["epochs"],
-                    "restored_rng_exact": restored_rng_exact, "cuda_rng_devices": torch.cuda.device_count()}
+                    "restored_rng_exact": restored_rng_exact, "cuda_rng_devices": torch.cuda.device_count(),
+                    "io_retry_stats": io_retry_stats()}
         except Exception as error:
             if run_dir.is_dir() and (run_dir / "run_state.json").is_file():
                 tx.set_status(run_dir, "FAILED")
@@ -266,8 +269,13 @@ def main(argv=None):
     parser.add_argument("--stop-after", type=int)
     parser.add_argument("--fail-after", type=int)
     parser.add_argument("--batch-delay", type=float, default=0.0)
+    parser.add_argument("--heartbeat-burst", type=int, default=1)
     parser.add_argument("--result", type=Path, required=True)
     args = parser.parse_args(argv)
+    if not 1 <= args.heartbeat_burst <= 100:
+        parser.error("heartbeat burst must be 1..100")
+    global HEARTBEAT_BURST
+    HEARTBEAT_BURST = args.heartbeat_burst
     result = run(args.matrix_dir, args.experiment_id, stop_after=args.stop_after,
                  fail_after=args.fail_after, batch_delay=args.batch_delay)
     write_new_json(args.result, result)

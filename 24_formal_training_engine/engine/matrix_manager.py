@@ -10,7 +10,7 @@ import uuid
 from pathlib import Path
 
 from .common import (OUTPUTS, ROOT, ROUND, ProcessLock, authorization_gate, disk_budget,
-                     git_identity, lock_available, matrix, read_json, replace_json, sha, utc, write_new_json)
+                     git_identity, io_retry_stats, lock_available, matrix, read_json, replace_json, sha, utc, write_new_json)
 
 
 def matrix_path(matrix_id):
@@ -72,7 +72,8 @@ def status(directory):
             "current_epoch": heartbeat.get("epoch") if heartbeat else None,
             "current_batch": heartbeat.get("batch") if heartbeat else None,
             "last_heartbeat_utc": heartbeat.get("updated_utc") if heartbeat else None,
-            "heartbeat": heartbeat, "pause_requested": (directory / "PAUSE.request").exists()}
+            "heartbeat": heartbeat, "pause_requested": (directory / "PAUSE.request").exists(),
+            "io_retry_stats": io_retry_stats()}
 
 
 def _validate_matrix_meta(directory, tasks, code, proposal_sha):

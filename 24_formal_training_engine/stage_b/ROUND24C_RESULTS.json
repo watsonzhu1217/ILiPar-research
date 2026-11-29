@@ -1,0 +1,108 @@
+{
+  "scope": "ROUND24C_SYNTHETIC_ONLY",
+  "starting_commit": "24cf6bcfd28e641ed93d756d35411cf4ae4b60b8",
+  "stress": {
+    "matrix_id": "r24c-20261129-235255",
+    "duration_seconds": 230.8471076488495,
+    "reader_native_exits": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "worker_native_exit": 0,
+    "valid_status_queries": 3830,
+    "read_errors": 0,
+    "read_retries": 0,
+    "worker_io_retries": {
+      "cleanup": 0,
+      "read": 0,
+      "replace": 1
+    },
+    "status_field_hits": {
+      "model_seen": 3830,
+      "seed_seen": 3830,
+      "epoch_seen": 3830,
+      "batch_seen": 3830,
+      "heartbeat_seen": 3830,
+      "checkpoint_seen": 3830
+    },
+    "pass": true
+  },
+  "forced_conflict_tests": {
+    "tests": 4,
+    "passed": 4,
+    "failures": 0,
+    "errors": 0,
+    "observed_process_retry_stats": {
+      "read": 2,
+      "replace": 13,
+      "cleanup": 0
+    }
+  },
+  "round24b_regression": {
+    "checks": 8,
+    "passed": 8,
+    "all_passed": true
+  },
+  "protected_files": {
+    "24_formal_training_engine/configs/engine_policy.json": {
+      "sha256": "5a440ef908be20a19d3ad9c0539ae295b9de22e761abf170f79eb549c821803a",
+      "matches_starting_HEAD": true
+    },
+    "20_training_protocol_hardening/configs/training_protocol_proposal.json": {
+      "sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "matches_starting_HEAD": true
+    },
+    "22_core_ablation/configs/ablation_registry.json": {
+      "sha256": "24a2df0bfe9e086587f5d50b05c6fcb550bc40d6d2d3fdd832cfa6f01495179e",
+      "matches_starting_HEAD": true
+    },
+    "18_independent_training_pipeline/pipeline/data_io.py": {
+      "sha256": "f296a34fbf1d22f8dcb27f997d11ae193073dc372e8c79d6bc07494c1cfba542",
+      "matches_starting_HEAD": true
+    },
+    "20_training_protocol_hardening/r20/trainer.py": {
+      "sha256": "783ff61ec01488aec8c7189dacbf749d217d084c16c5533bd5679ebc7c829877",
+      "matches_starting_HEAD": true
+    },
+    "21_formal_training_readiness/r21/cuda_resume.py": {
+      "sha256": "c446e54f221851385942954bcc87b07cd11a1086887f90de811d519a925c23f5",
+      "matches_starting_HEAD": true
+    }
+  },
+  "artifacts": {
+    "stress_result": {
+      "relative_path": "24_formal_training_engine/outputs/r24c-20261129-235255/stress_result.json",
+      "bytes": 2510,
+      "sha256": "ca4089375fb4eff11b71c09ab65d543f075ed93f49795af1d58f9e3fa8c5b5a4"
+    },
+    "stress_worker_stdout": {
+      "relative_path": "24_formal_training_engine/outputs/r24c-20261129-235255/worker.stdout.log",
+      "bytes": 156,
+      "sha256": "f0e5262aa9bdb70a32ae799b27e6604577791f5e75e9259794c54ffd424f9989"
+    },
+    "stress_worker_stderr": {
+      "relative_path": "24_formal_training_engine/outputs/r24c-20261129-235255/worker.stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stress_worker_result": {
+      "relative_path": "24_formal_training_engine/outputs/r24c-20261129-235255/worker_result.json",
+      "bytes": 141,
+      "sha256": "7f2edc162fcd10807b24498758c423ec2dd794e940219ebd164d51db390ff5d1"
+    },
+    "regression_result": {
+      "relative_path": "24_formal_training_engine/outputs/stage-b-20261129-234214/stage_b_results.json",
+      "bytes": 19744,
+      "sha256": "86cebc2144cd089977606956d90206728f755d5cc7c7ef025a0debd72b55a431"
+    },
+    "prior_winerror5_trace": {
+      "relative_path": "24_formal_training_engine/outputs/stage-b-20261129-180852/windows_background/logs/SYNTH-BG-A.stderr.log",
+      "bytes": 1715,
+      "sha256": "1082570a2d3c34446e45c441d21a62484aae05fd9202d60d09ba8cbcae88104d"
+    }
+  },
+  "training_authorized": false,
+  "go_no_go": "GO_FOR_INDEPENDENT_STAGE_C_REVIEW_ONLY"
+}

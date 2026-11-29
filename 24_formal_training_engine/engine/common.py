@@ -8,6 +8,7 @@ import re
 import shutil
 import subprocess
 import tempfile
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -44,8 +45,30 @@ def digest(value):
     return hashlib.sha256(canonical(value)).hexdigest()
 
 
+_IO_RETRIES = {"read": 0, "replace": 0, "cleanup": 0}
+_WINDOWS_TRANSIENT_ERRORS = {5, 32, 33}  # access denied, sharing violation, lock violation
+
+
+def _windows_io(operation, kind):
+    """Retry only transient Windows sharing errors; preserve all other failures."""
+    for attempt in range(9):
+        try:
+            return operation()
+        except OSError as error:
+            if os.name != "nt" or getattr(error, "winerror", None) not in _WINDOWS_TRANSIENT_ERRORS or attempt == 8:
+                raise
+            _IO_RETRIES[kind] += 1
+            time.sleep(min(0.002 * (2 ** attempt), 0.05))
+
+
+def io_retry_stats():
+    """Per-process diagnostic counters; never part of checkpoint identity."""
+    return dict(_IO_RETRIES)
+
+
 def read_json(path):
-    return json.loads(Path(path).read_text(encoding="utf-8"))
+    path = Path(path)
+    return json.loads(_windows_io(lambda: path.read_text(encoding="utf-8"), "read"))
 
 
 def write_new_json(path, value):
@@ -68,10 +91,10 @@ def replace_json(path, value):
             stream.write(canonical(value) + b"\n")
             stream.flush()
             os.fsync(stream.fileno())
-        os.replace(pending, path)
+        _windows_io(lambda: os.replace(pending, path), "replace")
     finally:
         if os.path.exists(pending):
-            os.unlink(pending)
+            _windows_io(lambda: os.unlink(pending), "cleanup")
 
 
 def policy():
