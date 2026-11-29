@@ -1,0 +1,533 @@
+{
+  "scope": "ROUND24_STAGE_B_SYNTHETIC_ONLY",
+  "started_utc": "2026-11-29T10:16:17.588593+00:00",
+  "base": "<PROJECT_ROOT>\\24_formal_training_engine\\outputs\\stage-b-20261129-181617",
+  "environment": {
+    "python": "3.11.9",
+    "platform": "win32",
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "PYTHONHASHSEED": "20261128"
+  },
+  "checks": {
+    "continuous_cuda": {
+      "pass": true,
+      "execution": {
+        "command": [
+          "<PROJECT_ROOT>\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\stage_b\\synthetic_cuda_worker.py",
+          "--matrix-dir",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\outputs\\stage-b-20261129-181617\\continuous",
+          "--experiment-id",
+          "SYNTH-CUDA",
+          "--result",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\outputs\\stage-b-20261129-181617\\continuous\\continuous.result.json"
+        ],
+        "native_exit_code": 0,
+        "pid": 306528
+      },
+      "result": {
+        "completed_epoch": 3,
+        "cuda_rng_devices": 1,
+        "restored_rng_exact": null,
+        "status": "COMPLETE"
+      }
+    },
+    "cuda_checkpoint_and_resume": {
+      "pass": true,
+      "stop": {
+        "command": [
+          "<PROJECT_ROOT>\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\stage_b\\synthetic_cuda_worker.py",
+          "--matrix-dir",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\outputs\\stage-b-20261129-181617\\interrupted",
+          "--experiment-id",
+          "SYNTH-CUDA",
+          "--result",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\outputs\\stage-b-20261129-181617\\interrupted\\stop_after_epoch_1.result.json",
+          "--stop-after",
+          "1"
+        ],
+        "native_exit_code": 0,
+        "pid": 296396
+      },
+      "resume": {
+        "command": [
+          "<PROJECT_ROOT>\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\stage_b\\synthetic_cuda_worker.py",
+          "--matrix-dir",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\outputs\\stage-b-20261129-181617\\interrupted",
+          "--experiment-id",
+          "SYNTH-CUDA",
+          "--result",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\outputs\\stage-b-20261129-181617\\interrupted\\resume_after_epoch_1.result.json"
+        ],
+        "native_exit_code": 0,
+        "pid": 270892
+      },
+      "exact_rng_restore": true,
+      "cuda_rng_devices": 1,
+      "trajectory_equal": true,
+      "epoch_rows": [
+        {
+          "adam_state_sha256": "494b89328c371152b7369338a48201ee90f83ce10ba86259ef23f9981bbb8dd6",
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0
+            ]
+          ],
+          "early_stopping": {
+            "bad_epochs": 0,
+            "best_epoch": 1,
+            "best_score": 0.06666666666666668,
+            "improved": true,
+            "stop": false
+          },
+          "epoch": 1,
+          "model_state_sha256": "53a979edbfb5989a6d50cf544c7bf5dd8db6cb6ae3c1e295b3d3178f3cedb4e3",
+          "rng_state_sha256": "e5d7e7bc23ae032542377399da3a690ba6f97085673c5c9ae31f2004ebc6d403",
+          "scheduler_lr": 0.005,
+          "scheduler_state_sha256": "2defe3997b00eaca7b79f7cd4647ee20881285098c9039e0dfb52a3d44e60f96",
+          "train_batches": 5,
+          "train_loss": 1.6706272125244142,
+          "train_order": [
+            1,
+            5,
+            14,
+            11,
+            6,
+            17,
+            3,
+            18,
+            2,
+            10,
+            0,
+            15,
+            9,
+            4,
+            8,
+            12,
+            19,
+            16,
+            13,
+            7
+          ],
+          "val_loss": 1.5909150838851929,
+          "val_macro_f1": 0.06666666666666668
+        },
+        {
+          "adam_state_sha256": "4a74794dc69eeb86c5acc57ad92e398cea9f1116b4997b0db851e9ff2c3eb893",
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0
+            ]
+          ],
+          "early_stopping": {
+            "bad_epochs": 1,
+            "best_epoch": 1,
+            "best_score": 0.06666666666666668,
+            "improved": false,
+            "stop": false
+          },
+          "epoch": 2,
+          "model_state_sha256": "4c709722426affa2258dffd4d21f129a9a65e50f9078f73c542abc7a7086168e",
+          "rng_state_sha256": "4c081180e514e61c036d3194fd2b20d3e876f4394281fa3c75a772e20798a505",
+          "scheduler_lr": 0.0025,
+          "scheduler_state_sha256": "90f5add3335cbed1011f9968506614fbf95e71c5e25fcf7af73b49540d75adac",
+          "train_batches": 5,
+          "train_loss": 1.7010169267654418,
+          "train_order": [
+            11,
+            17,
+            16,
+            9,
+            6,
+            3,
+            5,
+            1,
+            8,
+            14,
+            18,
+            7,
+            12,
+            2,
+            0,
+            15,
+            4,
+            10,
+            19,
+            13
+          ],
+          "val_loss": 1.5153448581695557,
+          "val_macro_f1": 0.04
+        },
+        {
+          "adam_state_sha256": "bdbd0d79fc97d820edb90ab41eb5a5857f81704c6f44a0114e7668b167c4b7d8",
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0
+            ]
+          ],
+          "early_stopping": {
+            "bad_epochs": 0,
+            "best_epoch": 3,
+            "best_score": 0.19047619047619047,
+            "improved": true,
+            "stop": false
+          },
+          "epoch": 3,
+          "model_state_sha256": "c1ed9b96559a9001f8c5eb61ed07b310e5d02fc786d763fc6b75028ac9c9aa5b",
+          "rng_state_sha256": "472f1da2e11f34f31d9e994899812cd126d9054dde56c60af32cf6adfbac2906",
+          "scheduler_lr": 0.0025,
+          "scheduler_state_sha256": "20f11f7201afefd5052a07154111a6ae57401573978d64379da9bd13a8a7ecc0",
+          "train_batches": 5,
+          "train_loss": 1.5751399278640748,
+          "train_order": [
+            3,
+            1,
+            18,
+            9,
+            2,
+            12,
+            16,
+            11,
+            14,
+            7,
+            13,
+            15,
+            19,
+            10,
+            17,
+            5,
+            6,
+            4,
+            0,
+            8
+          ],
+          "val_loss": 1.4856365323066711,
+          "val_macro_f1": 0.19047619047619047
+        }
+      ],
+      "checkpoint_sha256": "d0b78cf85ec16706f55775eefa0e6970bde80c97ed89171164f2fec119d77923"
+    },
+    "abrupt_kill_and_recovery": {
+      "pass": true,
+      "kill": {
+        "command": [
+          "<PROJECT_ROOT>\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\stage_b\\synthetic_cuda_worker.py",
+          "--matrix-dir",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\outputs\\stage-b-20261129-181617\\killed_mid_epoch",
+          "--experiment-id",
+          "SYNTH-CUDA",
+          "--result",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\outputs\\stage-b-20261129-181617\\killed_mid_epoch\\kill_during_epoch_2.result.json",
+          "--batch-delay",
+          "0.35"
+        ],
+        "native_exit_code": 1,
+        "pid": 311196
+      },
+      "resume": {
+        "command": [
+          "<PROJECT_ROOT>\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\stage_b\\synthetic_cuda_worker.py",
+          "--matrix-dir",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\outputs\\stage-b-20261129-181617\\killed_mid_epoch",
+          "--experiment-id",
+          "SYNTH-CUDA",
+          "--result",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\outputs\\stage-b-20261129-181617\\killed_mid_epoch\\resume_after_kill.result.json"
+        ],
+        "native_exit_code": 0,
+        "pid": 262152
+      },
+      "committed_epoch_at_kill": 1,
+      "trajectory_equal": true
+    },
+    "checkpoint_integrity": {
+      "pass": true,
+      "rejections": {
+        "corrupt_last": "ValueError: Committed artifact SHA/size mismatch",
+        "identity_mismatch": "ValueError: Checkpoint experiment identity mismatch",
+        "config_mismatch": "ValueError: Run training config changed",
+        "wrong_expected_sha": "Checkpoint SHA mismatch"
+      }
+    },
+    "cross_process_lock": {
+      "pass": true,
+      "native_exit_code": 1,
+      "stderr_tail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"<PROJECT_ROOT>\\24_formal_training_engine\\engine\\common.py\", line 198, in acquire\n    raise RuntimeError(f\"Already locked: {self.path}\") from None\nRuntimeError: Already locked: <PROJECT_ROOT>\\24_formal_training_engine\\outputs\\stage-b-20261129-181617\\lock_case\\contested.lock\n"
+    },
+    "python_failure_and_explicit_retry": {
+      "pass": true,
+      "failure": {
+        "command": [
+          "<PROJECT_ROOT>\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\stage_b\\synthetic_cuda_worker.py",
+          "--matrix-dir",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\outputs\\stage-b-20261129-181617\\failure_retry",
+          "--experiment-id",
+          "SYNTH-CUDA",
+          "--result",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\outputs\\stage-b-20261129-181617\\failure_retry\\injected_python_failure.result.json",
+          "--fail-after",
+          "1"
+        ],
+        "native_exit_code": 1,
+        "pid": 310724
+      },
+      "denied": {
+        "command": [
+          "<PROJECT_ROOT>\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\stage_b\\synthetic_cuda_worker.py",
+          "--matrix-dir",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\outputs\\stage-b-20261129-181617\\failure_retry",
+          "--experiment-id",
+          "SYNTH-CUDA",
+          "--result",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\outputs\\stage-b-20261129-181617\\failure_retry\\resume_without_retry.result.json"
+        ],
+        "native_exit_code": 1,
+        "pid": 299864
+      },
+      "approved": {
+        "command": [
+          "<PROJECT_ROOT>\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\stage_b\\synthetic_cuda_worker.py",
+          "--matrix-dir",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\outputs\\stage-b-20261129-181617\\failure_retry",
+          "--experiment-id",
+          "SYNTH-CUDA",
+          "--result",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\outputs\\stage-b-20261129-181617\\failure_retry\\resume_with_explicit_retry.result.json"
+        ],
+        "native_exit_code": 0,
+        "pid": 284316
+      },
+      "approval": {
+        "path": "retry_approval.json",
+        "sha256": "7475a7a6810f525c3af2b75754efa16da7038569d3cb664634a8a5bafc27fc79",
+        "bytes": 122
+      },
+      "failure_json_sha256": "97ea7a7a29645901cc46055687a5f4e9cad7a8d63fbd61e8314de9f322da3238"
+    },
+    "pause_and_resume": {
+      "pass": true,
+      "paused_worker": {
+        "command": [
+          "<PROJECT_ROOT>\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\stage_b\\synthetic_cuda_worker.py",
+          "--matrix-dir",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\outputs\\stage-b-20261129-181617\\pause_at_transaction_boundary",
+          "--experiment-id",
+          "SYNTH-CUDA",
+          "--result",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\outputs\\stage-b-20261129-181617\\pause_at_transaction_boundary\\pause_worker.result.json",
+          "--batch-delay",
+          "0.2"
+        ],
+        "native_exit_code": 0,
+        "pid": 291140
+      },
+      "resume": {
+        "command": [
+          "<PROJECT_ROOT>\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\stage_b\\synthetic_cuda_worker.py",
+          "--matrix-dir",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\outputs\\stage-b-20261129-181617\\pause_at_transaction_boundary",
+          "--experiment-id",
+          "SYNTH-CUDA",
+          "--result",
+          "<PROJECT_ROOT>\\24_formal_training_engine\\outputs\\stage-b-20261129-181617\\pause_at_transaction_boundary\\resume_after_pause.result.json"
+        ],
+        "native_exit_code": 0,
+        "pid": 303028
+      },
+      "paused_completed_epoch": 1,
+      "pause_after_commit": true,
+      "trajectory_equal": true,
+      "authorization_gate_mocked_for_synthetic_control_only": true
+    },
+    "windows_background_lifetime": {
+      "pass": true,
+      "first_launcher_native_exit": 0,
+      "manager_pid_after_parent_exit": 310564,
+      "new_terminal_query_native_exit": 0,
+      "new_terminal_query": "310564|RUNNING|SYNTH-BG-A",
+      "paused_first_epoch": 1,
+      "second_task_not_started_before_resume": true,
+      "resume_launcher_native_exit": 0,
+      "resume_manager_pid": 266344,
+      "native_worker_exit_records": {
+        "SYNTH-BG-A": [
+          {
+            "command": [
+              "<PROJECT_ROOT>\\.venv-ilipar-dw\\Scripts\\python.exe",
+              "-B",
+              "<PROJECT_ROOT>\\24_formal_training_engine\\stage_b\\synthetic_cuda_worker.py",
+              "--matrix-dir",
+              "<PROJECT_ROOT>\\24_formal_training_engine\\outputs\\stage-b-20261129-181617\\windows_background",
+              "--experiment-id",
+              "SYNTH-BG-A",
+              "--batch-delay",
+              "0.35",
+              "--result",
+              "<PROJECT_ROOT>\\24_formal_training_engine\\outputs\\stage-b-20261129-181617\\windows_background\\SYNTH-BG-A-7fb787bd4f86.result.json"
+            ],
+            "native_returncode": 0,
+            "updated_utc": "2026-11-29T10:17:17.106390+00:00"
+          },
+          {
+            "command": [
+              "<PROJECT_ROOT>\\.venv-ilipar-dw\\Scripts\\python.exe",
+              "-B",
+              "<PROJECT_ROOT>\\24_formal_training_engine\\stage_b\\synthetic_cuda_worker.py",
+              "--matrix-dir",
+              "<PROJECT_ROOT>\\24_formal_training_engine\\outputs\\stage-b-20261129-181617\\windows_background",
+              "--experiment-id",
+              "SYNTH-BG-A",
+              "--batch-delay",
+              "0.35",
+              "--result",
+              "<PROJECT_ROOT>\\24_formal_training_engine\\outputs\\stage-b-20261129-181617\\windows_background\\SYNTH-BG-A-c824334f7f08.result.json"
+            ],
+            "native_returncode": 0,
+            "updated_utc": "2026-11-29T10:17:25.982871+00:00"
+          }
+        ],
+        "SYNTH-BG-B": [
+          {
+            "command": [
+              "<PROJECT_ROOT>\\.venv-ilipar-dw\\Scripts\\python.exe",
+              "-B",
+              "<PROJECT_ROOT>\\24_formal_training_engine\\stage_b\\synthetic_cuda_worker.py",
+              "--matrix-dir",
+              "<PROJECT_ROOT>\\24_formal_training_engine\\outputs\\stage-b-20261129-181617\\windows_background",
+              "--experiment-id",
+              "SYNTH-BG-B",
+              "--batch-delay",
+              "0.35",
+              "--result",
+              "<PROJECT_ROOT>\\24_formal_training_engine\\outputs\\stage-b-20261129-181617\\windows_background\\SYNTH-BG-B-510c7430334a.result.json"
+            ],
+            "native_returncode": 0,
+            "updated_utc": "2026-11-29T10:17:36.119359+00:00"
+          }
+        ]
+      },
+      "serial_task_epochs": {
+        "SYNTH-BG-A": 3,
+        "SYNTH-BG-B": 3
+      }
+    }
+  },
+  "finished_utc": "2026-11-29T10:17:36.145224+00:00",
+  "all_passed": true,
+  "retained_raw_result_sha256": "1a073c3672610a0bf1ff12e3976499241b0dd11e0af3a545e7c9c11b8506cf7e"
+}
