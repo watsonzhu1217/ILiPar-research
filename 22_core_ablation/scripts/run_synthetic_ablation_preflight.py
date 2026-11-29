@@ -3,6 +3,7 @@
 import argparse
 import copy
 import io
+import hashlib
 import json
 import platform
 import sys
@@ -98,6 +99,10 @@ def local_c2_fold(control, seed):
 
 def run_cuda(cfg):
     rows = []
+    cpu_initial = torch.get_rng_state().clone()
+    cuda_initial = [state.clone() for state in torch.cuda.get_rng_state_all()]
+    cpu_before_restore = None
+    cuda_before_restore = None
     initial_flags = {"matmul_allow_tf32": bool(torch.backends.cuda.matmul.allow_tf32),
                      "cudnn_allow_tf32": bool(torch.backends.cudnn.allow_tf32)}
     try:
@@ -108,8 +113,12 @@ def run_cuda(cfg):
         for seed in cfg["candidate_seed_set"]:
             for kind in ("C2", "C4"):
                 rng_before = torch.get_rng_state().clone()
+                cuda_before = [state.clone() for state in torch.cuda.get_rng_state_all()]
                 pair = build_pair(kind, seed)
-                rng_unchanged = bool(torch.equal(rng_before, torch.get_rng_state()))
+                cpu_rng_unchanged = bool(torch.equal(rng_before, torch.get_rng_state()))
+                cuda_after = torch.cuda.get_rng_state_all()
+                cuda_rng_unchanged = len(cuda_before) == len(cuda_after) and all(
+                    torch.equal(a, b) for a, b in zip(cuda_before, cuda_after))
                 treatment = pair["treatment"].cuda().eval()
                 control = pair["control"].cuda().eval()
                 row = {"kind": kind, "seed": seed, "data_order_seed": pair["data_order_seed"],
@@ -118,7 +127,10 @@ def run_cuda(cfg):
                        "treatment_state_sha256": pair["treatment_state_sha256"],
                        "control_state_sha256": pair["control_state_sha256"],
                        "shared": pair["shared"], "training_config_sha256": pair["training_config_sha256"],
-                       "global_rng_unchanged_by_pairing": rng_unchanged,
+                       "cpu_rng_unchanged_by_pairing": cpu_rng_unchanged,
+                       "cuda_rng_unchanged_by_pairing": cuda_rng_unchanged,
+                       "cuda_rng_state_sha256_before": [hashlib.sha256(s.numpy().tobytes()).hexdigest() for s in cuda_before],
+                       "cuda_rng_state_sha256_after": [hashlib.sha256(s.numpy().tobytes()).hexdigest() for s in cuda_after],
                        "treatment_parameters": sum(p.numel() for p in treatment.parameters()),
                        "control_parameters": sum(p.numel() for p in control.parameters()),
                        "forward_cases": []}
@@ -171,9 +183,22 @@ def run_cuda(cfg):
                     row["forward_cases"].append(case)
                 rows.append(row)
     finally:
+        # Synthetic train-mode dropout may consume CUDA RNG. Preserve that fact
+        # in the report, then restore the caller's CPU and every CUDA generator.
+        cpu_before_restore = torch.get_rng_state().clone()
+        cuda_before_restore = [state.clone() for state in torch.cuda.get_rng_state_all()]
+        torch.set_rng_state(cpu_initial)
+        torch.cuda.set_rng_state_all(cuda_initial)
         torch.backends.cuda.matmul.allow_tf32 = initial_flags["matmul_allow_tf32"]
         torch.backends.cudnn.allow_tf32 = initial_flags["cudnn_allow_tf32"]
+    cuda_final = torch.cuda.get_rng_state_all()
     return {"rows": rows, "initial_tf32_flags": initial_flags,
+            "cpu_rng_consumed_during_synthetic_preflight": not bool(torch.equal(cpu_initial, cpu_before_restore)),
+            "cuda_rng_consumed_during_synthetic_preflight": not (len(cuda_initial) == len(cuda_before_restore) and all(
+                torch.equal(a, b) for a, b in zip(cuda_initial, cuda_before_restore))),
+            "cpu_rng_restored_after_preflight": bool(torch.equal(cpu_initial, torch.get_rng_state())),
+            "cuda_rng_restored_after_preflight": len(cuda_initial) == len(cuda_final) and all(
+                torch.equal(a, b) for a, b in zip(cuda_initial, cuda_final)),
             "preflight_tf32_flags": {"matmul_allow_tf32": False, "cudnn_allow_tf32": False},
             "flags_restored": (bool(torch.backends.cuda.matmul.allow_tf32) == initial_flags["matmul_allow_tf32"]
                                and bool(torch.backends.cudnn.allow_tf32) == initial_flags["cudnn_allow_tf32"]),
@@ -228,11 +253,13 @@ def main():
     result["protected_files_unchanged"] = before == result["protected_sha256_after"]
     rows = result["cuda_synthetic"]["rows"] if result["cuda_synthetic"] else []
     result["cuda_control_checks_passed"] = bool(rows) and all(
-        expected_structure(row, cfg) and row["shared"]["exact"] and row["global_rng_unchanged_by_pairing"]
+        expected_structure(row, cfg) and row["shared"]["exact"]
+        and row["cpu_rng_unchanged_by_pairing"] and row["cuda_rng_unchanged_by_pairing"]
         and all(case["treatment_finite"] and case["control_finite"] and case["control_shape"] == [case["batch_size"], 5] for case in row["forward_cases"])
         and (all(x["allclose"] for x in row["local_bn_folding"]) and all(x["control_deploy_allclose"] for x in row["forward_cases"])
              if row["kind"] == "C2" else all(x["lstm_gradients_finite"] and x["lstm_gradient_nonzero"] for x in row["forward_cases"]))
-        for row in rows)
+        for row in rows) and result["cuda_synthetic"]["cuda_rng_restored_after_preflight"]
+    result["cuda_control_checks_passed"] = result["cuda_control_checks_passed"] and result["cuda_synthetic"]["cpu_rng_restored_after_preflight"]
     output.parent.mkdir(parents=True, exist_ok=True)
     with output.open("x", encoding="utf-8") as f:
         json.dump(result, f, ensure_ascii=False, indent=2)

@@ -81,11 +81,11 @@ class AblationCpuTests(unittest.TestCase):
 
     def test_c2_local_bn_folding(self):
         model = copy.deepcopy(self.c2["control"]).eval()
-        torch.manual_seed(1234)
+        generator = torch.Generator().manual_seed(1234)
         for path in CBR_PATHS:
             block = _get(model, path)
             channels = block.rbr_dense.conv.in_channels
-            x = torch.randn((2, channels, 9, 9))
+            x = torch.randn((2, channels, 9, 9), generator=generator)
             before = block(x).detach().clone()
             block.switch_to_deploy()
             after = block(x).detach().clone()
@@ -181,7 +181,7 @@ class AblationCpuTests(unittest.TestCase):
 
     def test_treatment_matches_direct_round18_factory(self):
         with torch.random.fork_rng(devices=[]):
-            torch.manual_seed(20261128)
+            torch.default_generator.manual_seed(20261128)
             direct = build_model("IDWPar_100")
         self.assertEqual(self.c2["treatment_state_sha256"], state_sha(direct.state_dict()))
 
@@ -205,8 +205,14 @@ class AblationCpuTests(unittest.TestCase):
         result = probe.measure_no_update_pass(model, train, val, "cpu")
         self.assertEqual((result["train"]["samples"], result["val"]["samples"]), (4, 2))
         self.assertEqual(result["optimizer_steps"], 0)
+        self.assertFalse(result["optimizer_created"])
+        self.assertFalse(result["adam_state_present"])
+        self.assertFalse(result["full_training_epoch_equivalent"])
         self.assertFalse(result["weights_updated"])
         self.assertTrue(result["bn_or_other_buffers_changed"])
+        self.assertGreaterEqual(result["cpu_rss_sampled_peak_bytes"], result["cpu_rss_bytes_before"])
+        self.assertGreater(result["train"]["wall_seconds"], 0)
+        self.assertIn("git_commit_full", probe.environment_identity())
 
     def test_throughput_has_thirteen_configurations_and_pair_identity(self):
         spec = importlib.util.spec_from_file_location("round22_probe_identity", ROOT / "22_core_ablation/scripts/full_pass_throughput_probe.py")
@@ -219,6 +225,40 @@ class AblationCpuTests(unittest.TestCase):
         self.assertEqual(pairing["treatment_state_sha256"], self.c2["treatment_state_sha256"])
         self.assertEqual(pairing["data_order_seed"], 20261128)
         self.assertEqual(pairing["training_config_sha256"], self.c2["training_config_sha256"])
+
+    @unittest.skipUnless(torch.cuda.is_available(), "CUDA unavailable")
+    def test_pair_construction_preserves_all_cuda_rng_states(self):
+        for kind in ("C2", "C4"):
+            before = [state.clone() for state in torch.cuda.get_rng_state_all()]
+            build_pair(kind, 20261129)
+            after = torch.cuda.get_rng_state_all()
+            self.assertEqual(len(before), len(after))
+            self.assertTrue(all(torch.equal(a, b) for a, b in zip(before, after)), kind)
+
+    @unittest.skipUnless(torch.cuda.is_available(), "CUDA unavailable")
+    def test_main_model_factory_preserves_all_cuda_rng_states(self):
+        spec = importlib.util.spec_from_file_location("round22_probe_rng", ROOT / "22_core_ablation/scripts/full_pass_throughput_probe.py")
+        probe = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(probe)
+        before = [state.clone() for state in torch.cuda.get_rng_state_all()]
+        probe.make_candidate_model("DWPar", 20261128)
+        after = torch.cuda.get_rng_state_all()
+        self.assertEqual(len(before), len(after))
+        self.assertTrue(all(torch.equal(a, b) for a, b in zip(before, after)))
+
+    def test_probe_class_counts_and_memory_scope_synthetic_only(self):
+        spec = importlib.util.spec_from_file_location("round22_probe_counts", ROOT / "22_core_ablation/scripts/full_pass_throughput_probe.py")
+        probe = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(probe)
+        dataset = TensorDataset(torch.empty((3, 3, 9, 9)), torch.tensor([0, 1, 1]))
+        dataset.targets = [0, 1, 1]
+        loader = DataLoader(dataset, batch_size=2)
+        self.assertEqual(probe.observed_class_counts(loader, [1, 2, 0, 0, 0]), [1, 2, 0, 0, 0])
+        with self.assertRaises(AssertionError):
+            probe.observed_class_counts(loader, [2, 1, 0, 0, 0])
+        memory = probe.cpu_memory_bytes()
+        self.assertGreater(memory["current_rss_bytes"], 0)
+        self.assertGreaterEqual(memory["process_lifetime_peak_rss_bytes"], memory["current_rss_bytes"])
 
 
 if __name__ == "__main__":

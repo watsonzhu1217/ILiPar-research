@@ -1,3 +1,9 @@
+# Correction after independent review (2026-11-29)
+
+The original statement that global torch RNG was unchanged was based on CPU-only evidence and was incorrect for CUDA. The corrected CPU and all-device CUDA RNG tests, hardened no-update tool, and rerun results are documented in [ROUND22_RNG_AND_THROUGHPUT_REVIEW_FIX.md](ROUND22_RNG_AND_THROUGHPUT_REVIEW_FIX.md) and [ablation_model_preflight_rng_fix_20261129.json](ablation_model_preflight_rng_fix_20261129.json). The original JSON remains historical evidence.
+
+---
+
 # Round 22 C2/C4 控制模型与合成输入预检
 
 **状态：工程实现及 synthetic-only preflight 通过；正式训练未授权。** 本报告基于 `00_project_control/CODEX_TASK_ROUND22_ABLATION_IMPLEMENTATION_20261129.md`、`ROUND22_CORE_ABLATION_DESIGN_AND_PROTOCOL_REVIEW_20261129.md`。当前研究分支的实现基准为 `389cc86e98c97d6a5c90d47217ea04e278bf7f23`；本报告和脚本的正式提交 SHA 以 Git 提交后核验值为准。

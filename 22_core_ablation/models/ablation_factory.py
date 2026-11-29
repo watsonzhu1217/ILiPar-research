@@ -93,7 +93,9 @@ def build_pair(kind, seed):
     treatment_id = cfg["ablations"][kind]["treatment_model_id"]
     control_id = cfg["ablations"][kind]["control_model_id"]
     with torch.random.fork_rng(devices=[]):
-        torch.manual_seed(seed)
+        # Models are constructed on CPU. torch.manual_seed also seeds CUDA,
+        # whereas fork_rng(devices=[]) restores only the CPU generator.
+        torch.default_generator.manual_seed(seed)
         treatment = build_model(treatment_id, temporal_order_mode="correct" if kind == "C4" else None)
         control = copy.deepcopy(treatment)
         if kind == "C2":
@@ -104,7 +106,7 @@ def build_pair(kind, seed):
             # Nested RNG fork fixes LSTM default initialization to this seed
             # and restores the caller/DataLoader RNG after construction.
             with torch.random.fork_rng(devices=[]):
-                torch.manual_seed(seed)
+                torch.default_generator.manual_seed(seed)
                 control.lstm = nn.LSTM(input_size=9, hidden_size=32,
                                        num_layers=2, batch_first=True)
     shared = shared_state(treatment, control, kind)
