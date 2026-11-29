@@ -2,10 +2,15 @@
 from __future__ import annotations
 
 import os
+import time
 import uuid
 from pathlib import Path
 
-from .common import read_json, replace_json, utc, write_new_json
+from .common import ProcessLock, read_json, replace_json, utc, write_new_json
+
+
+class StaleAttemptError(RuntimeError):
+    """An old child must exit before any model import or run mutation."""
 
 
 def task_dir(matrix_dir, experiment_id):
@@ -19,6 +24,36 @@ def latest(matrix_dir, experiment_id):
     return read_json(path) if path.is_file() else None
 
 
+def worker_lock(matrix_dir, experiment_id, attempt_id, code_sha, proposal_sha, *, timeout=60):
+    """Wait for manager reservation, then validate identity while owning its OS lock."""
+    if not attempt_id:
+        raise StaleAttemptError("Worker attempt ID missing")
+    lock = ProcessLock(Path(matrix_dir) / "locks" / f"{experiment_id}.lock")
+    deadline = time.monotonic() + timeout
+    while True:
+        try:
+            lock.acquire()
+            break
+        except RuntimeError:
+            if time.monotonic() >= deadline:
+                raise TimeoutError("Timed out waiting for manager task lock") from None
+            time.sleep(0.02)
+    try:
+        entry = latest(matrix_dir, experiment_id)
+        if entry is None or any((entry.get("attempt_id") != attempt_id,
+                                 entry.get("status") != "RUNNING",
+                                 entry.get("experiment_id") != experiment_id,
+                                 entry.get("code_sha") != code_sha,
+                                 entry.get("proposal_sha") != proposal_sha,
+                                 entry.get("launch_committed") is not True,
+                                 entry.get("pid") is None)):
+            raise StaleAttemptError("Worker attempt no longer current or authorized")
+        return lock
+    except BaseException:
+        lock.release()
+        raise
+
+
 def start(matrix_dir, matrix_id, task, code, proposal_sha):
     directory = task_dir(matrix_dir, task["experiment_id"])
     directory.mkdir(parents=True, exist_ok=True)
@@ -29,7 +64,8 @@ def start(matrix_dir, matrix_id, task, code, proposal_sha):
     entry = {"matrix_id": matrix_id, "experiment_id": task["experiment_id"],
              "attempt_id": attempt_id, "code_sha": code["commit"],
              "proposal_sha": proposal_sha, "started_utc": utc(), "pid": None,
-             "status": "RUNNING", "previous_attempt": prior["attempt_id"] if prior else None}
+             "launch_committed": False, "status": "RUNNING",
+             "previous_attempt": prior["attempt_id"] if prior else None}
     write_new_json(directory / f"{attempt_id}.start.json", entry)
     replace_json(directory / "latest.json", entry)
     return entry

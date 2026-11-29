@@ -6,8 +6,9 @@ from pathlib import Path
 
 ROUND = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROUND))
-from engine.common import authorization_gate, git_identity, matrix  # noqa: E402
-from engine.matrix_manager import ProcessLock, matrix_path  # noqa: E402
+from engine.common import authorization_gate, git_identity, matrix, policy  # noqa: E402
+from engine.matrix_manager import matrix_path  # noqa: E402
+from engine import attempts  # noqa: E402
 
 
 def main(argv=None):
@@ -17,6 +18,7 @@ def main(argv=None):
     parser.add_argument("--seed", type=int, required=True)
     parser.add_argument("--authorization", type=Path, required=True)
     parser.add_argument("--confirm-formal-training", action="store_true")
+    parser.add_argument("--attempt-id", required=True)
     args = parser.parse_args(argv)
     code = git_identity(require_clean=True)
     authorization_gate(args.authorization, args.confirm_formal_training, code=code)
@@ -26,7 +28,8 @@ def main(argv=None):
     if os.environ.get("CUBLAS_WORKSPACE_CONFIG") not in (":4096:8", ":16:8") or os.environ.get("PYTHONHASHSEED") != str(args.seed):
         raise RuntimeError("Deterministic CUDA environment must be set before Torch import")
     directory = matrix_path(args.matrix_id)
-    with ProcessLock(directory / "locks" / f"{task['experiment_id']}.lock"):
+    with attempts.worker_lock(directory, task["experiment_id"], args.attempt_id,
+                              code["commit"], policy()[0]["proposal_sha256"]):
         from engine.worker import record_failure, run_task  # Imports Torch only now.
         try:
             result = run_task(task, code, directory, authorization_path=args.authorization,

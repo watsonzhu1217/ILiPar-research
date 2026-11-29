@@ -21,6 +21,15 @@ def verify_train_val(root=ROOT):
                                     PROTOCOL_SHA256)
     root = Path(root)
     dataset = root / DATASET_REL
+    for split in ("train", "val"):
+        split_dir = dataset / "images" / split
+        if not split_dir.is_dir() or split_dir.is_symlink():
+            raise ValueError(f"Missing or linked Train/Val split directory: {split}")
+        entries = list(split_dir.iterdir())
+        actual = {entry.name for entry in entries if entry.is_dir()}
+        if (actual != set(CLASS_ORDER) or len(entries) != len(CLASS_ORDER)
+                or any(entry.is_symlink() for entry in entries)):
+            raise ValueError(f"Wrong Train/Val class directories: {split}: {sorted(entry.name for entry in entries)}")
     if sha(root / PROTOCOL_REL) != PROTOCOL_SHA256:
         raise ValueError("Frozen protocol SHA mismatch")
     manifest = dataset / "manifest.jsonl"

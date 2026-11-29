@@ -1,0 +1,148 @@
+{
+  "scope": "ROUND25A1_SYNTHETIC_ONLY",
+  "baseline_commit": "e8c085ee4b3af5b1995ed3a36d44dd49eb0b49ce",
+  "branch": "research/22-paper-claim-experiment-matrix",
+  "python": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+  "started_utc": "2026-11-29T17:38:05.200662+00:00",
+  "groups": {
+    "round25a1": {
+      "command": [
+        "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "25_formal_training_integration/tests",
+        "-p",
+        "test_round25a1.py",
+        "-v"
+      ],
+      "native_exit_code": 0,
+      "duration_seconds": 4.813,
+      "test_count": 21,
+      "log_path": "25_formal_training_integration/reports/round25a1_round25a1.log",
+      "log_sha256": "6eb5c69df635b8384341c2381ada94b10203d775c01b70c4fa871fa87641dd8e"
+    },
+    "round25a": {
+      "command": [
+        "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "25_formal_training_integration/tests",
+        "-p",
+        "test_round25a.py",
+        "-v"
+      ],
+      "native_exit_code": 0,
+      "duration_seconds": 5.203,
+      "test_count": 11,
+      "log_path": "25_formal_training_integration/reports/round25a1_round25a.log",
+      "log_sha256": "9f42162f87a005b4e87b9f02aa6e79eb065b010dc255c7e471fe31bd702bdc51"
+    },
+    "round24a": {
+      "command": [
+        "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "24_formal_training_engine/tests",
+        "-p",
+        "test_stage_a.py",
+        "-v"
+      ],
+      "native_exit_code": 0,
+      "duration_seconds": 11.015,
+      "test_count": 28,
+      "log_path": "25_formal_training_integration/reports/round25a1_round24a.log",
+      "log_sha256": "1b94531effb85e7c7e3bf6f5d0a42b66b9b03907a3e6623524d48130ca87867a"
+    },
+    "round24c": {
+      "command": [
+        "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "24_formal_training_engine/stage_b",
+        "-p",
+        "test_round24c_io.py",
+        "-v"
+      ],
+      "native_exit_code": 0,
+      "duration_seconds": 0.579,
+      "test_count": 4,
+      "log_path": "25_formal_training_integration/reports/round25a1_round24c.log",
+      "log_sha256": "3e5ae4303920e708142e11059de3560eeddc7157bf86ddf57e91dd16e680f236"
+    },
+    "round24b": {
+      "command": [
+        "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+        "-B",
+        "24_formal_training_engine/stage_b/run_stage_b.py"
+      ],
+      "native_exit_code": 0,
+      "duration_seconds": 91.484,
+      "test_count": null,
+      "log_path": "25_formal_training_integration/reports/round25a1_round24b.log",
+      "log_sha256": "5c7d8c2a914ab92cc9796e84c40ceddea9ce19ec0c2e709cc1f909885dbd9643",
+      "checks": {
+        "continuous_cuda": true,
+        "cuda_checkpoint_and_resume": true,
+        "abrupt_kill_and_recovery": true,
+        "checkpoint_integrity": true,
+        "cross_process_lock": true,
+        "python_failure_and_explicit_retry": true,
+        "pause_and_resume": true,
+        "windows_background_lifetime": true
+      },
+      "stage_result_sha256": "8979d7d758575873d5a40613e8da04258bc5045e3c512f12a3a70ecb8f0ae6a7",
+      "ignored_output_dir": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\stage-b-20261130-013829"
+    }
+  },
+  "protected": {
+    "20_training_protocol_hardening/configs/training_protocol_proposal.json": {
+      "sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "matches_baseline": true
+    },
+    "22_core_ablation/configs/ablation_registry.json": {
+      "sha256": "24a2df0bfe9e086587f5d50b05c6fcb550bc40d6d2d3fdd832cfa6f01495179e",
+      "matches_baseline": true
+    },
+    "11_dataset_builder_pilot/frozen_protocol_v1.json": {
+      "sha256": "c9db29cc33dec430932b7932c597a73f1ca940420511c5c1f54d4d9859c968c6",
+      "matches_baseline": true
+    },
+    "18_independent_training_pipeline/pipeline/data_io.py": {
+      "sha256": "f296a34fbf1d22f8dcb27f997d11ae193073dc372e8c79d6bc07494c1cfba542",
+      "matches_baseline": true
+    },
+    "19_training_chain_validation/r19/early_stopping.py": {
+      "sha256": "4b26e30e8829ef5313e3a5bf392f4145e137fa24ba579b9576eeae8f77471492",
+      "matches_baseline": true
+    },
+    "20_training_protocol_hardening/r20/reproducibility.py": {
+      "sha256": "10269d4548c29aa8cc5c0c361f5fdfe2eb349daa5bae7cf793f4003236c5a4f8",
+      "matches_baseline": true
+    },
+    "21_formal_training_readiness/r21/cuda_resume.py": {
+      "sha256": "c446e54f221851385942954bcc87b07cd11a1086887f90de811d519a925c23f5",
+      "matches_baseline": true
+    },
+    "24_formal_training_engine/configs/engine_policy.json": {
+      "sha256": "5a440ef908be20a19d3ad9c0539ae295b9de22e761abf170f79eb549c821803a",
+      "matches_baseline": true
+    }
+  },
+  "training_authorized": false,
+  "formal_optimizer_steps": 0,
+  "test_png_opened": false,
+  "finished_utc": "2026-11-29T17:39:58.690412+00:00",
+  "all_passed": true
+}
