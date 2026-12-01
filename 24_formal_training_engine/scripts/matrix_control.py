@@ -25,7 +25,8 @@ def main(argv=None):
     args = parser.parse_args(argv)
     if args.synthetic_output_root and args.action not in ("status", "pause"):
         parser.error("Synthetic output root is restricted to status and pause")
-    directory = (SYNTHETIC_OUTPUTS / args.matrix_id if args.synthetic_output_root else matrix_path(args.matrix_id))
+    formal_directory = matrix_path(args.matrix_id)  # Validate both output-root modes identically.
+    directory = (SYNTHETIC_OUTPUTS / args.matrix_id if args.synthetic_output_root else formal_directory)
     if args.action == "pause":
         print(request_pause(directory))
     elif args.action == "status":

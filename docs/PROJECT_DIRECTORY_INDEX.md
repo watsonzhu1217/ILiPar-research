@@ -14,7 +14,7 @@ Round 25-C1 preserves established paths; no historical directory or asset was mo
 | Training protocol proposal | `20_training_protocol_hardening/configs/training_protocol_proposal.json`; still `PROPOSAL_ONLY` |
 | Independent training engine | `24_formal_training_engine/engine/`, `configs/`, `scripts/`; Round 25 integration evidence in `25_formal_training_integration/` |
 | Synthetic engineering outputs | `24_formal_training_engine/outputs/`; retained locally and Git ignored |
-| Formal training outputs | `training_runs/<matrix_id>/<model-seed task>/`; currently reserved and Git ignored; matrix metadata, Last/Best, epochs, logs, heartbeats, attempts and controls share this root |
+| Formal training outputs | `training_runs/<matrix_id>/runs/<experiment_id>/` for task checkpoints and epochs; matrix metadata, logs, heartbeats, attempts and controls remain under `training_runs/<matrix_id>/`; Git ignored |
 | Historical paper and submission files | `ILiPar/`; main-only materials from the historical archive are retained in the Git merge tree |
 | Operator documentation | `README.md`, `docs/FORMAL_TRAINING_OPERATOR_GUIDE.md`, `docs/FORMAL_TRAINING_RECOVERY_GUIDE.md` |
 

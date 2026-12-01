@@ -24,11 +24,17 @@ All runs used the existing `.venv-ilipar-dw` environment. Tests were synthetic o
 | Round 25-A1 worker/attempt (`test_round25a1.py`) | 21/21 passed |
 | Round 25-B retry handoff (`test_round25b_retry.py`) | 4/4 passed |
 | Round 24-C Windows I/O (`test_round24c_io.py`) | 4/4 passed |
-| New release candidate (`test_release_candidate.py`) | 6/6 passed |
+| New release candidate (`test_release_candidate.py`) | Original 6/6 passed; Round 25-C1.1 compatibility revision 9/9 passed |
 | Round 25-B real-process synthetic manager/worker | 9/9 cases passed; exact trajectory comparisons for pause, manager crash, failed retry and mid-epoch kill |
 | Round 24-B CUDA/Windows synthetic | 8/8 groups passed, including background process lifetime |
 
 The real-process synthetic manager test uses TinyNet and redirects only the test harness to the ignored old output root. It does not use the formal training root, model or dataset. The Stage B test exercises CUDA, but does not authorize formal training. The release-specific tests cover 13 model identities, 39 tasks, paired initializer identities inherited from earlier Stage A tests, the output roots, CLI status path, background script path and closed authorization gate.
+
+### Round 25-C1.1 compatibility follow-up
+
+The release test now accepts any branch in `engine/common.py::reviewed_branches()` while still requiring a 40-character lowercase hex commit and clean worktree for execution. A synthetic `main` identity passes; an unreviewed branch, short SHA and dirty worktree fail. Both formal and synthetic matrix IDs now pass through `engine/matrix_manager.py::matrix_path()` validation before a status read or pause write. Forty invalid-input subcases across both roots and both actions were rejected before either operation. The output-root tests use unique IDs and a disposable directory to verify both absent and existing `training_runs/` cases without touching user runs. Root README and `docs/` now show the actual task path `training_runs/<matrix_id>/runs/<experiment_id>/`. See `ROUND25C1_FINAL_COMPATIBILITY_REVIEW.md`.
+
+The full follow-up regression was run again: **77/77 unit tests**, **9/9 Round 25-B real-process synthetic cases**, and **8/8 Round 24-B CUDA/Windows synthetic groups** passed. Protected research SHA-256 values remain equal to `ROUND25C_SHA_MANIFEST.json`; the candidate policy remains unauthorized. The new local ignored test result paths and SHA-256 values are in `ROUND25C_TEST_RESULTS.json`.
 
 ## Remaining limits and review decision
 

@@ -20,4 +20,4 @@ The worker launch handshake uses an attempt ID and task OS lock. A stale worker 
 
 ## Storage and Git boundary
 
-Formal Last/Best, epoch records, logs, PID, attempts and control files stay under `training_runs/<matrix_id>/`, ignored by Git. `24_formal_training_engine/outputs/` retains old synthetic test files. Do not move old files, merge two partial runs, manually mark COMPLETE, or upload checkpoints. There is no offsite backup mechanism in this release candidate.
+Formal Last/Best and epoch records stay under `training_runs/<matrix_id>/runs/<experiment_id>/`; matrix logs, PID, attempts and control files stay under `training_runs/<matrix_id>/`. The whole root is ignored by Git. `24_formal_training_engine/outputs/` retains old synthetic test files. Do not move old files, merge two partial runs, manually mark COMPLETE, or upload checkpoints. There is no offsite backup mechanism in this release candidate.

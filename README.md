@@ -14,7 +14,7 @@ This repository preserves the historical LiPar/ILiPar source and paper materials
 | Two C2/C4 controls | [`22_core_ablation/configs/ablation_registry.json`](22_core_ablation/configs/ablation_registry.json) |
 | Shared training proposal | [`20_training_protocol_hardening/configs/training_protocol_proposal.json`](20_training_protocol_hardening/configs/training_protocol_proposal.json) |
 | Formal training engine | [`24_formal_training_engine/`](24_formal_training_engine/) and [`25_formal_training_integration/`](25_formal_training_integration/) |
-| Formal run artifacts | `training_runs/<matrix_id>/` (Git ignored; separate from archived synthetic `24_formal_training_engine/outputs/`) |
+| Formal run artifacts | `training_runs/<matrix_id>/`, with task files in `runs/<experiment_id>/` (Git ignored; separate from archived synthetic `24_formal_training_engine/outputs/`) |
 | Historical source and submissions | `LiPar-main/`, `LiPar-main_new/`, `ILiPar/` |
 
 Read the [operator guide](docs/FORMAL_TRAINING_OPERATOR_GUIDE.md) and [recovery guide](docs/FORMAL_TRAINING_RECOVERY_GUIDE.md) for status, pause, resume, checkpoint and approval gates. The release candidate [inventory](00_project_control/ROUND25C_RELEASE_INVENTORY.md) and [report](00_project_control/ROUND25C_FREEZE_CANDIDATE_REPORT.md) describe the main/research integration.

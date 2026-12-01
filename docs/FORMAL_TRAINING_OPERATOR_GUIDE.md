@@ -26,7 +26,7 @@ The reviewed future launch path is `24_formal_training_engine/scripts/start_matr
 
 For a legitimately running matrix, use `matrix_control.py status --matrix-id <MATRIX_ID>`, `pause --matrix-id <MATRIX_ID>`, then `resume --matrix-id <MATRIX_ID> --authorization <APPROVAL_PATH> --confirm-formal-training`. `pause` takes effect after the current epoch's validation and checkpoint transaction. `retry-failed` is separate and requires a fresh attempt-bound approval in the engine; never silently retry a failed attempt. See the recovery guide.
 
-All Last/Best checkpoints, epoch metrics, attempt ledger, locks, heartbeat, logs and control files belong under the same root `training_runs/<MATRIX_ID>/`. `24_formal_training_engine/outputs/` remains for synthetic engineering evidence. Both paths are ignored by Git. Disk budget checks use the formal output volume through `engine/common.py::disk_budget()`.
+Last/Best checkpoints and epoch metrics belong under `training_runs/<MATRIX_ID>/runs/<experiment_id>/`; matrix controls, locks, heartbeat and logs remain under `training_runs/<MATRIX_ID>/`. `24_formal_training_engine/outputs/` remains for synthetic engineering evidence. Both output roots are ignored by Git. Disk budget checks use the formal output volume through `engine/common.py::disk_budget()`.
 
 ## Forbidden without a later approval
 

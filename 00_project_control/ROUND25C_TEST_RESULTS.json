@@ -10,8 +10,20 @@
     {"directory": "25_formal_training_integration/tests", "pattern": "test_round25a1.py", "passed": 21, "failed": 0, "errors": 0},
     {"directory": "25_formal_training_integration/tests", "pattern": "test_round25b_retry.py", "passed": 4, "failed": 0, "errors": 0},
     {"directory": "24_formal_training_engine/stage_b", "pattern": "test_round24c_io.py", "passed": 4, "failed": 0, "errors": 0},
-    {"directory": "24_formal_training_engine/tests", "pattern": "test_release_candidate.py", "passed": 6, "failed": 0, "errors": 0}
+    {"directory": "24_formal_training_engine/tests", "pattern": "test_release_candidate.py", "passed": 9, "failed": 0, "errors": 0}
   ],
+  "unit_test_total": {"passed": 77, "failed": 0, "errors": 0},
+  "compatibility_revision": {
+    "base_commit": "5cebebc73211e561f3ce5d2c1043dce6224fc04a",
+    "branch_identity_current_release_passed": true,
+    "branch_identity_synthetic_main_passed": true,
+    "unreviewed_branch_short_sha_dirty_worktree_rejected": true,
+    "training_runs_absent_and_existing_cases_passed": true,
+    "status_read_only_with_existing_task_sentinel": true,
+    "invalid_matrix_id_subcases_rejected_before_status_or_pause": 40,
+    "formal_training_authorized": false,
+    "protected_source_hashes_unchanged": true
+  },
   "unittest_command_template": "& '.\\.venv-ilipar-dw\\Scripts\\python.exe' -B -m unittest discover -s <directory> -p <pattern> -q",
   "round25b_real_process_synthetic": {
     "command": "& '.\\.venv-ilipar-dw\\Scripts\\python.exe' -B 25_formal_training_integration/tests/run_round25b.py",
@@ -28,8 +40,8 @@
       "failed_twice_two_bound_approvals",
       "retry_handoff_six_boundaries"
     ],
-    "result_path_ignored": "24_formal_training_engine/outputs/round25b-20261201-194957-094324/round25b_results.json",
-    "result_sha256": "874130fcb40acc35276c5d6dcb31247bbb3beee1a4f9db51a903b34ddbaa96e8",
+    "result_path_ignored": "24_formal_training_engine/outputs/round25b-20261201-201009-ade5f6/round25b_results.json",
+    "result_sha256": "341c59e1623a7a188bfe2c67a096f0480d0f5b8130a363f84c793177bded829c",
     "trajectory_comparisons": {"pause": "EXACT", "manager_crash": "EXACT", "failed_retry": "EXACT", "mid_epoch_kill": "EXACT"}
   },
   "round24b_cuda_windows_synthetic": {
@@ -46,7 +58,7 @@
       "pause_and_resume",
       "windows_background_lifetime"
     ],
-    "result_path_ignored": "24_formal_training_engine/outputs/stage-b-20261201-195122/stage_b_results.json",
-    "result_sha256": "cbc4836510ce2d8d42422029ea3b5dbea52d283e053837ca5ac7b52def947b3e"
+    "result_path_ignored": "24_formal_training_engine/outputs/stage-b-20261201-201132/stage_b_results.json",
+    "result_sha256": "ac532226b559ba7970a7c01d4c978e976e5ce8a61a0a308d98601f4ca9062390"
   }
 }
