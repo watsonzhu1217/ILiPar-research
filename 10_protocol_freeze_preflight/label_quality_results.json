@@ -1,0 +1,453 @@
+{
+  "git_head": "6f17bfe835514ad7393f96e3083eaa4f1c796eda",
+  "sources": {
+    "normal": {
+      "raw_csv": "LiPar-main/OriginalDataset/normal.csv",
+      "raw_rows": 988872,
+      "labels": {
+        "source_assigned_R": 988872
+      },
+      "dlc": {
+        "2": 10130,
+        "8": 928136,
+        "5": 50606
+      },
+      "anomalies": {
+        "pseudoheader_record": 1,
+        "fixed_width_extra_slots_records": 60736,
+        "nonzero_payload_outside_DLC": 1
+      },
+      "window_counts": {
+        "all_file_bad_windows": 1,
+        "all_file_complete_windows": 36624
+      },
+      "clean_by_guard": {
+        "10": {
+          "train": {
+            "normal_rejected": 1,
+            "normal_kept": 21963
+          },
+          "val": {
+            "normal_kept": 7305
+          },
+          "test": {
+            "normal_kept": 7315
+          },
+          "embargo": {
+            "normal_kept": 40
+          }
+        },
+        "20": {
+          "train": {
+            "normal_rejected": 1,
+            "normal_kept": 21953
+          },
+          "val": {
+            "normal_kept": 7285
+          },
+          "test": {
+            "normal_kept": 7305
+          },
+          "embargo": {
+            "normal_kept": 80
+          }
+        },
+        "50": {
+          "train": {
+            "normal_rejected": 1,
+            "normal_kept": 21923
+          },
+          "val": {
+            "normal_kept": 7225
+          },
+          "test": {
+            "normal_kept": 7275
+          },
+          "embargo": {
+            "normal_kept": 200
+          }
+        },
+        "100": {
+          "train": {
+            "normal_rejected": 1,
+            "normal_kept": 21873
+          },
+          "val": {
+            "normal_kept": 7125
+          },
+          "test": {
+            "normal_kept": 7225
+          },
+          "embargo": {
+            "normal_kept": 400
+          }
+        }
+      },
+      "remainder_rows": 24
+    },
+    "dos": {
+      "raw_csv": "LiPar-main/OriginalDataset/DoS_Attack_dataset.csv",
+      "raw_rows": 3665771,
+      "labels": {
+        "R": 3078250,
+        "T": 587521
+      },
+      "dlc": {
+        "8": 3634583,
+        "2": 31188
+      },
+      "anomalies": {},
+      "window_counts": {
+        "all_file_complete_windows": 135769
+      },
+      "clean_by_guard": {
+        "10": {
+          "train": {
+            "normal_kept": 36271,
+            "dos_kept": 25378
+          },
+          "val": {
+            "dos_kept": 7806,
+            "normal_kept": 12727
+          },
+          "test": {
+            "normal_kept": 13541,
+            "dos_kept": 7003
+          },
+          "embargo": {
+            "dos_kept": 20,
+            "normal_kept": 20
+          }
+        },
+        "20": {
+          "train": {
+            "normal_kept": 36271,
+            "dos_kept": 25368
+          },
+          "val": {
+            "normal_kept": 12715,
+            "dos_kept": 7798
+          },
+          "test": {
+            "normal_kept": 13531,
+            "dos_kept": 7003
+          },
+          "embargo": {
+            "dos_kept": 38,
+            "normal_kept": 42
+          }
+        },
+        "50": {
+          "train": {
+            "normal_kept": 36271,
+            "dos_kept": 25338
+          },
+          "val": {
+            "normal_kept": 12655,
+            "dos_kept": 7798
+          },
+          "test": {
+            "normal_kept": 13501,
+            "dos_kept": 7003
+          },
+          "embargo": {
+            "dos_kept": 68,
+            "normal_kept": 132
+          }
+        },
+        "100": {
+          "train": {
+            "normal_kept": 36256,
+            "dos_kept": 25303
+          },
+          "val": {
+            "normal_kept": 12565,
+            "dos_kept": 7788
+          },
+          "test": {
+            "normal_kept": 13451,
+            "dos_kept": 7003
+          },
+          "embargo": {
+            "normal_kept": 287,
+            "dos_kept": 113
+          }
+        }
+      },
+      "remainder_rows": 8
+    },
+    "fuzzy": {
+      "raw_csv": "LiPar-main/OriginalDataset/Fuzzy_Attack_dataset.csv",
+      "raw_rows": 3838860,
+      "labels": {
+        "R": 3347013,
+        "T": 491847
+      },
+      "dlc": {
+        "8": 3751024,
+        "5": 53451,
+        "2": 34382,
+        "6": 3
+      },
+      "anomalies": {},
+      "window_counts": {
+        "all_file_complete_windows": 142180
+      },
+      "clean_by_guard": {
+        "10": {
+          "train": {
+            "normal_kept": 32869,
+            "fuzzy_kept": 32627
+          },
+          "val": {
+            "normal_kept": 14691,
+            "fuzzy_kept": 7124
+          },
+          "test": {
+            "fuzzy_kept": 7998,
+            "normal_kept": 13828
+          },
+          "embargo": {
+            "normal_kept": 20,
+            "fuzzy_kept": 20
+          }
+        },
+        "20": {
+          "train": {
+            "normal_kept": 32859,
+            "fuzzy_kept": 32627
+          },
+          "val": {
+            "normal_kept": 14681,
+            "fuzzy_kept": 7114
+          },
+          "test": {
+            "fuzzy_kept": 7988,
+            "normal_kept": 13828
+          },
+          "embargo": {
+            "normal_kept": 40,
+            "fuzzy_kept": 40
+          }
+        },
+        "50": {
+          "train": {
+            "normal_kept": 32842,
+            "fuzzy_kept": 32614
+          },
+          "val": {
+            "normal_kept": 14651,
+            "fuzzy_kept": 7084
+          },
+          "test": {
+            "fuzzy_kept": 7958,
+            "normal_kept": 13828
+          },
+          "embargo": {
+            "fuzzy_kept": 113,
+            "normal_kept": 87
+          }
+        },
+        "100": {
+          "train": {
+            "normal_kept": 32842,
+            "fuzzy_kept": 32564
+          },
+          "val": {
+            "normal_kept": 14601,
+            "fuzzy_kept": 7034
+          },
+          "test": {
+            "normal_kept": 13799,
+            "fuzzy_kept": 7937
+          },
+          "embargo": {
+            "fuzzy_kept": 234,
+            "normal_kept": 166
+          }
+        }
+      },
+      "remainder_rows": 0
+    },
+    "gear": {
+      "raw_csv": "LiPar-main/OriginalDataset/Spoofing_the_drive_gear_dataset.csv",
+      "raw_rows": 4443142,
+      "labels": {
+        "R": 3845890,
+        "T": 597252
+      },
+      "dlc": {
+        "8": 4402977,
+        "2": 40165
+      },
+      "anomalies": {},
+      "window_counts": {
+        "all_file_complete_windows": 164560
+      },
+      "clean_by_guard": {
+        "10": {
+          "train": {
+            "normal_kept": 36860,
+            "gear_kept": 42064
+          },
+          "val": {
+            "gear_kept": 14177,
+            "normal_kept": 12115
+          },
+          "test": {
+            "gear_kept": 13809,
+            "normal_kept": 12493
+          },
+          "embargo": {
+            "gear_kept": 40
+          }
+        },
+        "20": {
+          "train": {
+            "normal_kept": 36860,
+            "gear_kept": 42054
+          },
+          "val": {
+            "gear_kept": 14157,
+            "normal_kept": 12115
+          },
+          "test": {
+            "gear_kept": 13799,
+            "normal_kept": 12493
+          },
+          "embargo": {
+            "gear_kept": 80
+          }
+        },
+        "50": {
+          "train": {
+            "normal_kept": 36860,
+            "gear_kept": 42024
+          },
+          "val": {
+            "normal_kept": 12104,
+            "gear_kept": 14108
+          },
+          "test": {
+            "gear_kept": 13769,
+            "normal_kept": 12493
+          },
+          "embargo": {
+            "gear_kept": 189,
+            "normal_kept": 11
+          }
+        },
+        "100": {
+          "train": {
+            "normal_kept": 36860,
+            "gear_kept": 41974
+          },
+          "val": {
+            "normal_kept": 12054,
+            "gear_kept": 14058
+          },
+          "test": {
+            "normal_kept": 12478,
+            "gear_kept": 13734
+          },
+          "embargo": {
+            "gear_kept": 324,
+            "normal_kept": 76
+          }
+        }
+      },
+      "remainder_rows": 22
+    },
+    "rpm": {
+      "raw_csv": "LiPar-main/OriginalDataset/Spoofing_the_RPM_gauge_dataset.csv",
+      "raw_rows": 4621702,
+      "labels": {
+        "R": 3966805,
+        "T": 654897
+      },
+      "dlc": {
+        "8": 4580226,
+        "2": 41476
+      },
+      "anomalies": {},
+      "window_counts": {
+        "all_file_complete_windows": 171174
+      },
+      "clean_by_guard": {
+        "10": {
+          "train": {
+            "normal_kept": 37528,
+            "rpm_kept": 45364
+          },
+          "val": {
+            "normal_kept": 11804,
+            "rpm_kept": 15810
+          },
+          "test": {
+            "rpm_kept": 15432,
+            "normal_kept": 12193
+          },
+          "embargo": {
+            "rpm_kept": 31,
+            "normal_kept": 9
+          }
+        },
+        "20": {
+          "train": {
+            "normal_kept": 37528,
+            "rpm_kept": 45354
+          },
+          "val": {
+            "normal_kept": 11794,
+            "rpm_kept": 15800
+          },
+          "test": {
+            "rpm_kept": 15422,
+            "normal_kept": 12193
+          },
+          "embargo": {
+            "rpm_kept": 61,
+            "normal_kept": 19
+          }
+        },
+        "50": {
+          "train": {
+            "normal_kept": 37528,
+            "rpm_kept": 45324
+          },
+          "val": {
+            "normal_kept": 11757,
+            "rpm_kept": 15777
+          },
+          "test": {
+            "rpm_kept": 15392,
+            "normal_kept": 12193
+          },
+          "embargo": {
+            "rpm_kept": 144,
+            "normal_kept": 56
+          }
+        },
+        "100": {
+          "train": {
+            "normal_kept": 37528,
+            "rpm_kept": 45274
+          },
+          "val": {
+            "normal_kept": 11657,
+            "rpm_kept": 15777
+          },
+          "test": {
+            "rpm_kept": 15342,
+            "normal_kept": 12193
+          },
+          "embargo": {
+            "rpm_kept": 244,
+            "normal_kept": 156
+          }
+        }
+      },
+      "remainder_rows": 4
+    }
+  }
+}

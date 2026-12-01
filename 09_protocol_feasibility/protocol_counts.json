@@ -1,0 +1,165 @@
+{
+  "git_head": "a59c92293898a063b5b6e81beb5164ca2c24ec87",
+  "command": "& '.\\.venv-ilipar-dw\\Scripts\\python.exe' -B '.\\09_protocol_feasibility\\protocol_counts.py'",
+  "method": "Within each source, chronological 60/20/20 complete-window ranks before the >1s gap; independent normal uses all complete windows. Remove 20 windows on each side of both rank boundaries. No tail in B.",
+  "embargo_windows_each_side": 20,
+  "embargo_raw_messages_each_side": 540,
+  "historical_main_five_class": {
+    "train": {
+      "Normal": 25637,
+      "DoS": 28145,
+      "Fuzzy": 33439,
+      "Gear": 49063,
+      "RPM": 53646
+    },
+    "val": {
+      "Normal": 7325,
+      "DoS": 8042,
+      "Fuzzy": 9554,
+      "Gear": 14018,
+      "RPM": 15328
+    },
+    "test": {
+      "Normal": 3662,
+      "DoS": 4020,
+      "Fuzzy": 4776,
+      "Gear": 7009,
+      "RPM": 7663
+    }
+  },
+  "candidate_B": {
+    "train": {
+      "Normal": 165472,
+      "DoS": 25368,
+      "Fuzzy": 32627,
+      "Gear": 42054,
+      "RPM": 45354
+    },
+    "val": {
+      "Normal": 58590,
+      "DoS": 7798,
+      "Fuzzy": 7114,
+      "Gear": 14157,
+      "RPM": 15800
+    },
+    "test": {
+      "Normal": 59350,
+      "DoS": 7003,
+      "Fuzzy": 7988,
+      "Gear": 13799,
+      "RPM": 15422
+    },
+    "embargo": {
+      "Normal": 181,
+      "DoS": 38,
+      "Fuzzy": 40,
+      "Gear": 80,
+      "RPM": 61
+    }
+  },
+  "candidate_C": {
+    "normal_independent_test": 7305,
+    "source_normal_pregap_test": {
+      "dos": 13531,
+      "fuzzy": 13828,
+      "gear": 12493,
+      "rpm": 12193
+    },
+    "shared_tail_canonical_raw_rows": 891068,
+    "shared_tail_canonical_nonoverlap_27_windows": 33002
+  },
+  "sources": {
+    "normal": {
+      "raw_csv": "LiPar-main/OriginalDataset/normal.csv",
+      "raw_sha256": "efde17721247cdc02884691cbc4c42fe68c9f350cb298f90488dd1d1d0158bf0",
+      "raw_rows": 988872,
+      "eligible_complete_windows": 36624,
+      "cut_window_60pct": 21974,
+      "cut_window_80pct": 29299,
+      "candidate_counts": {
+        "train_normal": 21954,
+        "embargo_normal": 80,
+        "val_normal": 7285,
+        "test_normal": 7305
+      },
+      "excluded_shared_tail_and_cross_boundary_windows": 0
+    },
+    "dos": {
+      "raw_csv": "LiPar-main/OriginalDataset/DoS_Attack_dataset.csv",
+      "raw_sha256": "09bf3136647b1d846d13c374f26208f06ffeba18369093fc57c8076fc56b795e",
+      "raw_rows": 3665771,
+      "eligible_complete_windows": 102766,
+      "cut_window_60pct": 61659,
+      "cut_window_80pct": 82212,
+      "candidate_counts": {
+        "train_normal": 36271,
+        "train_attack": 25368,
+        "embargo_attack": 38,
+        "embargo_normal": 42,
+        "val_normal": 12715,
+        "val_attack": 7798,
+        "test_normal": 13531,
+        "test_attack": 7003
+      },
+      "excluded_shared_tail_and_cross_boundary_windows": 33003
+    },
+    "fuzzy": {
+      "raw_csv": "LiPar-main/OriginalDataset/Fuzzy_Attack_dataset.csv",
+      "raw_sha256": "a0e78dff6365a1ad3d314973f1ac5879b57f9b80c40eb07b1e3bbe4aeddaecfe",
+      "raw_rows": 3838860,
+      "eligible_complete_windows": 109177,
+      "cut_window_60pct": 65506,
+      "cut_window_80pct": 87341,
+      "candidate_counts": {
+        "train_normal": 32859,
+        "train_attack": 32627,
+        "embargo_normal": 40,
+        "val_normal": 14681,
+        "val_attack": 7114,
+        "embargo_attack": 40,
+        "test_attack": 7988,
+        "test_normal": 13828
+      },
+      "excluded_shared_tail_and_cross_boundary_windows": 33003
+    },
+    "gear": {
+      "raw_csv": "LiPar-main/OriginalDataset/Spoofing_the_drive_gear_dataset.csv",
+      "raw_sha256": "b4eba43605fff337117ff30e13c33f63b56eec3b00927c8bccb31192df3bee23",
+      "raw_rows": 4443142,
+      "eligible_complete_windows": 131558,
+      "cut_window_60pct": 78934,
+      "cut_window_80pct": 105246,
+      "candidate_counts": {
+        "train_normal": 36860,
+        "train_attack": 42054,
+        "embargo_attack": 80,
+        "val_attack": 14157,
+        "val_normal": 12115,
+        "test_attack": 13799,
+        "test_normal": 12493
+      },
+      "excluded_shared_tail_and_cross_boundary_windows": 33002
+    },
+    "rpm": {
+      "raw_csv": "LiPar-main/OriginalDataset/Spoofing_the_RPM_gauge_dataset.csv",
+      "raw_sha256": "6718c6cb0a5fe6bdf0e966a680f1d6d7d79c063d603254d6118c16aaeb74974d",
+      "raw_rows": 4621702,
+      "eligible_complete_windows": 138171,
+      "cut_window_60pct": 82902,
+      "cut_window_80pct": 110536,
+      "candidate_counts": {
+        "train_normal": 37528,
+        "train_attack": 45354,
+        "embargo_attack": 61,
+        "embargo_normal": 19,
+        "val_normal": 11794,
+        "val_attack": 15800,
+        "test_attack": 15422,
+        "test_normal": 12193
+      },
+      "excluded_shared_tail_and_cross_boundary_windows": 33003
+    }
+  },
+  "window_overlap_between_B_splits_within_source": 0,
+  "cross_source_pregap_raw_overlap": "not established; bounded duplicate probe cannot prove zero"
+}

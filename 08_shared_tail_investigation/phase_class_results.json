@@ -1,0 +1,126 @@
+{
+  "git_head": "499c2fec0fb2b818d488e5a63f7a53275cdf90f6",
+  "command": "& '.\\.venv-ilipar-dw\\Scripts\\python.exe' -B '.\\08_shared_tail_investigation\\phase_class_distribution.py'",
+  "source_manifests": "round-07 ignored outputs/{source}_windows.tsv; SHA-256 checked against tracked summaries",
+  "shared_tail_sequence_copies": 4,
+  "corresponding_raw_rows_per_copy": 891068,
+  "cross_source_redundant_row_observations": 2673204,
+  "sources": [
+    {
+      "source": "dos",
+      "gap_start_raw_physical_line_inclusive": 2774704,
+      "gap_seconds": 22.358267068862915,
+      "gap_first_message_offset_in_27_window": 21,
+      "raw_rows_from_gap_to_EOF": 891068,
+      "phase_boundary_is_descriptive_not_verified_session": true,
+      "phases": {
+        "before_gap": {
+          "complete_windows": 102766,
+          "attack_T_windows": 40207,
+          "all_R_windows": 62559
+        },
+        "crosses_gap": {
+          "complete_windows": 1,
+          "attack_T_windows": 0,
+          "all_R_windows": 1
+        },
+        "from_gap_to_EOF": {
+          "complete_windows": 33002,
+          "attack_T_windows": 0,
+          "all_R_windows": 33002
+        }
+      },
+      "trailing_incomplete_rows": 8,
+      "trailing_incomplete_rows_stage": "from_gap_to_EOF",
+      "raw_rows_total": 3665771,
+      "raw_rows_before_gap": 2774703
+    },
+    {
+      "source": "fuzzy",
+      "gap_start_raw_physical_line_inclusive": 2947793,
+      "gap_seconds": 2539.4823081493378,
+      "gap_first_message_offset_in_27_window": 13,
+      "raw_rows_from_gap_to_EOF": 891068,
+      "phase_boundary_is_descriptive_not_verified_session": true,
+      "phases": {
+        "before_gap": {
+          "complete_windows": 109177,
+          "attack_T_windows": 47769,
+          "all_R_windows": 61408
+        },
+        "crosses_gap": {
+          "complete_windows": 1,
+          "attack_T_windows": 0,
+          "all_R_windows": 1
+        },
+        "from_gap_to_EOF": {
+          "complete_windows": 33002,
+          "attack_T_windows": 0,
+          "all_R_windows": 33002
+        }
+      },
+      "trailing_incomplete_rows": 0,
+      "trailing_incomplete_rows_stage": "from_gap_to_EOF",
+      "raw_rows_total": 3838860,
+      "raw_rows_before_gap": 2947792
+    },
+    {
+      "source": "gear",
+      "gap_start_raw_physical_line_inclusive": 3552075,
+      "gap_seconds": 5588.125844955444,
+      "gap_first_message_offset_in_27_window": 8,
+      "raw_rows_from_gap_to_EOF": 891068,
+      "phase_boundary_is_descriptive_not_verified_session": true,
+      "phases": {
+        "before_gap": {
+          "complete_windows": 131558,
+          "attack_T_windows": 70090,
+          "all_R_windows": 61468
+        },
+        "crosses_gap": {
+          "complete_windows": 1,
+          "attack_T_windows": 0,
+          "all_R_windows": 1
+        },
+        "from_gap_to_EOF": {
+          "complete_windows": 33001,
+          "attack_T_windows": 0,
+          "all_R_windows": 33001
+        }
+      },
+      "trailing_incomplete_rows": 22,
+      "trailing_incomplete_rows_stage": "from_gap_to_EOF",
+      "raw_rows_total": 4443142,
+      "raw_rows_before_gap": 3552074
+    },
+    {
+      "source": "rpm",
+      "gap_start_raw_physical_line_inclusive": 3730635,
+      "gap_seconds": 7744.934786081314,
+      "gap_first_message_offset_in_27_window": 17,
+      "raw_rows_from_gap_to_EOF": 891068,
+      "phase_boundary_is_descriptive_not_verified_session": true,
+      "phases": {
+        "before_gap": {
+          "complete_windows": 138171,
+          "attack_T_windows": 76637,
+          "all_R_windows": 61534
+        },
+        "crosses_gap": {
+          "complete_windows": 1,
+          "attack_T_windows": 0,
+          "all_R_windows": 1
+        },
+        "from_gap_to_EOF": {
+          "complete_windows": 33002,
+          "attack_T_windows": 0,
+          "all_R_windows": 33002
+        }
+      },
+      "trailing_incomplete_rows": 4,
+      "trailing_incomplete_rows_stage": "from_gap_to_EOF",
+      "raw_rows_total": 4621702,
+      "raw_rows_before_gap": 3730634
+    }
+  ]
+}

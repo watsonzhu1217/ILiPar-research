@@ -1,0 +1,8 @@
+# SHA-256  bytes  filename; seven copied source artifacts; source files unchanged
+b65b63e62ff1bb80d4a2d6cd57a8c843ab96a3437f739c7380d907d068be5a98  6324  FULL_BUILD_EXECUTION_REPORT.md
+585eb68244984c101ce663bd248af2548abfff901e41fd6c41edc42b0bd0244a  4082  run_meta.json
+188e58b463efac5f5909659671b89c63ce3ba2eea29ca95b102abc642cda4ecf  3667  verification.json
+38bdc5212b879c05fee347b349ef07a85a0e06772827d9021af004cd0c4bcc9d  6074  independent_recheck.json
+3fb86bd6fcf9e77baf8046eb9ab2f7f57db26fed48edfa892b17dcb0a9ff58c0  229  COMPLETE.json
+134ef1eebace16c94132947bbc5b7bc20e47c0fdd767701d3f05fe29db73964e  501  ilipar-bc-v1-full-20261127-223453.execution.txt
+d89490084a199b7f5d2f3d11b8978e8c617ca386a1c5517bbea4c545a540ea07  7336  ilipar-bc-v1-full-20261127-223453.stdout.log

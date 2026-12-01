@@ -1,0 +1,20 @@
+{
+  "round": "24-A",
+  "base_commit": "647c792108b2b23997618b1b97147dc64ca35180",
+  "branch": "research/22-paper-claim-experiment-matrix",
+  "status": "STAGE_A_CPU_SYNTHETIC_PASS_FORMAL_TRAINING_UNAUTHORIZED",
+  "models": 13,
+  "seeds": [20261128, 20261129, 20261130],
+  "tasks": 39,
+  "tests_run": 28,
+  "tests_passed": 28,
+  "tests_failed": 0,
+  "historical_tracked_files_sha_checked": 17,
+  "historical_weights_sha_checked": 6,
+  "real_png_read": 0,
+  "real_train_val_dataloaders_created": 0,
+  "official_optimizer_steps": 0,
+  "stage_b_cuda_executed": false,
+  "formal_training_executed": false,
+  "stage_a_results_sha256": "fec0f2f7cfef0119bfb3fe5ae81798647e49ded35574ece17226fbdc35fcb6d9"
+}

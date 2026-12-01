@@ -1,0 +1,164 @@
+{
+  "status": "PASS",
+  "model_count": 11,
+  "models": {
+    "DWPar": {
+      "source": "LiPar-main/DWParNet/par_DWconv2.py",
+      "source_sha256": "4bd33d83f1a79bf614effc067453db9b2f6fce532994819340a9e2ac1bf04582",
+      "class_or_factory": "ParDW",
+      "constructor_positional_args": [
+        5
+      ],
+      "parameters": 2427813,
+      "state_keys_equal": true,
+      "state_shapes_equal": true,
+      "temporal_mode": null,
+      "external_pretrained_weights_loaded": false
+    },
+    "STPar": {
+      "source": "LiPar-main/STParNet/par_DW_LSTM4.py",
+      "source_sha256": "e25ff0c2d14478150699a193afb58b0fb37c2e18f8bc53da5e44e5cdc8e2476d",
+      "class_or_factory": "ParDWLSTM",
+      "constructor_positional_args": [
+        9,
+        32,
+        2,
+        5
+      ],
+      "parameters": 374410,
+      "state_keys_equal": true,
+      "state_shapes_equal": true,
+      "temporal_mode": "correct",
+      "external_pretrained_weights_loaded": false
+    },
+    "IDWPar_100": {
+      "source": "LiPar-main/new/DW_new/DWpar_new.py",
+      "source_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+      "class_or_factory": "ParDW_100",
+      "constructor_positional_args": [
+        5
+      ],
+      "parameters": 2430117,
+      "state_keys_equal": true,
+      "state_shapes_equal": true,
+      "temporal_mode": null,
+      "external_pretrained_weights_loaded": false
+    },
+    "IDWPar_075": {
+      "source": "LiPar-main/new/DW_new/DWpar_new.py",
+      "source_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+      "class_or_factory": "ParDW_075",
+      "constructor_positional_args": [
+        5
+      ],
+      "parameters": 1370045,
+      "state_keys_equal": true,
+      "state_shapes_equal": true,
+      "temporal_mode": null,
+      "external_pretrained_weights_loaded": false
+    },
+    "IDWPar_050": {
+      "source": "LiPar-main/new/DW_new/DWpar_new.py",
+      "source_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+      "class_or_factory": "ParDW_050",
+      "constructor_positional_args": [
+        5
+      ],
+      "parameters": 611669,
+      "state_keys_equal": true,
+      "state_shapes_equal": true,
+      "temporal_mode": null,
+      "external_pretrained_weights_loaded": false
+    },
+    "ISTPar_100": {
+      "source": "LiPar-main/new/ST_new/STpar_new.py",
+      "source_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+      "class_or_factory": "ParST_100",
+      "constructor_positional_args": [
+        9,
+        32,
+        2,
+        5
+      ],
+      "parameters": 373226,
+      "state_keys_equal": true,
+      "state_shapes_equal": true,
+      "temporal_mode": "correct",
+      "external_pretrained_weights_loaded": false
+    },
+    "ISTPar_075": {
+      "source": "LiPar-main/new/ST_new/STpar_new.py",
+      "source_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+      "class_or_factory": "ParST_075",
+      "constructor_positional_args": [
+        9,
+        32,
+        2,
+        5
+      ],
+      "parameters": 272514,
+      "state_keys_equal": true,
+      "state_shapes_equal": true,
+      "temporal_mode": "correct",
+      "external_pretrained_weights_loaded": false
+    },
+    "ISTPar_050": {
+      "source": "LiPar-main/new/ST_new/STpar_new.py",
+      "source_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+      "class_or_factory": "ParST_050",
+      "constructor_positional_args": [
+        9,
+        32,
+        2,
+        5
+      ],
+      "parameters": 178586,
+      "state_keys_equal": true,
+      "state_shapes_equal": true,
+      "temporal_mode": "correct",
+      "external_pretrained_weights_loaded": false
+    },
+    "CANet": {
+      "source": "LiPar-main/BaselineModels/CANet/CANet.py",
+      "source_sha256": "defaa6c3e44cf5de1f4fdc27d45ffd4cdcdfdfe961ebf57b61d1f061d1108c1d",
+      "class_or_factory": "CANet",
+      "constructor_positional_args": [
+        9,
+        32,
+        1,
+        5
+      ],
+      "parameters": 6125,
+      "state_keys_equal": true,
+      "state_shapes_equal": true,
+      "temporal_mode": "correct",
+      "external_pretrained_weights_loaded": false
+    },
+    "EfficientNetB0": {
+      "source": "LiPar-main/BaselineModels/EfficientNet/EfficientNet.py",
+      "source_sha256": "82ab00b845962b8fe7656c6c2f6d5ec5b6d3c623663218a6ac0d346789ad15e2",
+      "class_or_factory": "efficientnet_b0",
+      "constructor_positional_args": [
+        5
+      ],
+      "parameters": 4013953,
+      "state_keys_equal": true,
+      "state_shapes_equal": true,
+      "temporal_mode": null,
+      "external_pretrained_weights_loaded": false
+    },
+    "MobileNetV3Small": {
+      "source": "LiPar-main/BaselineModels/MobileNetV3/model_v3.py",
+      "source_sha256": "41b786d5a5c62a0a9ea9cefca4e8e5bf6c5ffb33d00c3c67defdd65672e1819b",
+      "class_or_factory": "mobilenet_v3_small",
+      "constructor_positional_args": [
+        5
+      ],
+      "parameters": 1522981,
+      "state_keys_equal": true,
+      "state_shapes_equal": true,
+      "temporal_mode": null,
+      "external_pretrained_weights_loaded": false
+    }
+  }
+}

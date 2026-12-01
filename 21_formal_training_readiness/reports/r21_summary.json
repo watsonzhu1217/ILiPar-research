@@ -1,0 +1,216 @@
+{
+  "round": 21,
+  "status": "CONDITIONAL_GO_FOR_FORMAL_TRAINING_PROTOCOL_REVIEW",
+  "training_authorized": false,
+  "formal_training_executed": false,
+  "official_optimizer_steps": 0,
+  "official_checkpoint_count": 0,
+  "test_pixels_read": false,
+  "synthetic_cuda_resume": {
+    "status": "PASS",
+    "checks": {
+      "model_state_dict": true,
+      "optimizer_state_dict": true,
+      "scheduler_state_dict": true,
+      "rng_state": true,
+      "early_stopping": true,
+      "identity": true,
+      "training_config": true,
+      "epoch2_order": true,
+      "epoch2_train_loss": true,
+      "epoch2_val_loss": true,
+      "epoch2_lr": true
+    },
+    "synthetic_optimizer_steps_total": 20
+  },
+  "real_data_preflight": {
+    "status": "PASS",
+    "identity": {
+      "dataset_run_id": "ilipar-bc-v1-full-20261127-223453",
+      "protocol_version": "ILiPar-B-C-v1.0",
+      "protocol_sha256": "c9db29cc33dec430932b7932c597a73f1ca940420511c5c1f54d4d9859c968c6",
+      "manifest_bytes": 910284916,
+      "manifest_sha256": "2bbbe75dc762093cc3810dd0455f30adb98fd9ccedc01317270d11a7ee3a842d",
+      "complete_images": 509835,
+      "expected_counts": {
+        "train": {
+          "normal": 164301,
+          "dos": 25303,
+          "fuzzy": 32550,
+          "gear": 41765,
+          "rpm": 45076
+        },
+        "val": {
+          "normal": 56110,
+          "dos": 7575,
+          "fuzzy": 6929,
+          "gear": 13658,
+          "rpm": 15194
+        },
+        "test": {
+          "normal": 58073,
+          "dos": 6870,
+          "fuzzy": 7849,
+          "gear": 13465,
+          "rpm": 15117
+        }
+      },
+      "test_pixels_read": false
+    },
+    "fixed_samples": {
+      "train": {
+        "count": 5,
+        "shape": [
+          5,
+          3,
+          9,
+          9
+        ],
+        "dtype": "torch.float32",
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "range": [
+          0.0,
+          1.0
+        ]
+      },
+      "val": {
+        "count": 5,
+        "shape": [
+          5,
+          3,
+          9,
+          9
+        ],
+        "dtype": "torch.float32",
+        "labels": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "range": [
+          0.0,
+          1.0
+        ]
+      }
+    },
+    "loader_status": "PASS",
+    "loader_setting_count": 6
+  },
+  "official_model_preflight": {
+    "status": "PASS",
+    "model_count": 11,
+    "models": [
+      {
+        "status": "PASS",
+        "model": "DWPar",
+        "parameters": 2427813,
+        "nonzero_gradient_tensors": 41,
+        "state_restored_exact": true
+      },
+      {
+        "status": "PASS",
+        "model": "STPar",
+        "parameters": 374410,
+        "nonzero_gradient_tensors": 51,
+        "state_restored_exact": true
+      },
+      {
+        "status": "PASS",
+        "model": "IDWPar_100",
+        "parameters": 2430117,
+        "nonzero_gradient_tensors": 59,
+        "state_restored_exact": true
+      },
+      {
+        "status": "PASS",
+        "model": "IDWPar_075",
+        "parameters": 1370045,
+        "nonzero_gradient_tensors": 59,
+        "state_restored_exact": true
+      },
+      {
+        "status": "PASS",
+        "model": "IDWPar_050",
+        "parameters": 611669,
+        "nonzero_gradient_tensors": 59,
+        "state_restored_exact": true
+      },
+      {
+        "status": "PASS",
+        "model": "ISTPar_100",
+        "parameters": 373226,
+        "nonzero_gradient_tensors": 69,
+        "state_restored_exact": true
+      },
+      {
+        "status": "PASS",
+        "model": "ISTPar_075",
+        "parameters": 272514,
+        "nonzero_gradient_tensors": 69,
+        "state_restored_exact": true
+      },
+      {
+        "status": "PASS",
+        "model": "ISTPar_050",
+        "parameters": 178586,
+        "nonzero_gradient_tensors": 69,
+        "state_restored_exact": true
+      },
+      {
+        "status": "PASS",
+        "model": "CANet",
+        "parameters": 6125,
+        "nonzero_gradient_tensors": 10,
+        "state_restored_exact": true
+      },
+      {
+        "status": "PASS",
+        "model": "EfficientNetB0",
+        "parameters": 4013953,
+        "nonzero_gradient_tensors": 213,
+        "state_restored_exact": true
+      },
+      {
+        "status": "PASS",
+        "model": "MobileNetV3Small",
+        "parameters": 1522981,
+        "nonzero_gradient_tensors": 142,
+        "state_restored_exact": true
+      }
+    ]
+  },
+  "resource_probe": {
+    "status": "PASS",
+    "settings_passed": 33,
+    "step_counts_per_epoch": {
+      "8": 38625,
+      "16": 19313,
+      "32": 9657
+    },
+    "all_batch_16_pass": true
+  },
+  "cpu_unit_tests": {
+    "round20": {
+      "passed": 31,
+      "run": 31
+    },
+    "round21": {
+      "passed": 12,
+      "run": 12
+    }
+  },
+  "git_archive": {
+    "branch": "audit/21-formal-training-readiness",
+    "source_commit": "7da6add2f5b070f92019c7682e3ba40abed2f11b",
+    "source_remote_verified": true,
+    "results_commit": "SELF_REFERENCE_USE_REMOTE_BRANCH_TIP"
+  }
+}

@@ -1,0 +1,415 @@
+{
+  "git_head": "499c2fec0fb2b818d488e5a63f7a53275cdf90f6",
+  "command": "& '.\\.venv-ilipar-dw\\Scripts\\python.exe' -B '.\\08_shared_tail_investigation\\tail_identity_probe.py'",
+  "expected_tail_rows": 891068,
+  "checkpoint_positions_1_based": [
+    1,
+    445534,
+    891068
+  ],
+  "canonicalization": "CSV parse each physical line, serialize field string array as compact UTF-8 JSON plus LF; preserves field text, discards CSV quoting and line-ending differences",
+  "details_path": "08_shared_tail_investigation/outputs/tail_first_differences.jsonl",
+  "details_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "phases": [
+    {
+      "phase": "raw",
+      "sources": {
+        "dos": {
+          "path": "LiPar-main/OriginalDataset/DoS_Attack_dataset.csv",
+          "start_physical_line_inclusive": 2774704,
+          "full_line_count": 3665771,
+          "full_sha256": "09bf3136647b1d846d13c374f26208f06ffeba18369093fc57c8076fc56b795e",
+          "full_sha_matches_round07": true,
+          "tail_line_count": 891068,
+          "tail_bytes": 46162376,
+          "tail_byte_sha256": "262ef366bb19f322fa1fa415e5360d5b33cf242462841b1f2ad1faf464541fec",
+          "tail_csv_field_sequence_sha256": "7225fcee4d42025848b03bf6a046c49f6c7750fd9db07c69b5ed415027820b51",
+          "csv_field_count_histogram": {
+            "12": 881448,
+            "6": 9620
+          }
+        },
+        "fuzzy": {
+          "path": "LiPar-main/OriginalDataset/Fuzzy_Attack_dataset.csv",
+          "start_physical_line_inclusive": 2947793,
+          "full_line_count": 3838860,
+          "full_sha256": "a0e78dff6365a1ad3d314973f1ac5879b57f9b80c40eb07b1e3bbe4aeddaecfe",
+          "full_sha_matches_round07": true,
+          "tail_line_count": 891068,
+          "tail_bytes": 46162376,
+          "tail_byte_sha256": "262ef366bb19f322fa1fa415e5360d5b33cf242462841b1f2ad1faf464541fec",
+          "tail_csv_field_sequence_sha256": "7225fcee4d42025848b03bf6a046c49f6c7750fd9db07c69b5ed415027820b51",
+          "csv_field_count_histogram": {
+            "12": 881448,
+            "6": 9620
+          }
+        },
+        "gear": {
+          "path": "LiPar-main/OriginalDataset/Spoofing_the_drive_gear_dataset.csv",
+          "start_physical_line_inclusive": 3552075,
+          "full_line_count": 4443142,
+          "full_sha256": "b4eba43605fff337117ff30e13c33f63b56eec3b00927c8bccb31192df3bee23",
+          "full_sha_matches_round07": true,
+          "tail_line_count": 891068,
+          "tail_bytes": 46162376,
+          "tail_byte_sha256": "262ef366bb19f322fa1fa415e5360d5b33cf242462841b1f2ad1faf464541fec",
+          "tail_csv_field_sequence_sha256": "7225fcee4d42025848b03bf6a046c49f6c7750fd9db07c69b5ed415027820b51",
+          "csv_field_count_histogram": {
+            "12": 881448,
+            "6": 9620
+          }
+        },
+        "rpm": {
+          "path": "LiPar-main/OriginalDataset/Spoofing_the_RPM_gauge_dataset.csv",
+          "start_physical_line_inclusive": 3730635,
+          "full_line_count": 4621702,
+          "full_sha256": "6718c6cb0a5fe6bdf0e966a680f1d6d7d79c063d603254d6118c16aaeb74974d",
+          "full_sha_matches_round07": true,
+          "tail_line_count": 891068,
+          "tail_bytes": 46162376,
+          "tail_byte_sha256": "262ef366bb19f322fa1fa415e5360d5b33cf242462841b1f2ad1faf464541fec",
+          "tail_csv_field_sequence_sha256": "7225fcee4d42025848b03bf6a046c49f6c7750fd9db07c69b5ed415027820b51",
+          "csv_field_count_histogram": {
+            "12": 881448,
+            "6": 9620
+          }
+        }
+      },
+      "comparisons_to_dos": {
+        "fuzzy": {
+          "compared_rows": 891068,
+          "equal_raw_line_bytes": 891068,
+          "different_raw_line_bytes": 0,
+          "equal_csv_fields": 891068,
+          "different_csv_fields": 0,
+          "first_byte_difference_relative_line": null,
+          "first_field_difference_relative_line": null,
+          "component_difference_counts": {},
+          "checkpoints": {
+            "1": {
+              "bytes_equal": true,
+              "csv_fields_equal": true,
+              "components_equal": {
+                "timestamp": true,
+                "can_id": true,
+                "dlc": true,
+                "data_bytes": true,
+                "label": true,
+                "field_count": true
+              }
+            },
+            "445534": {
+              "bytes_equal": true,
+              "csv_fields_equal": true,
+              "components_equal": {
+                "timestamp": true,
+                "can_id": true,
+                "dlc": true,
+                "data_bytes": true,
+                "label": true,
+                "field_count": true
+              }
+            },
+            "891068": {
+              "bytes_equal": true,
+              "csv_fields_equal": true,
+              "components_equal": {
+                "timestamp": true,
+                "can_id": true,
+                "dlc": true,
+                "data_bytes": true,
+                "label": true,
+                "field_count": true
+              }
+            }
+          }
+        },
+        "gear": {
+          "compared_rows": 891068,
+          "equal_raw_line_bytes": 891068,
+          "different_raw_line_bytes": 0,
+          "equal_csv_fields": 891068,
+          "different_csv_fields": 0,
+          "first_byte_difference_relative_line": null,
+          "first_field_difference_relative_line": null,
+          "component_difference_counts": {},
+          "checkpoints": {
+            "1": {
+              "bytes_equal": true,
+              "csv_fields_equal": true,
+              "components_equal": {
+                "timestamp": true,
+                "can_id": true,
+                "dlc": true,
+                "data_bytes": true,
+                "label": true,
+                "field_count": true
+              }
+            },
+            "445534": {
+              "bytes_equal": true,
+              "csv_fields_equal": true,
+              "components_equal": {
+                "timestamp": true,
+                "can_id": true,
+                "dlc": true,
+                "data_bytes": true,
+                "label": true,
+                "field_count": true
+              }
+            },
+            "891068": {
+              "bytes_equal": true,
+              "csv_fields_equal": true,
+              "components_equal": {
+                "timestamp": true,
+                "can_id": true,
+                "dlc": true,
+                "data_bytes": true,
+                "label": true,
+                "field_count": true
+              }
+            }
+          }
+        },
+        "rpm": {
+          "compared_rows": 891068,
+          "equal_raw_line_bytes": 891068,
+          "different_raw_line_bytes": 0,
+          "equal_csv_fields": 891068,
+          "different_csv_fields": 0,
+          "first_byte_difference_relative_line": null,
+          "first_field_difference_relative_line": null,
+          "component_difference_counts": {},
+          "checkpoints": {
+            "1": {
+              "bytes_equal": true,
+              "csv_fields_equal": true,
+              "components_equal": {
+                "timestamp": true,
+                "can_id": true,
+                "dlc": true,
+                "data_bytes": true,
+                "label": true,
+                "field_count": true
+              }
+            },
+            "445534": {
+              "bytes_equal": true,
+              "csv_fields_equal": true,
+              "components_equal": {
+                "timestamp": true,
+                "can_id": true,
+                "dlc": true,
+                "data_bytes": true,
+                "label": true,
+                "field_count": true
+              }
+            },
+            "891068": {
+              "bytes_equal": true,
+              "csv_fields_equal": true,
+              "components_equal": {
+                "timestamp": true,
+                "can_id": true,
+                "dlc": true,
+                "data_bytes": true,
+                "label": true,
+                "field_count": true
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "processed",
+      "sources": {
+        "dos": {
+          "path": "LiPar-main/DataProcessing/PreprocessedData/DoS_dataset.csv",
+          "start_physical_line_inclusive": 2774705,
+          "full_line_count": 3665772,
+          "full_sha256": "406d8c85871a523c194e466c61abb901ef57d33d19678111ab802e31f1313ac3",
+          "full_sha_matches_round07": true,
+          "tail_line_count": 891068,
+          "tail_bytes": 24707524,
+          "tail_byte_sha256": "7b761a2ac2cce23dfaf57085d95471d249c2b211b138530e2c2fc1648bcf828e",
+          "tail_csv_field_sequence_sha256": "034f49429f872f4d346e76cdd7f508d8ab4ffc914d923cc8cf117fbebeb7dc17",
+          "csv_field_count_histogram": {
+            "10": 891068
+          }
+        },
+        "fuzzy": {
+          "path": "LiPar-main/DataProcessing/PreprocessedData/Fuzzy_dataset.csv",
+          "start_physical_line_inclusive": 2947794,
+          "full_line_count": 3838861,
+          "full_sha256": "107f3d45f9177571fb8f4c47953998547abbcdc921d4d128be9b451e0341289c",
+          "full_sha_matches_round07": true,
+          "tail_line_count": 891068,
+          "tail_bytes": 24707524,
+          "tail_byte_sha256": "7b761a2ac2cce23dfaf57085d95471d249c2b211b138530e2c2fc1648bcf828e",
+          "tail_csv_field_sequence_sha256": "034f49429f872f4d346e76cdd7f508d8ab4ffc914d923cc8cf117fbebeb7dc17",
+          "csv_field_count_histogram": {
+            "10": 891068
+          }
+        },
+        "gear": {
+          "path": "LiPar-main/DataProcessing/PreprocessedData/Gear_dataset.csv",
+          "start_physical_line_inclusive": 3552076,
+          "full_line_count": 4443143,
+          "full_sha256": "5c4df4baa4ceabc1ad0881a231a7a417f9035e881b5ea110342108cb67c75b59",
+          "full_sha_matches_round07": true,
+          "tail_line_count": 891068,
+          "tail_bytes": 24707524,
+          "tail_byte_sha256": "7b761a2ac2cce23dfaf57085d95471d249c2b211b138530e2c2fc1648bcf828e",
+          "tail_csv_field_sequence_sha256": "034f49429f872f4d346e76cdd7f508d8ab4ffc914d923cc8cf117fbebeb7dc17",
+          "csv_field_count_histogram": {
+            "10": 891068
+          }
+        },
+        "rpm": {
+          "path": "LiPar-main/DataProcessing/PreprocessedData/RPM_dataset.csv",
+          "start_physical_line_inclusive": 3730636,
+          "full_line_count": 4621703,
+          "full_sha256": "f760b465184ee6a0e776bcb0fcafac5c5d4d88198ace4fe3950600896318734a",
+          "full_sha_matches_round07": true,
+          "tail_line_count": 891068,
+          "tail_bytes": 24707524,
+          "tail_byte_sha256": "7b761a2ac2cce23dfaf57085d95471d249c2b211b138530e2c2fc1648bcf828e",
+          "tail_csv_field_sequence_sha256": "034f49429f872f4d346e76cdd7f508d8ab4ffc914d923cc8cf117fbebeb7dc17",
+          "csv_field_count_histogram": {
+            "10": 891068
+          }
+        }
+      },
+      "comparisons_to_dos": {
+        "fuzzy": {
+          "compared_rows": 891068,
+          "equal_raw_line_bytes": 891068,
+          "different_raw_line_bytes": 0,
+          "equal_csv_fields": 891068,
+          "different_csv_fields": 0,
+          "first_byte_difference_relative_line": null,
+          "first_field_difference_relative_line": null,
+          "component_difference_counts": {},
+          "checkpoints": {
+            "1": {
+              "bytes_equal": true,
+              "csv_fields_equal": true,
+              "components_equal": {
+                "can_id": true,
+                "data_bytes": true,
+                "label": true,
+                "field_count": true
+              }
+            },
+            "445534": {
+              "bytes_equal": true,
+              "csv_fields_equal": true,
+              "components_equal": {
+                "can_id": true,
+                "data_bytes": true,
+                "label": true,
+                "field_count": true
+              }
+            },
+            "891068": {
+              "bytes_equal": true,
+              "csv_fields_equal": true,
+              "components_equal": {
+                "can_id": true,
+                "data_bytes": true,
+                "label": true,
+                "field_count": true
+              }
+            }
+          }
+        },
+        "gear": {
+          "compared_rows": 891068,
+          "equal_raw_line_bytes": 891068,
+          "different_raw_line_bytes": 0,
+          "equal_csv_fields": 891068,
+          "different_csv_fields": 0,
+          "first_byte_difference_relative_line": null,
+          "first_field_difference_relative_line": null,
+          "component_difference_counts": {},
+          "checkpoints": {
+            "1": {
+              "bytes_equal": true,
+              "csv_fields_equal": true,
+              "components_equal": {
+                "can_id": true,
+                "data_bytes": true,
+                "label": true,
+                "field_count": true
+              }
+            },
+            "445534": {
+              "bytes_equal": true,
+              "csv_fields_equal": true,
+              "components_equal": {
+                "can_id": true,
+                "data_bytes": true,
+                "label": true,
+                "field_count": true
+              }
+            },
+            "891068": {
+              "bytes_equal": true,
+              "csv_fields_equal": true,
+              "components_equal": {
+                "can_id": true,
+                "data_bytes": true,
+                "label": true,
+                "field_count": true
+              }
+            }
+          }
+        },
+        "rpm": {
+          "compared_rows": 891068,
+          "equal_raw_line_bytes": 891068,
+          "different_raw_line_bytes": 0,
+          "equal_csv_fields": 891068,
+          "different_csv_fields": 0,
+          "first_byte_difference_relative_line": null,
+          "first_field_difference_relative_line": null,
+          "component_difference_counts": {},
+          "checkpoints": {
+            "1": {
+              "bytes_equal": true,
+              "csv_fields_equal": true,
+              "components_equal": {
+                "can_id": true,
+                "data_bytes": true,
+                "label": true,
+                "field_count": true
+              }
+            },
+            "445534": {
+              "bytes_equal": true,
+              "csv_fields_equal": true,
+              "components_equal": {
+                "can_id": true,
+                "data_bytes": true,
+                "label": true,
+                "field_count": true
+              }
+            },
+            "891068": {
+              "bytes_equal": true,
+              "csv_fields_equal": true,
+              "components_equal": {
+                "can_id": true,
+                "data_bytes": true,
+                "label": true,
+                "field_count": true
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

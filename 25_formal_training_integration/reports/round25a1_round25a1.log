@@ -1,0 +1,26 @@
+test_A_live_worker_owns_lock_and_manager_must_not_fail_it (test_round25a1.AttemptProcessTests.test_A_live_worker_owns_lock_and_manager_must_not_fail_it) ... ok
+test_B_stale_worker_cannot_execute_after_failed_mark (test_round25a1.AttemptProcessTests.test_B_stale_worker_cannot_execute_after_failed_mark) ... ok
+test_C_crash_after_popen_before_pid_publication (test_round25a1.AttemptProcessTests.test_C_crash_after_popen_before_pid_publication) ... ok
+test_C_uncommitted_launch_exits_even_without_manager_recovery (test_round25a1.AttemptProcessTests.test_C_uncommitted_launch_exits_even_without_manager_recovery) ... ok
+test_D_crash_after_pid_before_lock_release (test_round25a1.AttemptProcessTests.test_D_crash_after_pid_before_lock_release) ... ok
+test_E_normal_handoff_runs_only_valid_worker (test_round25a1.AttemptProcessTests.test_E_normal_handoff_runs_only_valid_worker) ... ok
+test_F_old_and_new_waiters_only_latest_executes (test_round25a1.AttemptProcessTests.test_F_old_and_new_waiters_only_latest_executes) ... ok
+test_worker_identity_rejects_code_proposal_and_experiment_mismatch (test_round25a1.AttemptProcessTests.test_worker_identity_rejects_code_proposal_and_experiment_mismatch) ... ok
+test_exact_five_classes (test_round25a1.DirectoryIntegrityTests.test_exact_five_classes) ... ok
+test_extra_png_rejected (test_round25a1.DirectoryIntegrityTests.test_extra_png_rejected) ... ok
+test_extra_unknown_class_directory_rejected (test_round25a1.DirectoryIntegrityTests.test_extra_unknown_class_directory_rejected) ... ok
+test_manifest_wrong_directory_rejected (test_round25a1.DirectoryIntegrityTests.test_manifest_wrong_directory_rejected) ... ok
+test_missing_class_directory_rejected (test_round25a1.DirectoryIntegrityTests.test_missing_class_directory_rejected) ... ok
+test_wrong_class_directory_rejected (test_round25a1.DirectoryIntegrityTests.test_wrong_class_directory_rejected) ... ok
+test_best_and_early_stopping_independent_real_commits (test_round25a1.StateAndCheckpointTests.test_best_and_early_stopping_independent_real_commits) ... ok
+test_bound_approval_and_matching_environment_allow_synthetic_resume (test_round25a1.StateAndCheckpointTests.test_bound_approval_and_matching_environment_allow_synthetic_resume) ... ok
+test_effective_failed_over_historical_interrupted_and_paused (test_round25a1.StateAndCheckpointTests.test_effective_failed_over_historical_interrupted_and_paused) ... ok
+test_environment_failure_requires_bound_approval_without_run_mutation (test_round25a1.StateAndCheckpointTests.test_environment_failure_requires_bound_approval_without_run_mutation) ... ok
+test_historical_pause_and_failure_visible_before_attempt_finalization (test_round25a1.StateAndCheckpointTests.test_historical_pause_and_failure_visible_before_attempt_finalization) ... ok
+test_last_checkpoint_environment_drift_preserves_artifacts (test_round25a1.StateAndCheckpointTests.test_last_checkpoint_environment_drift_preserves_artifacts) ... ok
+test_reconcile_preserves_run_until_environment_checked (test_round25a1.StateAndCheckpointTests.test_reconcile_preserves_run_until_environment_checked) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 2.415s
+
+OK

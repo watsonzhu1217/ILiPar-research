@@ -1,0 +1,10 @@
+{
+  "generated_utc": "2026-11-28T07:34:13.629740+00:00",
+  "tests_run": 12,
+  "passed": 12,
+  "failures": [],
+  "errors": [],
+  "skipped": [],
+  "transcript": "test_checkpoint_full_identity_and_all_negative_fields (test_guards.ConfigAndCheckpointTests.test_checkpoint_full_identity_and_all_negative_fields) ... ok\ntest_git_guard_rejects_dirty_branch_and_sha (test_guards.ConfigAndCheckpointTests.test_git_guard_rejects_dirty_branch_and_sha) ... ok\ntest_model_temporal_and_unsupported_options (test_guards.ConfigAndCheckpointTests.test_model_temporal_and_unsupported_options) ... ok\ntest_numeric_type_range_and_device_rejections (test_guards.ConfigAndCheckpointTests.test_numeric_type_range_and_device_rejections) ... ok\ntest_path_overlap_escape_and_existing_rejected (test_guards.ConfigAndCheckpointTests.test_path_overlap_escape_and_existing_rejected) ... ok\ntest_valid_smoke_config_and_separate_authorization (test_guards.ConfigAndCheckpointTests.test_valid_smoke_config_and_separate_authorization) ... ok\ntest_continuous_improvement (test_guards.EarlyStoppingTests.test_continuous_improvement) ... ok\ntest_decline_counts_bad_epochs (test_guards.EarlyStoppingTests.test_decline_counts_bad_epochs) ... ok\ntest_equal_scores_do_not_reset (test_guards.EarlyStoppingTests.test_equal_scores_do_not_reset) ... ok\ntest_exact_patience_boundary (test_guards.EarlyStoppingTests.test_exact_patience_boundary) ... ok\ntest_improvement_after_plateau_resets (test_guards.EarlyStoppingTests.test_improvement_after_plateau_resets) ... ok\ntest_min_delta_and_invalid_values (test_guards.EarlyStoppingTests.test_min_delta_and_invalid_values) ... ok\n\n----------------------------------------------------------------------\nRan 12 tests in 0.021s\n\nOK\n",
+  "gradient_steps": 0
+}

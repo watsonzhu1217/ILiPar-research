@@ -1,0 +1,1 @@
+experiment_id,git_commit,dataset_run_id,protocol_version,protocol_sha256,manifest_sha256,model_name,model_source_sha256,model_variant,temporal_order_mode,class_order,transform,seed,batch_size,optimizer,learning_rate,weight_decay,max_epochs,selection_metric,best_epoch,best_val_macro_f1,checkpoint_sha256,device,environment,status

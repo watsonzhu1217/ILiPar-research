@@ -1,0 +1,244 @@
+{
+  "git_head": "6f17bfe835514ad7393f96e3083eaa4f1c796eda",
+  "scope": "Eight 4096-row regions; timestamp and normal row index removed; CAN ID, DLC and effective payload bytes converted to integer semantic tuples with R/T value. Normal R is source-assigned, not explicit. Exact tuple verification in sampled regions. No physical identity inference.",
+  "regions": [
+    {
+      "key": "normal@0.0",
+      "rows": 4096,
+      "byte_start": 0,
+      "byte_end": 255251
+    },
+    {
+      "key": "normal@0.2",
+      "rows": 4096,
+      "byte_start": 12887954,
+      "byte_end": 13156168
+    },
+    {
+      "key": "dos@0.0",
+      "rows": 4096,
+      "byte_start": 0,
+      "byte_end": 212578
+    },
+    {
+      "key": "dos@0.2",
+      "rows": 4096,
+      "byte_start": 38011760,
+      "byte_end": 38224536
+    },
+    {
+      "key": "fuzzy@0.0",
+      "rows": 4096,
+      "byte_start": 0,
+      "byte_end": 210706
+    },
+    {
+      "key": "fuzzy@0.2",
+      "rows": 4096,
+      "byte_start": 39704203,
+      "byte_end": 39915746
+    },
+    {
+      "key": "gear@0.0",
+      "rows": 4096,
+      "byte_start": 0,
+      "byte_end": 212362
+    },
+    {
+      "key": "gear@0.2",
+      "rows": 4096,
+      "byte_start": 46064100,
+      "byte_end": 46276732
+    },
+    {
+      "key": "rpm@0.0",
+      "rows": 4096,
+      "byte_start": 0,
+      "byte_end": 212362
+    },
+    {
+      "key": "rpm@0.2",
+      "rows": 4096,
+      "byte_start": 47916388,
+      "byte_end": 48128606
+    }
+  ],
+  "record": {
+    "cross_source_distinct_content_groups_by_source": {
+      "fuzzy": 423,
+      "normal": 514,
+      "dos": 440,
+      "rpm": 510,
+      "gear": 566
+    },
+    "first_examples": [
+      {
+        "positions": [
+          [
+            "normal@0.0",
+            2
+          ],
+          [
+            "normal@0.0",
+            21
+          ],
+          [
+            "normal@0.0",
+            40
+          ],
+          [
+            "normal@0.0",
+            60
+          ],
+          [
+            "normal@0.0",
+            78
+          ],
+          [
+            "normal@0.0",
+            98
+          ],
+          [
+            "normal@0.0",
+            118
+          ],
+          [
+            "normal@0.0",
+            140
+          ]
+        ],
+        "content_sha256": "86cab388438e9069768d5cf8a607dcd20ed55837e77f12b58195081e5f3595e1"
+      },
+      {
+        "positions": [
+          [
+            "normal@0.0",
+            3
+          ],
+          [
+            "normal@0.0",
+            42
+          ],
+          [
+            "normal@0.0",
+            80
+          ],
+          [
+            "normal@0.0",
+            121
+          ],
+          [
+            "normal@0.0",
+            162
+          ],
+          [
+            "normal@0.0",
+            200
+          ],
+          [
+            "normal@0.0",
+            239
+          ],
+          [
+            "normal@0.0",
+            277
+          ]
+        ],
+        "content_sha256": "4486cf8609552a0a4c25cd6686de46bfd6951c9b4c63d9ae1ec346c58afffe26"
+      },
+      {
+        "positions": [
+          [
+            "normal@0.0",
+            4
+          ],
+          [
+            "normal@0.0",
+            43
+          ],
+          [
+            "normal@0.0",
+            81
+          ],
+          [
+            "normal@0.0",
+            122
+          ],
+          [
+            "normal@0.0",
+            163
+          ],
+          [
+            "normal@0.0",
+            201
+          ],
+          [
+            "normal@0.0",
+            240
+          ],
+          [
+            "normal@0.0",
+            278
+          ]
+        ],
+        "content_sha256": "57c2c94a41ef4b4809967f7a8e7276be2578483c6960991d5771e9d34ad9d4bf"
+      },
+      {
+        "positions": [
+          [
+            "normal@0.0",
+            7
+          ],
+          [
+            "normal@0.0",
+            3446
+          ],
+          [
+            "normal@0.2",
+            586
+          ],
+          [
+            "normal@0.2",
+            2460
+          ],
+          [
+            "dos@0.0",
+            1288
+          ],
+          [
+            "dos@0.2",
+            64
+          ],
+          [
+            "dos@0.2",
+            1640
+          ],
+          [
+            "dos@0.2",
+            1871
+          ]
+        ],
+        "content_sha256": "4a511aab57836c694fab06bb836f6f718d6532f63e4823522becffb11d21cfb6"
+      },
+      {
+        "positions": [
+          [
+            "normal@0.0",
+            10
+          ],
+          [
+            "rpm@0.0",
+            2693
+          ]
+        ],
+        "content_sha256": "a87dbbf616f94f15d39e0ececc14544747d97e2d2e7b0962355277d070577b5c"
+      }
+    ],
+    "candidate_comparison_is_exact_tuple_equality": true
+  },
+  "sequence_27": {
+    "cross_source_distinct_content_groups_by_source": {},
+    "first_examples": [],
+    "candidate_comparison_is_exact_tuple_equality": true
+  }
+}

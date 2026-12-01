@@ -1,0 +1,160 @@
+{
+  "seed": 20261128,
+  "samples": {
+    "train": [
+      {
+        "relative_path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/normal/normal_4546.png",
+        "class_name": "normal",
+        "label": 0,
+        "file_sha256": "d057f49b0118b19d23553423af811ea72eb36f76215a62b59fb7750bd669b1c8",
+        "bytes": 285,
+        "tensor_shape": [
+          3,
+          9,
+          9
+        ],
+        "tensor_dtype": "torch.float32",
+        "pixel_min": 0.0,
+        "pixel_max": 1.0
+      },
+      {
+        "relative_path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/dos/dos_46901.png",
+        "class_name": "dos",
+        "label": 1,
+        "file_sha256": "41ab9a88965a11beae219a8d2d4824f49837ae4fc1379c1d757aaea49ecfca76",
+        "bytes": 184,
+        "tensor_shape": [
+          3,
+          9,
+          9
+        ],
+        "tensor_dtype": "torch.float32",
+        "pixel_min": 0.0,
+        "pixel_max": 1.0
+      },
+      {
+        "relative_path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/fuzzy/fuzzy_854.png",
+        "class_name": "fuzzy",
+        "label": 2,
+        "file_sha256": "889451d39e729657f9bf4ad7040487e9f7ada6f59f153062948cdc3987287e15",
+        "bytes": 306,
+        "tensor_shape": [
+          3,
+          9,
+          9
+        ],
+        "tensor_dtype": "torch.float32",
+        "pixel_min": 0.0,
+        "pixel_max": 1.0
+      },
+      {
+        "relative_path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/gear/gear_61573.png",
+        "class_name": "gear",
+        "label": 3,
+        "file_sha256": "4f90ed0bb846c4f342c2eb689142d72c7d3ead8d4983892061ac7710402de1e7",
+        "bytes": 256,
+        "tensor_shape": [
+          3,
+          9,
+          9
+        ],
+        "tensor_dtype": "torch.float32",
+        "pixel_min": 0.0,
+        "pixel_max": 1.0
+      },
+      {
+        "relative_path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/rpm/rpm_30320.png",
+        "class_name": "rpm",
+        "label": 4,
+        "file_sha256": "d1d1a573e95b6bdfb41ddcd03a3d285cfc781a0bfe139c8016c148c9fa556680",
+        "bytes": 262,
+        "tensor_shape": [
+          3,
+          9,
+          9
+        ],
+        "tensor_dtype": "torch.float32",
+        "pixel_min": 0.0,
+        "pixel_max": 1.0
+      }
+    ],
+    "val": [
+      {
+        "relative_path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/normal/rpm_105896.png",
+        "class_name": "normal",
+        "label": 0,
+        "file_sha256": "16c703c5d3595dcba6b8728dfaf475ba71f205b49e9904cf4c11887a2aabba22",
+        "bytes": 274,
+        "tensor_shape": [
+          3,
+          9,
+          9
+        ],
+        "tensor_dtype": "torch.float32",
+        "pixel_min": 0.0,
+        "pixel_max": 1.0
+      },
+      {
+        "relative_path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/dos/dos_75373.png",
+        "class_name": "dos",
+        "label": 1,
+        "file_sha256": "5e7c36da7f4600e07928bf2620bf47058ecd1688f82d7d4db7c27a57849b989e",
+        "bytes": 254,
+        "tensor_shape": [
+          3,
+          9,
+          9
+        ],
+        "tensor_dtype": "torch.float32",
+        "pixel_min": 0.0,
+        "pixel_max": 1.0
+      },
+      {
+        "relative_path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/fuzzy/fuzzy_70768.png",
+        "class_name": "fuzzy",
+        "label": 2,
+        "file_sha256": "bd5b2cef76ec336b09cfdb22c31d20ce2c9fb9653af008c644ebee6abcdc9322",
+        "bytes": 295,
+        "tensor_shape": [
+          3,
+          9,
+          9
+        ],
+        "tensor_dtype": "torch.float32",
+        "pixel_min": 0.0,
+        "pixel_max": 1.0
+      },
+      {
+        "relative_path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/gear/gear_80362.png",
+        "class_name": "gear",
+        "label": 3,
+        "file_sha256": "8477530a70d4b18937e01a8808ba6b62a840f6e4927053adec1f23e20439fad5",
+        "bytes": 252,
+        "tensor_shape": [
+          3,
+          9,
+          9
+        ],
+        "tensor_dtype": "torch.float32",
+        "pixel_min": 0.0,
+        "pixel_max": 1.0
+      },
+      {
+        "relative_path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/rpm/rpm_101217.png",
+        "class_name": "rpm",
+        "label": 4,
+        "file_sha256": "333cf7fb85b7ed737d820225e5306afd348a28e6a44850ccba1a48161d8d842e",
+        "bytes": 270,
+        "tensor_shape": [
+          3,
+          9,
+          9
+        ],
+        "tensor_dtype": "torch.float32",
+        "pixel_min": 0.0,
+        "pixel_max": 1.0
+      }
+    ]
+  },
+  "test_pixels_read": false
+}

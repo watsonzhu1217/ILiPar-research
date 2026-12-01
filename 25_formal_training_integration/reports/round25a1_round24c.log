@@ -1,0 +1,9 @@
+test_nontransient_error_is_not_retried (test_round24c_io.MutableStateTests.test_nontransient_error_is_not_retried) ... ok
+test_reader_transient_retry (test_round24c_io.MutableStateTests.test_reader_transient_retry) ... ok
+test_real_writer_reader_conflict (test_round24c_io.MutableStateTests.test_real_writer_reader_conflict) ... ok
+test_retry_limit_fails_and_cleans_pending (test_round24c_io.MutableStateTests.test_retry_limit_fails_and_cleans_pending) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.347s
+
+OK

@@ -1,0 +1,462 @@
+{
+  "status": "CONSISTENT",
+  "protocol_version": "ILiPar-B-C-v1.0",
+  "config_sha256": "c9db29cc33dec430932b7932c597a73f1ca940420511c5c1f54d4d9859c968c6",
+  "scan_scope": "all five raw CSV files and all five complete-window TSVs",
+  "elapsed_seconds": 71.85421540006064,
+  "sources": {
+    "normal": {
+      "source": "normal",
+      "raw_csv": "LiPar-main/OriginalDataset/normal.csv",
+      "raw_sha256": "efde17721247cdc02884691cbc4c42fe68c9f350cb298f90488dd1d1d0158bf0",
+      "window_tsv": "07_window_provenance_validation/outputs/normal_windows.tsv",
+      "window_tsv_sha256": "8cec10efb30f06e3a8eb1147559e5d58fafea786a461395b7ea4307f847b66cb",
+      "raw_rows": 988872,
+      "complete_windows": 36624,
+      "trailing_rows": 24,
+      "elapsed_seconds": 3.8239213000051677,
+      "dlc_by_explicit_label": {
+        "2/R": 10129,
+        "5/R": 50606,
+        "8/R": 928136,
+        "pseudoheader/R": 1
+      },
+      "field_count_distribution": {
+        "12": 988872
+      },
+      "fixed_vs_explicit_row_differences": {},
+      "invalid_rows": {},
+      "first_row_examples": [],
+      "phase_window_counts": {
+        "quality_reject": 1,
+        "train": 21466,
+        "embargo": 2028,
+        "val": 6311,
+        "test": 6818
+      },
+      "phase_mismatch_windows": {},
+      "phase_class_flip_windows": {},
+      "old_counts_by_phase_class": {
+        "embargo/normal": 2028,
+        "quality_reject/normal": 1,
+        "test/normal": 6818,
+        "train/normal": 21466,
+        "val/normal": 6311
+      },
+      "new_counts_by_phase_class": {
+        "embargo/normal": 2028,
+        "quality_reject/normal": 1,
+        "test/normal": 6818,
+        "train/normal": 21466,
+        "val/normal": 6311
+      },
+      "first_window_mismatches": []
+    },
+    "dos": {
+      "source": "dos",
+      "raw_csv": "LiPar-main/OriginalDataset/DoS_Attack_dataset.csv",
+      "raw_sha256": "09bf3136647b1d846d13c374f26208f06ffeba18369093fc57c8076fc56b795e",
+      "window_tsv": "07_window_provenance_validation/outputs/dos_windows.tsv",
+      "window_tsv_sha256": "b8c2e22eb9e2dc04cb8523195faf3cc8bff1dcd0059a7b5d25697d6b6c1f3a54",
+      "raw_rows": 3665771,
+      "complete_windows": 135769,
+      "trailing_rows": 8,
+      "elapsed_seconds": 14.81840920005925,
+      "dlc_by_explicit_label": {
+        "2/R": 31188,
+        "8/R": 3047062,
+        "8/T": 587521
+      },
+      "field_count_distribution": {
+        "12": 3634583,
+        "6": 31188
+      },
+      "fixed_vs_explicit_row_differences": {},
+      "invalid_rows": {},
+      "first_row_examples": [],
+      "phase_window_counts": {
+        "train": 61407,
+        "embargo": 1155,
+        "val": 19946,
+        "test": 20258,
+        "shared_tail_crossing": 1,
+        "shared_tail": 33002
+      },
+      "phase_mismatch_windows": {},
+      "phase_class_flip_windows": {},
+      "old_counts_by_phase_class": {
+        "embargo/dos": 459,
+        "embargo/normal": 696,
+        "shared_tail/normal": 33002,
+        "shared_tail_crossing/normal": 1,
+        "test/dos": 6870,
+        "test/normal": 13388,
+        "train/dos": 25303,
+        "train/normal": 36104,
+        "val/dos": 7575,
+        "val/normal": 12371
+      },
+      "new_counts_by_phase_class": {
+        "embargo/dos": 459,
+        "embargo/normal": 696,
+        "shared_tail/normal": 33002,
+        "shared_tail_crossing/normal": 1,
+        "test/dos": 6870,
+        "test/normal": 13388,
+        "train/dos": 25303,
+        "train/normal": 36104,
+        "val/dos": 7575,
+        "val/normal": 12371
+      },
+      "first_window_mismatches": []
+    },
+    "fuzzy": {
+      "source": "fuzzy",
+      "raw_csv": "LiPar-main/OriginalDataset/Fuzzy_Attack_dataset.csv",
+      "raw_sha256": "a0e78dff6365a1ad3d314973f1ac5879b57f9b80c40eb07b1e3bbe4aeddaecfe",
+      "window_tsv": "07_window_provenance_validation/outputs/fuzzy_windows.tsv",
+      "window_tsv_sha256": "a08638992742938daf3a25a7e591b113c350627669c14b00b6ac51b36afa6f49",
+      "raw_rows": 3838860,
+      "complete_windows": 142180,
+      "trailing_rows": 0,
+      "elapsed_seconds": 15.829881600104272,
+      "dlc_by_explicit_label": {
+        "2/R": 34382,
+        "5/R": 53451,
+        "6/R": 3,
+        "8/R": 3259177,
+        "8/T": 491847
+      },
+      "field_count_distribution": {
+        "10": 3,
+        "12": 3751024,
+        "6": 34382,
+        "9": 53451
+      },
+      "fixed_vs_explicit_row_differences": {},
+      "invalid_rows": {},
+      "first_row_examples": [],
+      "phase_window_counts": {
+        "train": 65302,
+        "embargo": 1060,
+        "val": 21342,
+        "test": 21473,
+        "shared_tail_crossing": 1,
+        "shared_tail": 33002
+      },
+      "phase_mismatch_windows": {},
+      "phase_class_flip_windows": {},
+      "old_counts_by_phase_class": {
+        "embargo/fuzzy": 441,
+        "embargo/normal": 619,
+        "shared_tail/normal": 33002,
+        "shared_tail_crossing/normal": 1,
+        "test/fuzzy": 7849,
+        "test/normal": 13624,
+        "train/fuzzy": 32550,
+        "train/normal": 32752,
+        "val/fuzzy": 6929,
+        "val/normal": 14413
+      },
+      "new_counts_by_phase_class": {
+        "embargo/fuzzy": 441,
+        "embargo/normal": 619,
+        "shared_tail/normal": 33002,
+        "shared_tail_crossing/normal": 1,
+        "test/fuzzy": 7849,
+        "test/normal": 13624,
+        "train/fuzzy": 32550,
+        "train/normal": 32752,
+        "val/fuzzy": 6929,
+        "val/normal": 14413
+      },
+      "first_window_mismatches": []
+    },
+    "gear": {
+      "source": "gear",
+      "raw_csv": "LiPar-main/OriginalDataset/Spoofing_the_drive_gear_dataset.csv",
+      "raw_sha256": "b4eba43605fff337117ff30e13c33f63b56eec3b00927c8bccb31192df3bee23",
+      "window_tsv": "07_window_provenance_validation/outputs/gear_windows.tsv",
+      "window_tsv_sha256": "31f546efe1889bcb0c8ff057d9d3807f940e0604cde493dab4660cc9ad36990f",
+      "raw_rows": 4443142,
+      "complete_windows": 164560,
+      "trailing_rows": 22,
+      "elapsed_seconds": 18.249607300153002,
+      "dlc_by_explicit_label": {
+        "2/R": 40165,
+        "8/R": 3805725,
+        "8/T": 597252
+      },
+      "field_count_distribution": {
+        "12": 4402977,
+        "6": 40165
+      },
+      "fixed_vs_explicit_row_differences": {},
+      "invalid_rows": {},
+      "first_row_examples": [],
+      "phase_window_counts": {
+        "train": 78421,
+        "embargo": 2087,
+        "val": 25330,
+        "test": 25720,
+        "shared_tail_crossing": 1,
+        "shared_tail": 33001
+      },
+      "phase_mismatch_windows": {},
+      "phase_class_flip_windows": {},
+      "old_counts_by_phase_class": {
+        "embargo/gear": 1202,
+        "embargo/normal": 885,
+        "shared_tail/normal": 33001,
+        "shared_tail_crossing/normal": 1,
+        "test/gear": 13465,
+        "test/normal": 12255,
+        "train/gear": 41765,
+        "train/normal": 36656,
+        "val/gear": 13658,
+        "val/normal": 11672
+      },
+      "new_counts_by_phase_class": {
+        "embargo/gear": 1202,
+        "embargo/normal": 885,
+        "shared_tail/normal": 33001,
+        "shared_tail_crossing/normal": 1,
+        "test/gear": 13465,
+        "test/normal": 12255,
+        "train/gear": 41765,
+        "train/normal": 36656,
+        "val/gear": 13658,
+        "val/normal": 11672
+      },
+      "first_window_mismatches": []
+    },
+    "rpm": {
+      "source": "rpm",
+      "raw_csv": "LiPar-main/OriginalDataset/Spoofing_the_RPM_gauge_dataset.csv",
+      "raw_sha256": "6718c6cb0a5fe6bdf0e966a680f1d6d7d79c063d603254d6118c16aaeb74974d",
+      "window_tsv": "07_window_provenance_validation/outputs/rpm_windows.tsv",
+      "window_tsv_sha256": "573347c7198b41af3d3b3b6eca1b1a1318b2dfab1938f051eb1f2f706b8cd51e",
+      "raw_rows": 4621702,
+      "complete_windows": 171174,
+      "trailing_rows": 4,
+      "elapsed_seconds": 18.97427530004643,
+      "dlc_by_explicit_label": {
+        "2/R": 41476,
+        "8/R": 3925329,
+        "8/T": 654897
+      },
+      "field_count_distribution": {
+        "12": 4580226,
+        "6": 41476
+      },
+      "fixed_vs_explicit_row_differences": {},
+      "invalid_rows": {},
+      "first_row_examples": [],
+      "phase_window_counts": {
+        "train": 82399,
+        "embargo": 2130,
+        "val": 26537,
+        "test": 27105,
+        "shared_tail_crossing": 1,
+        "shared_tail": 33002
+      },
+      "phase_mismatch_windows": {},
+      "phase_class_flip_windows": {},
+      "old_counts_by_phase_class": {
+        "embargo/normal": 880,
+        "embargo/rpm": 1250,
+        "shared_tail/normal": 33002,
+        "shared_tail_crossing/normal": 1,
+        "test/normal": 11988,
+        "test/rpm": 15117,
+        "train/normal": 37323,
+        "train/rpm": 45076,
+        "val/normal": 11343,
+        "val/rpm": 15194
+      },
+      "new_counts_by_phase_class": {
+        "embargo/normal": 880,
+        "embargo/rpm": 1250,
+        "shared_tail/normal": 33002,
+        "shared_tail_crossing/normal": 1,
+        "test/normal": 11988,
+        "test/rpm": 15117,
+        "train/normal": 37323,
+        "train/rpm": 45076,
+        "val/normal": 11343,
+        "val/rpm": 15194
+      },
+      "first_window_mismatches": []
+    }
+  },
+  "total_mismatch_windows": 0,
+  "original_total_counts": {
+    "test/dos": 6870,
+    "test/fuzzy": 7849,
+    "test/gear": 13465,
+    "test/normal": 58073,
+    "test/rpm": 15117,
+    "train/dos": 25303,
+    "train/fuzzy": 32550,
+    "train/gear": 41765,
+    "train/normal": 164301,
+    "train/rpm": 45076,
+    "val/dos": 7575,
+    "val/fuzzy": 6929,
+    "val/gear": 13658,
+    "val/normal": 56110,
+    "val/rpm": 15194
+  },
+  "revised_total_counts": {
+    "test/dos": 6870,
+    "test/fuzzy": 7849,
+    "test/gear": 13465,
+    "test/normal": 58073,
+    "test/rpm": 15117,
+    "train/dos": 25303,
+    "train/fuzzy": 32550,
+    "train/gear": 41765,
+    "train/normal": 164301,
+    "train/rpm": 45076,
+    "val/dos": 7575,
+    "val/fuzzy": 6929,
+    "val/gear": 13658,
+    "val/normal": 56110,
+    "val/rpm": 15194
+  },
+  "frozen_expected_total_counts": {
+    "test/dos": 6870,
+    "test/fuzzy": 7849,
+    "test/gear": 13465,
+    "test/normal": 58073,
+    "test/rpm": 15117,
+    "train/dos": 25303,
+    "train/fuzzy": 32550,
+    "train/gear": 41765,
+    "train/normal": 164301,
+    "train/rpm": 45076,
+    "val/dos": 7575,
+    "val/fuzzy": 6929,
+    "val/gear": 13658,
+    "val/normal": 56110,
+    "val/rpm": 15194
+  },
+  "revised_minus_frozen": {
+    "test/dos": 0,
+    "test/fuzzy": 0,
+    "test/gear": 0,
+    "test/normal": 0,
+    "test/rpm": 0,
+    "train/dos": 0,
+    "train/fuzzy": 0,
+    "train/gear": 0,
+    "train/normal": 0,
+    "train/rpm": 0,
+    "val/dos": 0,
+    "val/fuzzy": 0,
+    "val/gear": 0,
+    "val/normal": 0,
+    "val/rpm": 0
+  },
+  "detail_path": "data/14_full_build_final_audit/outputs/window_mismatches.tsv",
+  "detail_sha256": "51d52621ad12eb0c6c43eb90650726b6bfa5163967b3fb39ee34733040e0eed3",
+  "detail_bytes": 142,
+  "per_source_revised_minus_expected_counts": {
+    "normal": {
+      "embargo/normal": 0,
+      "quality_reject/normal": 0,
+      "test/normal": 0,
+      "train/normal": 0,
+      "val/normal": 0
+    },
+    "dos": {
+      "embargo/dos": 0,
+      "embargo/normal": 0,
+      "test/dos": 0,
+      "test/normal": 0,
+      "train/dos": 0,
+      "train/normal": 0,
+      "val/dos": 0,
+      "val/normal": 0
+    },
+    "fuzzy": {
+      "embargo/fuzzy": 0,
+      "embargo/normal": 0,
+      "test/fuzzy": 0,
+      "test/normal": 0,
+      "train/fuzzy": 0,
+      "train/normal": 0,
+      "val/fuzzy": 0,
+      "val/normal": 0
+    },
+    "gear": {
+      "embargo/gear": 0,
+      "embargo/normal": 0,
+      "test/gear": 0,
+      "test/normal": 0,
+      "train/gear": 0,
+      "train/normal": 0,
+      "val/gear": 0,
+      "val/normal": 0
+    },
+    "rpm": {
+      "embargo/normal": 0,
+      "embargo/rpm": 0,
+      "test/normal": 0,
+      "test/rpm": 0,
+      "train/normal": 0,
+      "train/rpm": 0,
+      "val/normal": 0,
+      "val/rpm": 0
+    }
+  },
+  "per_source_old_minus_expected_counts": {
+    "normal": {
+      "embargo/normal": 0,
+      "quality_reject/normal": 0,
+      "test/normal": 0,
+      "train/normal": 0,
+      "val/normal": 0
+    },
+    "dos": {
+      "embargo/dos": 0,
+      "embargo/normal": 0,
+      "test/dos": 0,
+      "test/normal": 0,
+      "train/dos": 0,
+      "train/normal": 0,
+      "val/dos": 0,
+      "val/normal": 0
+    },
+    "fuzzy": {
+      "embargo/fuzzy": 0,
+      "embargo/normal": 0,
+      "test/fuzzy": 0,
+      "test/normal": 0,
+      "train/fuzzy": 0,
+      "train/normal": 0,
+      "val/fuzzy": 0,
+      "val/normal": 0
+    },
+    "gear": {
+      "embargo/gear": 0,
+      "embargo/normal": 0,
+      "test/gear": 0,
+      "test/normal": 0,
+      "train/gear": 0,
+      "train/normal": 0,
+      "val/gear": 0,
+      "val/normal": 0
+    },
+    "rpm": {
+      "embargo/normal": 0,
+      "embargo/rpm": 0,
+      "test/normal": 0,
+      "test/rpm": 0,
+      "train/normal": 0,
+      "train/rpm": 0,
+      "val/normal": 0,
+      "val/rpm": 0
+    }
+  }
+}

@@ -1,0 +1,411 @@
+{
+  "status": "PASS",
+  "models": [
+    {
+      "status": "PASS",
+      "model": "DWPar",
+      "source": "LiPar-main/DWParNet/par_DWconv2.py",
+      "source_sha256": "4bd33d83f1a79bf614effc067453db9b2f6fce532994819340a9e2ac1bf04582",
+      "parameters": 2427813,
+      "temporal_order_mode": null,
+      "train_input_shape": [
+        5,
+        3,
+        9,
+        9
+      ],
+      "train_logits_shape": [
+        5,
+        5
+      ],
+      "val_logits_shape": [
+        5,
+        5
+      ],
+      "train_loss": 1.7516601085662842,
+      "val_loss": 1.6102418899536133,
+      "loss_role": "ENGINEERING_DIAGNOSTIC_ONLY",
+      "logits_finite": true,
+      "gradient_finite": true,
+      "nonzero_gradient_tensors": 41,
+      "elapsed_seconds": 6.829792300006375,
+      "official_optimizer_constructed": false,
+      "official_optimizer_step_calls": 0,
+      "official_checkpoint_created": false,
+      "test_pixels_read": false,
+      "state_restored_exact": true
+    },
+    {
+      "status": "PASS",
+      "model": "STPar",
+      "source": "LiPar-main/STParNet/par_DW_LSTM4.py",
+      "source_sha256": "e25ff0c2d14478150699a193afb58b0fb37c2e18f8bc53da5e44e5cdc8e2476d",
+      "parameters": 374410,
+      "temporal_order_mode": "correct",
+      "train_input_shape": [
+        5,
+        3,
+        9,
+        9
+      ],
+      "train_logits_shape": [
+        5,
+        5
+      ],
+      "val_logits_shape": [
+        5,
+        5
+      ],
+      "train_loss": 1.6334218978881836,
+      "val_loss": 1.609239935874939,
+      "loss_role": "ENGINEERING_DIAGNOSTIC_ONLY",
+      "logits_finite": true,
+      "gradient_finite": true,
+      "nonzero_gradient_tensors": 51,
+      "elapsed_seconds": 0.14108710014261305,
+      "official_optimizer_constructed": false,
+      "official_optimizer_step_calls": 0,
+      "official_checkpoint_created": false,
+      "test_pixels_read": false,
+      "state_restored_exact": true
+    },
+    {
+      "status": "PASS",
+      "model": "IDWPar_100",
+      "source": "LiPar-main/new/DW_new/DWpar_new.py",
+      "source_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+      "parameters": 2430117,
+      "temporal_order_mode": null,
+      "train_input_shape": [
+        5,
+        3,
+        9,
+        9
+      ],
+      "train_logits_shape": [
+        5,
+        5
+      ],
+      "val_logits_shape": [
+        5,
+        5
+      ],
+      "train_loss": 1.7845512628555298,
+      "val_loss": 1.6084401607513428,
+      "loss_role": "ENGINEERING_DIAGNOSTIC_ONLY",
+      "logits_finite": true,
+      "gradient_finite": true,
+      "nonzero_gradient_tensors": 59,
+      "elapsed_seconds": 0.027721300022676587,
+      "official_optimizer_constructed": false,
+      "official_optimizer_step_calls": 0,
+      "official_checkpoint_created": false,
+      "test_pixels_read": false,
+      "state_restored_exact": true
+    },
+    {
+      "status": "PASS",
+      "model": "IDWPar_075",
+      "source": "LiPar-main/new/DW_new/DWpar_new.py",
+      "source_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+      "parameters": 1370045,
+      "temporal_order_mode": null,
+      "train_input_shape": [
+        5,
+        3,
+        9,
+        9
+      ],
+      "train_logits_shape": [
+        5,
+        5
+      ],
+      "val_logits_shape": [
+        5,
+        5
+      ],
+      "train_loss": 1.8183021545410156,
+      "val_loss": 1.609917402267456,
+      "loss_role": "ENGINEERING_DIAGNOSTIC_ONLY",
+      "logits_finite": true,
+      "gradient_finite": true,
+      "nonzero_gradient_tensors": 59,
+      "elapsed_seconds": 0.034205100033432245,
+      "official_optimizer_constructed": false,
+      "official_optimizer_step_calls": 0,
+      "official_checkpoint_created": false,
+      "test_pixels_read": false,
+      "state_restored_exact": true
+    },
+    {
+      "status": "PASS",
+      "model": "IDWPar_050",
+      "source": "LiPar-main/new/DW_new/DWpar_new.py",
+      "source_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+      "parameters": 611669,
+      "temporal_order_mode": null,
+      "train_input_shape": [
+        5,
+        3,
+        9,
+        9
+      ],
+      "train_logits_shape": [
+        5,
+        5
+      ],
+      "val_logits_shape": [
+        5,
+        5
+      ],
+      "train_loss": 1.7828395366668701,
+      "val_loss": 1.6115539073944092,
+      "loss_role": "ENGINEERING_DIAGNOSTIC_ONLY",
+      "logits_finite": true,
+      "gradient_finite": true,
+      "nonzero_gradient_tensors": 59,
+      "elapsed_seconds": 0.0531854999717325,
+      "official_optimizer_constructed": false,
+      "official_optimizer_step_calls": 0,
+      "official_checkpoint_created": false,
+      "test_pixels_read": false,
+      "state_restored_exact": true
+    },
+    {
+      "status": "PASS",
+      "model": "ISTPar_100",
+      "source": "LiPar-main/new/ST_new/STpar_new.py",
+      "source_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+      "parameters": 373226,
+      "temporal_order_mode": "correct",
+      "train_input_shape": [
+        5,
+        3,
+        9,
+        9
+      ],
+      "train_logits_shape": [
+        5,
+        5
+      ],
+      "val_logits_shape": [
+        5,
+        5
+      ],
+      "train_loss": 1.5417611598968506,
+      "val_loss": 1.6082789897918701,
+      "loss_role": "ENGINEERING_DIAGNOSTIC_ONLY",
+      "logits_finite": true,
+      "gradient_finite": true,
+      "nonzero_gradient_tensors": 69,
+      "elapsed_seconds": 0.04346200008876622,
+      "official_optimizer_constructed": false,
+      "official_optimizer_step_calls": 0,
+      "official_checkpoint_created": false,
+      "test_pixels_read": false,
+      "state_restored_exact": true
+    },
+    {
+      "status": "PASS",
+      "model": "ISTPar_075",
+      "source": "LiPar-main/new/ST_new/STpar_new.py",
+      "source_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+      "parameters": 272514,
+      "temporal_order_mode": "correct",
+      "train_input_shape": [
+        5,
+        3,
+        9,
+        9
+      ],
+      "train_logits_shape": [
+        5,
+        5
+      ],
+      "val_logits_shape": [
+        5,
+        5
+      ],
+      "train_loss": 1.6902271509170532,
+      "val_loss": 1.6100482940673828,
+      "loss_role": "ENGINEERING_DIAGNOSTIC_ONLY",
+      "logits_finite": true,
+      "gradient_finite": true,
+      "nonzero_gradient_tensors": 69,
+      "elapsed_seconds": 0.034424199955537915,
+      "official_optimizer_constructed": false,
+      "official_optimizer_step_calls": 0,
+      "official_checkpoint_created": false,
+      "test_pixels_read": false,
+      "state_restored_exact": true
+    },
+    {
+      "status": "PASS",
+      "model": "ISTPar_050",
+      "source": "LiPar-main/new/ST_new/STpar_new.py",
+      "source_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+      "parameters": 178586,
+      "temporal_order_mode": "correct",
+      "train_input_shape": [
+        5,
+        3,
+        9,
+        9
+      ],
+      "train_logits_shape": [
+        5,
+        5
+      ],
+      "val_logits_shape": [
+        5,
+        5
+      ],
+      "train_loss": 1.607905626296997,
+      "val_loss": 1.6124674081802368,
+      "loss_role": "ENGINEERING_DIAGNOSTIC_ONLY",
+      "logits_finite": true,
+      "gradient_finite": true,
+      "nonzero_gradient_tensors": 69,
+      "elapsed_seconds": 0.03728979988954961,
+      "official_optimizer_constructed": false,
+      "official_optimizer_step_calls": 0,
+      "official_checkpoint_created": false,
+      "test_pixels_read": false,
+      "state_restored_exact": true
+    },
+    {
+      "status": "PASS",
+      "model": "CANet",
+      "source": "LiPar-main/BaselineModels/CANet/CANet.py",
+      "source_sha256": "defaa6c3e44cf5de1f4fdc27d45ffd4cdcdfdfe961ebf57b61d1f061d1108c1d",
+      "parameters": 6125,
+      "temporal_order_mode": "correct",
+      "train_input_shape": [
+        5,
+        3,
+        9,
+        9
+      ],
+      "train_logits_shape": [
+        5,
+        5
+      ],
+      "val_logits_shape": [
+        5,
+        5
+      ],
+      "train_loss": 1.6361490488052368,
+      "val_loss": 1.6358954906463623,
+      "loss_role": "ENGINEERING_DIAGNOSTIC_ONLY",
+      "logits_finite": true,
+      "gradient_finite": true,
+      "nonzero_gradient_tensors": 10,
+      "elapsed_seconds": 0.015309799928218126,
+      "official_optimizer_constructed": false,
+      "official_optimizer_step_calls": 0,
+      "official_checkpoint_created": false,
+      "test_pixels_read": false,
+      "state_restored_exact": true
+    },
+    {
+      "status": "PASS",
+      "model": "EfficientNetB0",
+      "source": "LiPar-main/BaselineModels/EfficientNet/EfficientNet.py",
+      "source_sha256": "82ab00b845962b8fe7656c6c2f6d5ec5b6d3c623663218a6ac0d346789ad15e2",
+      "parameters": 4013953,
+      "temporal_order_mode": null,
+      "train_input_shape": [
+        5,
+        3,
+        9,
+        9
+      ],
+      "train_logits_shape": [
+        5,
+        5
+      ],
+      "val_logits_shape": [
+        5,
+        5
+      ],
+      "train_loss": 1.628806471824646,
+      "val_loss": 1.609438180923462,
+      "loss_role": "ENGINEERING_DIAGNOSTIC_ONLY",
+      "logits_finite": true,
+      "gradient_finite": true,
+      "nonzero_gradient_tensors": 213,
+      "elapsed_seconds": 0.2642384998034686,
+      "official_optimizer_constructed": false,
+      "official_optimizer_step_calls": 0,
+      "official_checkpoint_created": false,
+      "test_pixels_read": false,
+      "state_restored_exact": true
+    },
+    {
+      "status": "PASS",
+      "model": "MobileNetV3Small",
+      "source": "LiPar-main/BaselineModels/MobileNetV3/model_v3.py",
+      "source_sha256": "41b786d5a5c62a0a9ea9cefca4e8e5bf6c5ffb33d00c3c67defdd65672e1819b",
+      "parameters": 1522981,
+      "temporal_order_mode": null,
+      "train_input_shape": [
+        5,
+        3,
+        9,
+        9
+      ],
+      "train_logits_shape": [
+        5,
+        5
+      ],
+      "val_logits_shape": [
+        5,
+        5
+      ],
+      "train_loss": 1.6082782745361328,
+      "val_loss": 1.6094379425048828,
+      "loss_role": "ENGINEERING_DIAGNOSTIC_ONLY",
+      "logits_finite": true,
+      "gradient_finite": true,
+      "nonzero_gradient_tensors": 142,
+      "elapsed_seconds": 0.1422111999709159,
+      "official_optimizer_constructed": false,
+      "official_optimizer_step_calls": 0,
+      "official_checkpoint_created": false,
+      "test_pixels_read": false,
+      "state_restored_exact": true
+    }
+  ],
+  "official_optimizer_constructed": false,
+  "official_optimizer_step_calls": 0,
+  "official_checkpoint_created": false,
+  "test_pixels_read": false,
+  "environment": {
+    "python": "3.11.9",
+    "torch": "2.7.1+cu128",
+    "torchvision": "0.22.1+cu128",
+    "numpy": "2.4.6",
+    "cuda_runtime": "12.8",
+    "cudnn_version": 90701,
+    "cuda_available": true,
+    "cuda_initialized": true,
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "gpu_total_bytes": 8546484224,
+    "driver_version": "573.22",
+    "os": "Windows-10-10.0.26200-SP0",
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "PYTHONHASHSEED": "20261128",
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "deterministic_algorithms": true,
+    "deterministic_warn_only": false,
+    "matmul_allow_tf32": false,
+    "cudnn_allow_tf32": false,
+    "amp_enabled": false,
+    "precision": "fp32",
+    "seed": 20261128,
+    "dataloader_config": {
+      "fixed_train_val_samples": 10
+    }
+  }
+}

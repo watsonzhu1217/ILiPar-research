@@ -1,0 +1,165 @@
+{
+  "git_baseline": "7f8d88d0b693fd4310c50847b97e1186ca0d06c7",
+  "protocol_config_sha256": "c9db29cc33dec430932b7932c597a73f1ca940420511c5c1f54d4d9859c968c6",
+  "real_png_written_total_including_failed_run": 2000,
+  "primary_images_per_second_end_to_end": 91.46795958723747,
+  "primary_images_per_second_encode_hash_only": 226.65940064379438,
+  "primary_png_mean_bytes": 248.21,
+  "primary_manifest_mean_bytes": 653.8533333333334,
+  "peak_memory_limit": "27.07 MB measured only in 20-image run; 1500-image run predates memory instrumentation",
+  "runs": {
+    "fault_30": {
+      "png_count": 30,
+      "png_bytes": 8346,
+      "manifest_bytes": 19209,
+      "manifest_sha256": "6381c94a10f0471f95d9e76b1da7f5382a793aa2d0fecb06f8dc6fccd0a56ba9",
+      "markers": {
+        "INCOMPLETE": true,
+        "COMPLETE": false,
+        "BOUNDED_COMPLETE": false
+      },
+      "run_dir": "outputs/fault_30",
+      "failure": {
+        "status": "INCOMPLETE",
+        "error": "RuntimeError('CONTROLLED_FAULT_INJECTION')",
+        "images_manifested_at_exception": 30,
+        "manifest_bytes_written": 19209,
+        "recovery": "do not train on this directory; verify each partial image or rerun under a new run_id"
+      }
+    },
+    "bounded_1500": {
+      "png_count": 1500,
+      "png_bytes": 372315,
+      "manifest_bytes": 980780,
+      "manifest_sha256": "0488833c0f616cffe52ddaa77dc966eb713318a4cc1b82923d9313acae0d8d80",
+      "markers": {
+        "INCOMPLETE": false,
+        "COMPLETE": false,
+        "BOUNDED_COMPLETE": true
+      },
+      "run_dir": "outputs/bounded_1500",
+      "verification": {
+        "status": "verified",
+        "mode": "bounded",
+        "images": 1500,
+        "png_bytes": 372315,
+        "manifest_bytes": 980780,
+        "encode_and_png_hash_seconds": 6.617859200807288,
+        "mean_image_encode_and_hash_seconds": 0.004411906133871525,
+        "independent_verify_seconds": 4.262203400023282,
+        "elapsed_seconds": 16.39918510010466,
+        "verification": {
+          "verified_images": 1500,
+          "counts": {
+            "test/dos": 100,
+            "test/fuzzy": 100,
+            "test/gear": 100,
+            "test/normal": 100,
+            "test/rpm": 100,
+            "train/dos": 100,
+            "train/fuzzy": 100,
+            "train/gear": 100,
+            "train/normal": 100,
+            "train/rpm": 100,
+            "val/dos": 100,
+            "val/fuzzy": 100,
+            "val/gear": 100,
+            "val/normal": 100,
+            "val/rpm": 100
+          },
+          "short_DLC_images": 369,
+          "manifest_sha256": "0488833c0f616cffe52ddaa77dc966eb713318a4cc1b82923d9313acae0d8d80",
+          "all_pixels_labels_splits_exact": true,
+          "complete_target_met": true
+        }
+      }
+    },
+    "bounded_450": {
+      "png_count": 450,
+      "png_bytes": 111856,
+      "manifest_bytes": 294115,
+      "manifest_sha256": "91560882f15a0f688d54abf8b8fd021f6637981637cbf6a3b89a9bb36e82f66e",
+      "markers": {
+        "INCOMPLETE": false,
+        "COMPLETE": false,
+        "BOUNDED_COMPLETE": true
+      },
+      "run_dir": "outputs/bounded_450",
+      "verification": {
+        "status": "recovered_after_independent_verification",
+        "run_id": "bounded_450",
+        "target_images": 450,
+        "png_count": 450,
+        "manifest_sha256": "91560882f15a0f688d54abf8b8fd021f6637981637cbf6a3b89a9bb36e82f66e",
+        "verified": {
+          "verified_images": 450,
+          "counts": {
+            "test/dos": 30,
+            "test/fuzzy": 30,
+            "test/gear": 30,
+            "test/normal": 30,
+            "test/rpm": 30,
+            "train/dos": 30,
+            "train/fuzzy": 30,
+            "train/gear": 30,
+            "train/normal": 30,
+            "train/rpm": 30,
+            "val/dos": 30,
+            "val/fuzzy": 30,
+            "val/gear": 30,
+            "val/normal": 30,
+            "val/rpm": 30
+          },
+          "short_DLC_images": 103,
+          "manifest_sha256": "91560882f15a0f688d54abf8b8fd021f6637981637cbf6a3b89a9bb36e82f66e",
+          "all_pixels_labels_splits_exact": true,
+          "complete_target_met": true
+        },
+        "reverification_seconds": 2.9158856000285596,
+        "reverification_peak_working_set_bytes": 25747456,
+        "previous_failure_sha256": "74855f54338668422b60225f479b583d41fd66d6aae15826e6530801ead5d7ed"
+      },
+      "failure": {
+        "status": "INCOMPLETE",
+        "error": "OSError('GetProcessMemoryInfo failed')",
+        "images_manifested_at_exception": 450,
+        "manifest_bytes_written": 294115,
+        "recovery": "do not train on this directory; verify each partial image or rerun under a new run_id"
+      }
+    },
+    "memory_20": {
+      "png_count": 20,
+      "png_bytes": 5567,
+      "manifest_bytes": 12811,
+      "manifest_sha256": "dd18185db478b269d36e9c74c3ad5b081198af2aee7d6f048740e90f797f8f43",
+      "markers": {
+        "INCOMPLETE": false,
+        "COMPLETE": false,
+        "BOUNDED_COMPLETE": true
+      },
+      "run_dir": "outputs/memory_20",
+      "verification": {
+        "status": "verified",
+        "mode": "bounded",
+        "images": 20,
+        "png_bytes": 5567,
+        "manifest_bytes": 12811,
+        "encode_and_png_hash_seconds": 2.40082039963454,
+        "mean_image_encode_and_hash_seconds": 0.120041019981727,
+        "independent_verify_seconds": 0.27445589983835816,
+        "elapsed_seconds": 7.520470099989325,
+        "peak_working_set_bytes": 27070464,
+        "verification": {
+          "verified_images": 20,
+          "counts": {
+            "train/normal": 20
+          },
+          "short_DLC_images": 20,
+          "manifest_sha256": "dd18185db478b269d36e9c74c3ad5b081198af2aee7d6f048740e90f797f8f43",
+          "all_pixels_labels_splits_exact": true,
+          "complete_target_met": true
+        }
+      }
+    }
+  }
+}

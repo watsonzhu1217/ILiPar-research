@@ -1,0 +1,670 @@
+{
+  "scope": "synthetic-only C2/C4 preflight",
+  "python": "3.11.9",
+  "torch": "2.7.1+cu128",
+  "cuda_runtime": "12.8",
+  "ablation_registry_sha256": "d5424ee7efd96ed97a3b6359555fe299a464a6580b5709ba8c535fef57d4259b",
+  "protected_sha256_before": {
+    "18_independent_training_pipeline/configs/model_registry.json": "afc9118a5a5d205f9a26021fac15dd20144f60e440113ffa76482e2d185d9104",
+    "18_independent_training_pipeline/pipeline/model_factory.py": "6647a2afd2698ee7ebe7fe4a6b5fa10a37ad92cd2ea83131bdaf8789ae639895",
+    "18_independent_training_pipeline/models/forward_adapters.py": "e657ca6a59e570680b4c7f7ecbb6d53ce9af48790b08b6e2a95c8cdace97ce3d",
+    "20_training_protocol_hardening/configs/training_protocol_proposal.json": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+    "11_dataset_builder_pilot/frozen_protocol_v1.json": "c9db29cc33dec430932b7932c597a73f1ca940420511c5c1f54d4d9859c968c6",
+    "LiPar-main/new/DW_new/DWpar_new.py": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+    "LiPar-main/new/ST_new/STpar_new.py": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+    "LiPar-main/new/DW_new/weight_res_seq/ParDWnew_100_epoch15_NS.pth": "8895eafa7cb916bf4ab59bcf6764892cba5a76cd8a12882483618ef520861b16",
+    "LiPar-main/new/DW_new/weight_res_seq/ParDWnew_075_epoch15_NS.pth": "cae8e1ca8d94d578283589ad9b3cdc872d30e53fec1b52c7ca8b047bd8812fd3",
+    "LiPar-main/new/DW_new/weight_res_seq/ParDWnew_050_epoch15_NS.pth": "faf5d33c52f4c05c5e7264d5cd17f5858bd323ea908c2810de66037e5ae5e1f0",
+    "LiPar-main/new/ST_new/weight_res_seq/ParSTnew_100_epoch15.pth": "d5be4d1f3802156dfee7de051b0363974230ff977d09f46d9f44c59475acd970",
+    "LiPar-main/new/ST_new/weight_res_seq/ParSTnew_075_epoch15.pth": "6eb4ad2959c1e965f713e2254bf068f2d439fd16793b2221cb9e8ef8daeb90ee",
+    "LiPar-main/new/ST_new/weight_res_seq/ParSTnew_050_epoch15.pth": "07fe548fcfd08f47f1e8953c7976dfd03cdd666be41587e195803046c7e03438"
+  },
+  "cpu_unit_tests": {
+    "run": 21,
+    "passed": 21,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "log": "test_c2_forward_shapes_and_finite (test_ablation_models.AblationCpuTests.test_c2_forward_shapes_and_finite) ... ok\ntest_c2_local_bn_folding (test_ablation_models.AblationCpuTests.test_c2_local_bn_folding) ... ok\ntest_c2_model_level_deploy (test_ablation_models.AblationCpuTests.test_c2_model_level_deploy) ... ok\ntest_c2_no_one_by_one_branch_or_unused_parameters (test_ablation_models.AblationCpuTests.test_c2_no_one_by_one_branch_or_unused_parameters) ... ok\ntest_c2_parameter_counts (test_ablation_models.AblationCpuTests.test_c2_parameter_counts) ... ok\ntest_c2_shared_parameters_and_bn_buffers_exact (test_ablation_models.AblationCpuTests.test_c2_shared_parameters_and_bn_buffers_exact) ... ok\ntest_c2_six_positions_and_geometry (test_ablation_models.AblationCpuTests.test_c2_six_positions_and_geometry) ... ok\ntest_c4_backward_finite_nonzero_without_optimizer (test_ablation_models.AblationCpuTests.test_c4_backward_finite_nonzero_without_optimizer) ... ok\ntest_c4_correct_temporal_order (test_ablation_models.AblationCpuTests.test_c4_correct_temporal_order) ... ok\ntest_c4_logit_fusion_is_exact_mean (test_ablation_models.AblationCpuTests.test_c4_logit_fusion_is_exact_mean) ... ok\ntest_c4_lstm_path_and_output (test_ablation_models.AblationCpuTests.test_c4_lstm_path_and_output) ... ok\ntest_c4_only_recurrent_cell_changes (test_ablation_models.AblationCpuTests.test_c4_only_recurrent_cell_changes) ... ok\ntest_c4_parameter_counts (test_ablation_models.AblationCpuTests.test_c4_parameter_counts) ... ok\ntest_c4_shared_parameters_and_bn_buffers_exact (test_ablation_models.AblationCpuTests.test_c4_shared_parameters_and_bn_buffers_exact) ... ok\ntest_pair_construction_preserves_caller_rng (test_ablation_models.AblationCpuTests.test_pair_construction_preserves_caller_rng) ... ok\ntest_registry_isolated_from_main (test_ablation_models.AblationCpuTests.test_registry_isolated_from_main) ... ok\ntest_same_seed_reproduces_both_pair_states (test_ablation_models.AblationCpuTests.test_same_seed_reproduces_both_pair_states) ... ok\ntest_throughput_default_refuses_real_io (test_ablation_models.AblationCpuTests.test_throughput_default_refuses_real_io) ... ok\ntest_throughput_engine_synthetic_no_update (test_ablation_models.AblationCpuTests.test_throughput_engine_synthetic_no_update) ... ok\ntest_throughput_has_thirteen_configurations_and_pair_identity (test_ablation_models.AblationCpuTests.test_throughput_has_thirteen_configurations_and_pair_identity) ... ok\ntest_treatment_matches_direct_round18_factory (test_ablation_models.AblationCpuTests.test_treatment_matches_direct_round18_factory) ... ok\n\n----------------------------------------------------------------------\nRan 21 tests in 0.846s\n\nOK\n"
+  },
+  "cuda_available": true,
+  "cuda_synthetic": {
+    "rows": [
+      {
+        "kind": "C2",
+        "seed": 20261128,
+        "data_order_seed": 20261128,
+        "treatment_model_id": "IDWPar_100",
+        "control_model_id": "IDWPar_100_SB",
+        "treatment_state_sha256": "c5f36fa8d193b09740af9dd647d916f8b706e407449906ed092b40d7d664fa0f",
+        "control_state_sha256": "75c2eb008d46f017871e40370feb8e96f93f6f88a257cd3c9e5d4b542674d2ee",
+        "shared": {
+          "exact": true,
+          "shared_tensor_count": 80,
+          "unequal_keys": [],
+          "shared_state_sha256": "75c2eb008d46f017871e40370feb8e96f93f6f88a257cd3c9e5d4b542674d2ee",
+          "control_shared_state_sha256": "75c2eb008d46f017871e40370feb8e96f93f6f88a257cd3c9e5d4b542674d2ee"
+        },
+        "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+        "global_rng_unchanged_by_pairing": true,
+        "treatment_parameters": 2430117,
+        "control_parameters": 2427813,
+        "forward_cases": [
+          {
+            "batch_size": 1,
+            "treatment_shape": [
+              1,
+              5
+            ],
+            "control_shape": [
+              1,
+              5
+            ],
+            "treatment_finite": true,
+            "control_finite": true,
+            "control_deploy_allclose": true,
+            "control_deploy_max_abs": 1.1175870895385742e-08,
+            "control_deploy_max_normalized_tolerance": 0.0008038333617150784
+          },
+          {
+            "batch_size": 2,
+            "treatment_shape": [
+              2,
+              5
+            ],
+            "control_shape": [
+              2,
+              5
+            ],
+            "treatment_finite": true,
+            "control_finite": true,
+            "control_deploy_allclose": true,
+            "control_deploy_max_abs": 1.4901161193847656e-08,
+            "control_deploy_max_normalized_tolerance": 0.0010398817248642445
+          },
+          {
+            "batch_size": 16,
+            "treatment_shape": [
+              16,
+              5
+            ],
+            "control_shape": [
+              16,
+              5
+            ],
+            "treatment_finite": true,
+            "control_finite": true,
+            "control_deploy_allclose": true,
+            "control_deploy_max_abs": 2.2351741790771484e-08,
+            "control_deploy_max_normalized_tolerance": 0.0021238906774669886
+          }
+        ],
+        "local_bn_folding": [
+          {
+            "path": "branch1.conv2",
+            "allclose": true,
+            "max_abs": 1.1920928955078125e-07,
+            "max_normalized_tolerance": 0.010333331301808357,
+            "deploy_branch_present": true,
+            "train_branch_removed": true
+          },
+          {
+            "path": "branch2.conv2",
+            "allclose": true,
+            "max_abs": 3.5762786865234375e-07,
+            "max_normalized_tolerance": 0.007620152086019516,
+            "deploy_branch_present": true,
+            "train_branch_removed": true
+          },
+          {
+            "path": "branch2.conv4",
+            "allclose": true,
+            "max_abs": 3.5762786865234375e-07,
+            "max_normalized_tolerance": 0.007280066609382629,
+            "deploy_branch_present": true,
+            "train_branch_removed": true
+          },
+          {
+            "path": "branch3.conv2",
+            "allclose": true,
+            "max_abs": 2.384185791015625e-07,
+            "max_normalized_tolerance": 0.0046135191805660725,
+            "deploy_branch_present": true,
+            "train_branch_removed": true
+          },
+          {
+            "path": "branch3.conv4",
+            "allclose": true,
+            "max_abs": 3.5762786865234375e-07,
+            "max_normalized_tolerance": 0.009474648162722588,
+            "deploy_branch_present": true,
+            "train_branch_removed": true
+          },
+          {
+            "path": "branch3.conv6",
+            "allclose": true,
+            "max_abs": 4.76837158203125e-07,
+            "max_normalized_tolerance": 0.014326633885502815,
+            "deploy_branch_present": true,
+            "train_branch_removed": true
+          }
+        ],
+        "deployed_parameters": 2427045,
+        "treatment_deployed_parameters": 2427045,
+        "treatment_conv2d_macs": 10077856,
+        "control_conv2d_macs": 10072992,
+        "control_deploy_conv2d_macs": 10072992,
+        "treatment_deploy_conv2d_macs": 10072992,
+        "single_branch_module_count": 6,
+        "one_by_one_parameters_absent": true
+      },
+      {
+        "kind": "C4",
+        "seed": 20261128,
+        "data_order_seed": 20261128,
+        "treatment_model_id": "ISTPar_100",
+        "control_model_id": "ISTPar_100_LSTM",
+        "treatment_state_sha256": "770c741a8eec2c6753210b32925549d0a978a67ee322bfa29ce4fc907f11b3d6",
+        "control_state_sha256": "1905214a286aa50ce600dabdf9c195c411024fc7ce586d72f4ff0154e31e5312",
+        "shared": {
+          "exact": true,
+          "shared_tensor_count": 118,
+          "unequal_keys": [],
+          "shared_state_sha256": "f678dd9d37d416b40894df7d619ecf6cd530c9814fd838971d57988fcf5d76ae",
+          "control_shared_state_sha256": "f678dd9d37d416b40894df7d619ecf6cd530c9814fd838971d57988fcf5d76ae"
+        },
+        "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+        "global_rng_unchanged_by_pairing": true,
+        "treatment_parameters": 373226,
+        "control_parameters": 376714,
+        "forward_cases": [
+          {
+            "batch_size": 1,
+            "treatment_shape": [
+              1,
+              5
+            ],
+            "control_shape": [
+              1,
+              5
+            ],
+            "treatment_finite": true,
+            "control_finite": true,
+            "lstm_gradients_finite": true,
+            "lstm_gradient_nonzero": true
+          },
+          {
+            "batch_size": 2,
+            "treatment_shape": [
+              2,
+              5
+            ],
+            "control_shape": [
+              2,
+              5
+            ],
+            "treatment_finite": true,
+            "control_finite": true,
+            "lstm_gradients_finite": true,
+            "lstm_gradient_nonzero": true
+          },
+          {
+            "batch_size": 16,
+            "treatment_shape": [
+              16,
+              5
+            ],
+            "control_shape": [
+              16,
+              5
+            ],
+            "treatment_finite": true,
+            "control_finite": true,
+            "lstm_gradients_finite": true,
+            "lstm_gradient_nonzero": true
+          }
+        ],
+        "gru_parameters": 10464,
+        "lstm_parameters": 13952,
+        "gru_affine_macs_per_sample_estimate": 272160,
+        "lstm_affine_macs_per_sample_estimate": 362880,
+        "gru_absent_in_control": true,
+        "lstm_present_in_control": true
+      },
+      {
+        "kind": "C2",
+        "seed": 20261129,
+        "data_order_seed": 20261129,
+        "treatment_model_id": "IDWPar_100",
+        "control_model_id": "IDWPar_100_SB",
+        "treatment_state_sha256": "52643b1bb1b2e39a4be2bf4b464691aa4f424b0b732434f62807dd9e6714cadc",
+        "control_state_sha256": "45d6055ec11026d000538433af6e451232d66fbd4044168630b26619cb068e06",
+        "shared": {
+          "exact": true,
+          "shared_tensor_count": 80,
+          "unequal_keys": [],
+          "shared_state_sha256": "45d6055ec11026d000538433af6e451232d66fbd4044168630b26619cb068e06",
+          "control_shared_state_sha256": "45d6055ec11026d000538433af6e451232d66fbd4044168630b26619cb068e06"
+        },
+        "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+        "global_rng_unchanged_by_pairing": true,
+        "treatment_parameters": 2430117,
+        "control_parameters": 2427813,
+        "forward_cases": [
+          {
+            "batch_size": 1,
+            "treatment_shape": [
+              1,
+              5
+            ],
+            "control_shape": [
+              1,
+              5
+            ],
+            "treatment_finite": true,
+            "control_finite": true,
+            "control_deploy_allclose": true,
+            "control_deploy_max_abs": 1.210719347000122e-08,
+            "control_deploy_max_normalized_tolerance": 0.0010992407333105803
+          },
+          {
+            "batch_size": 2,
+            "treatment_shape": [
+              2,
+              5
+            ],
+            "control_shape": [
+              2,
+              5
+            ],
+            "treatment_finite": true,
+            "control_finite": true,
+            "control_deploy_allclose": true,
+            "control_deploy_max_abs": 9.313225746154785e-09,
+            "control_deploy_max_normalized_tolerance": 0.0007522952510043979
+          },
+          {
+            "batch_size": 16,
+            "treatment_shape": [
+              16,
+              5
+            ],
+            "control_shape": [
+              16,
+              5
+            ],
+            "treatment_finite": true,
+            "control_finite": true,
+            "control_deploy_allclose": true,
+            "control_deploy_max_abs": 1.862645149230957e-08,
+            "control_deploy_max_normalized_tolerance": 0.0015231603756546974
+          }
+        ],
+        "local_bn_folding": [
+          {
+            "path": "branch1.conv2",
+            "allclose": true,
+            "max_abs": 1.7881393432617188e-07,
+            "max_normalized_tolerance": 0.0038210637867450714,
+            "deploy_branch_present": true,
+            "train_branch_removed": true
+          },
+          {
+            "path": "branch2.conv2",
+            "allclose": true,
+            "max_abs": 2.384185791015625e-07,
+            "max_normalized_tolerance": 0.003834421280771494,
+            "deploy_branch_present": true,
+            "train_branch_removed": true
+          },
+          {
+            "path": "branch2.conv4",
+            "allclose": true,
+            "max_abs": 4.76837158203125e-07,
+            "max_normalized_tolerance": 0.010491879656910896,
+            "deploy_branch_present": true,
+            "train_branch_removed": true
+          },
+          {
+            "path": "branch3.conv2",
+            "allclose": true,
+            "max_abs": 2.384185791015625e-07,
+            "max_normalized_tolerance": 0.008738672360777855,
+            "deploy_branch_present": true,
+            "train_branch_removed": true
+          },
+          {
+            "path": "branch3.conv4",
+            "allclose": true,
+            "max_abs": 3.5762786865234375e-07,
+            "max_normalized_tolerance": 0.006310365162789822,
+            "deploy_branch_present": true,
+            "train_branch_removed": true
+          },
+          {
+            "path": "branch3.conv6",
+            "allclose": true,
+            "max_abs": 3.5762786865234375e-07,
+            "max_normalized_tolerance": 0.006322982255369425,
+            "deploy_branch_present": true,
+            "train_branch_removed": true
+          }
+        ],
+        "deployed_parameters": 2427045,
+        "treatment_deployed_parameters": 2427045,
+        "treatment_conv2d_macs": 10077856,
+        "control_conv2d_macs": 10072992,
+        "control_deploy_conv2d_macs": 10072992,
+        "treatment_deploy_conv2d_macs": 10072992,
+        "single_branch_module_count": 6,
+        "one_by_one_parameters_absent": true
+      },
+      {
+        "kind": "C4",
+        "seed": 20261129,
+        "data_order_seed": 20261129,
+        "treatment_model_id": "ISTPar_100",
+        "control_model_id": "ISTPar_100_LSTM",
+        "treatment_state_sha256": "6ce311f9a115f478a80d7c2316e1b2506331607eaf42361f10fbaa17290570d8",
+        "control_state_sha256": "c7c14f98a087e89a8c5b93fff07dc2dc4dc3006363b11205b779783a60ebf765",
+        "shared": {
+          "exact": true,
+          "shared_tensor_count": 118,
+          "unequal_keys": [],
+          "shared_state_sha256": "e4f4eedd561efb89a28167e5effbcca0c5cbd50a6650c007394add7f94834ae5",
+          "control_shared_state_sha256": "e4f4eedd561efb89a28167e5effbcca0c5cbd50a6650c007394add7f94834ae5"
+        },
+        "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+        "global_rng_unchanged_by_pairing": true,
+        "treatment_parameters": 373226,
+        "control_parameters": 376714,
+        "forward_cases": [
+          {
+            "batch_size": 1,
+            "treatment_shape": [
+              1,
+              5
+            ],
+            "control_shape": [
+              1,
+              5
+            ],
+            "treatment_finite": true,
+            "control_finite": true,
+            "lstm_gradients_finite": true,
+            "lstm_gradient_nonzero": true
+          },
+          {
+            "batch_size": 2,
+            "treatment_shape": [
+              2,
+              5
+            ],
+            "control_shape": [
+              2,
+              5
+            ],
+            "treatment_finite": true,
+            "control_finite": true,
+            "lstm_gradients_finite": true,
+            "lstm_gradient_nonzero": true
+          },
+          {
+            "batch_size": 16,
+            "treatment_shape": [
+              16,
+              5
+            ],
+            "control_shape": [
+              16,
+              5
+            ],
+            "treatment_finite": true,
+            "control_finite": true,
+            "lstm_gradients_finite": true,
+            "lstm_gradient_nonzero": true
+          }
+        ],
+        "gru_parameters": 10464,
+        "lstm_parameters": 13952,
+        "gru_affine_macs_per_sample_estimate": 272160,
+        "lstm_affine_macs_per_sample_estimate": 362880,
+        "gru_absent_in_control": true,
+        "lstm_present_in_control": true
+      },
+      {
+        "kind": "C2",
+        "seed": 20261130,
+        "data_order_seed": 20261130,
+        "treatment_model_id": "IDWPar_100",
+        "control_model_id": "IDWPar_100_SB",
+        "treatment_state_sha256": "6df155cdb90efa8a5f627ff6ce9213e96ca16cbf26d065579e4962ef7657489d",
+        "control_state_sha256": "95bf4d79537ccaa905146b3da1f630ffedcf48937e04a94cb40ed33f7c95b274",
+        "shared": {
+          "exact": true,
+          "shared_tensor_count": 80,
+          "unequal_keys": [],
+          "shared_state_sha256": "95bf4d79537ccaa905146b3da1f630ffedcf48937e04a94cb40ed33f7c95b274",
+          "control_shared_state_sha256": "95bf4d79537ccaa905146b3da1f630ffedcf48937e04a94cb40ed33f7c95b274"
+        },
+        "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+        "global_rng_unchanged_by_pairing": true,
+        "treatment_parameters": 2430117,
+        "control_parameters": 2427813,
+        "forward_cases": [
+          {
+            "batch_size": 1,
+            "treatment_shape": [
+              1,
+              5
+            ],
+            "control_shape": [
+              1,
+              5
+            ],
+            "treatment_finite": true,
+            "control_finite": true,
+            "control_deploy_allclose": true,
+            "control_deploy_max_abs": 1.6763806343078613e-08,
+            "control_deploy_max_normalized_tolerance": 0.0012879690621048212
+          },
+          {
+            "batch_size": 2,
+            "treatment_shape": [
+              2,
+              5
+            ],
+            "control_shape": [
+              2,
+              5
+            ],
+            "treatment_finite": true,
+            "control_finite": true,
+            "control_deploy_allclose": true,
+            "control_deploy_max_abs": 1.210719347000122e-08,
+            "control_deploy_max_normalized_tolerance": 0.0011210717493668199
+          },
+          {
+            "batch_size": 16,
+            "treatment_shape": [
+              16,
+              5
+            ],
+            "control_shape": [
+              16,
+              5
+            ],
+            "treatment_finite": true,
+            "control_finite": true,
+            "control_deploy_allclose": true,
+            "control_deploy_max_abs": 2.9802322387695312e-08,
+            "control_deploy_max_normalized_tolerance": 0.0022788795176893473
+          }
+        ],
+        "local_bn_folding": [
+          {
+            "path": "branch1.conv2",
+            "allclose": true,
+            "max_abs": 2.384185791015625e-07,
+            "max_normalized_tolerance": 0.002988924039527774,
+            "deploy_branch_present": true,
+            "train_branch_removed": true
+          },
+          {
+            "path": "branch2.conv2",
+            "allclose": true,
+            "max_abs": 2.384185791015625e-07,
+            "max_normalized_tolerance": 0.00476442975923419,
+            "deploy_branch_present": true,
+            "train_branch_removed": true
+          },
+          {
+            "path": "branch2.conv4",
+            "allclose": true,
+            "max_abs": 4.76837158203125e-07,
+            "max_normalized_tolerance": 0.013180418871343136,
+            "deploy_branch_present": true,
+            "train_branch_removed": true
+          },
+          {
+            "path": "branch3.conv2",
+            "allclose": true,
+            "max_abs": 2.384185791015625e-07,
+            "max_normalized_tolerance": 0.005412708967924118,
+            "deploy_branch_present": true,
+            "train_branch_removed": true
+          },
+          {
+            "path": "branch3.conv4",
+            "allclose": true,
+            "max_abs": 2.384185791015625e-07,
+            "max_normalized_tolerance": 0.0075125922448933125,
+            "deploy_branch_present": true,
+            "train_branch_removed": true
+          },
+          {
+            "path": "branch3.conv6",
+            "allclose": true,
+            "max_abs": 7.152557373046875e-07,
+            "max_normalized_tolerance": 0.009246365167200565,
+            "deploy_branch_present": true,
+            "train_branch_removed": true
+          }
+        ],
+        "deployed_parameters": 2427045,
+        "treatment_deployed_parameters": 2427045,
+        "treatment_conv2d_macs": 10077856,
+        "control_conv2d_macs": 10072992,
+        "control_deploy_conv2d_macs": 10072992,
+        "treatment_deploy_conv2d_macs": 10072992,
+        "single_branch_module_count": 6,
+        "one_by_one_parameters_absent": true
+      },
+      {
+        "kind": "C4",
+        "seed": 20261130,
+        "data_order_seed": 20261130,
+        "treatment_model_id": "ISTPar_100",
+        "control_model_id": "ISTPar_100_LSTM",
+        "treatment_state_sha256": "63def75a41213fed40f6952f9f923bcc4694a27aafa4275d6d235ffd42a3696c",
+        "control_state_sha256": "641d9133ef8a623e5cf15b86ba947a58f5db09734eb227b234f82fb492b8b54d",
+        "shared": {
+          "exact": true,
+          "shared_tensor_count": 118,
+          "unequal_keys": [],
+          "shared_state_sha256": "ee4795f4d8c3e7effcc3f2a6c797ad4982109783540267ba228269eefb5822bf",
+          "control_shared_state_sha256": "ee4795f4d8c3e7effcc3f2a6c797ad4982109783540267ba228269eefb5822bf"
+        },
+        "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+        "global_rng_unchanged_by_pairing": true,
+        "treatment_parameters": 373226,
+        "control_parameters": 376714,
+        "forward_cases": [
+          {
+            "batch_size": 1,
+            "treatment_shape": [
+              1,
+              5
+            ],
+            "control_shape": [
+              1,
+              5
+            ],
+            "treatment_finite": true,
+            "control_finite": true,
+            "lstm_gradients_finite": true,
+            "lstm_gradient_nonzero": true
+          },
+          {
+            "batch_size": 2,
+            "treatment_shape": [
+              2,
+              5
+            ],
+            "control_shape": [
+              2,
+              5
+            ],
+            "treatment_finite": true,
+            "control_finite": true,
+            "lstm_gradients_finite": true,
+            "lstm_gradient_nonzero": true
+          },
+          {
+            "batch_size": 16,
+            "treatment_shape": [
+              16,
+              5
+            ],
+            "control_shape": [
+              16,
+              5
+            ],
+            "treatment_finite": true,
+            "control_finite": true,
+            "lstm_gradients_finite": true,
+            "lstm_gradient_nonzero": true
+          }
+        ],
+        "gru_parameters": 10464,
+        "lstm_parameters": 13952,
+        "gru_affine_macs_per_sample_estimate": 272160,
+        "lstm_affine_macs_per_sample_estimate": 362880,
+        "gru_absent_in_control": true,
+        "lstm_present_in_control": true
+      }
+    ],
+    "initial_tf32_flags": {
+      "matmul_allow_tf32": false,
+      "cudnn_allow_tf32": true
+    },
+    "preflight_tf32_flags": {
+      "matmul_allow_tf32": false,
+      "cudnn_allow_tf32": false
+    },
+    "flags_restored": true,
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "cudnn_version": 90701
+  },
+  "real_dataset_images_read": 0,
+  "optimizer_steps": 0,
+  "real_train_val_full_pass_executed": false,
+  "official_training_executed": false,
+  "protected_sha256_after": {
+    "18_independent_training_pipeline/configs/model_registry.json": "afc9118a5a5d205f9a26021fac15dd20144f60e440113ffa76482e2d185d9104",
+    "18_independent_training_pipeline/pipeline/model_factory.py": "6647a2afd2698ee7ebe7fe4a6b5fa10a37ad92cd2ea83131bdaf8789ae639895",
+    "18_independent_training_pipeline/models/forward_adapters.py": "e657ca6a59e570680b4c7f7ecbb6d53ce9af48790b08b6e2a95c8cdace97ce3d",
+    "20_training_protocol_hardening/configs/training_protocol_proposal.json": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+    "11_dataset_builder_pilot/frozen_protocol_v1.json": "c9db29cc33dec430932b7932c597a73f1ca940420511c5c1f54d4d9859c968c6",
+    "LiPar-main/new/DW_new/DWpar_new.py": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+    "LiPar-main/new/ST_new/STpar_new.py": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+    "LiPar-main/new/DW_new/weight_res_seq/ParDWnew_100_epoch15_NS.pth": "8895eafa7cb916bf4ab59bcf6764892cba5a76cd8a12882483618ef520861b16",
+    "LiPar-main/new/DW_new/weight_res_seq/ParDWnew_075_epoch15_NS.pth": "cae8e1ca8d94d578283589ad9b3cdc872d30e53fec1b52c7ca8b047bd8812fd3",
+    "LiPar-main/new/DW_new/weight_res_seq/ParDWnew_050_epoch15_NS.pth": "faf5d33c52f4c05c5e7264d5cd17f5858bd323ea908c2810de66037e5ae5e1f0",
+    "LiPar-main/new/ST_new/weight_res_seq/ParSTnew_100_epoch15.pth": "d5be4d1f3802156dfee7de051b0363974230ff977d09f46d9f44c59475acd970",
+    "LiPar-main/new/ST_new/weight_res_seq/ParSTnew_075_epoch15.pth": "6eb4ad2959c1e965f713e2254bf068f2d439fd16793b2221cb9e8ef8daeb90ee",
+    "LiPar-main/new/ST_new/weight_res_seq/ParSTnew_050_epoch15.pth": "07fe548fcfd08f47f1e8953c7976dfd03cdd666be41587e195803046c7e03438"
+  },
+  "protected_files_unchanged": true,
+  "cuda_control_checks_passed": true
+}

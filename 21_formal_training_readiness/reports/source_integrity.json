@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "models": {
+    "DWPar": {
+      "source": "LiPar-main/DWParNet/par_DWconv2.py",
+      "expected_sha256": "4bd33d83f1a79bf614effc067453db9b2f6fce532994819340a9e2ac1bf04582",
+      "actual_sha256": "4bd33d83f1a79bf614effc067453db9b2f6fce532994819340a9e2ac1bf04582"
+    },
+    "STPar": {
+      "source": "LiPar-main/STParNet/par_DW_LSTM4.py",
+      "expected_sha256": "e25ff0c2d14478150699a193afb58b0fb37c2e18f8bc53da5e44e5cdc8e2476d",
+      "actual_sha256": "e25ff0c2d14478150699a193afb58b0fb37c2e18f8bc53da5e44e5cdc8e2476d"
+    },
+    "IDWPar_100": {
+      "source": "LiPar-main/new/DW_new/DWpar_new.py",
+      "expected_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+      "actual_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148"
+    },
+    "IDWPar_075": {
+      "source": "LiPar-main/new/DW_new/DWpar_new.py",
+      "expected_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+      "actual_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148"
+    },
+    "IDWPar_050": {
+      "source": "LiPar-main/new/DW_new/DWpar_new.py",
+      "expected_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+      "actual_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148"
+    },
+    "ISTPar_100": {
+      "source": "LiPar-main/new/ST_new/STpar_new.py",
+      "expected_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+      "actual_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f"
+    },
+    "ISTPar_075": {
+      "source": "LiPar-main/new/ST_new/STpar_new.py",
+      "expected_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+      "actual_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f"
+    },
+    "ISTPar_050": {
+      "source": "LiPar-main/new/ST_new/STpar_new.py",
+      "expected_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+      "actual_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f"
+    },
+    "CANet": {
+      "source": "LiPar-main/BaselineModels/CANet/CANet.py",
+      "expected_sha256": "defaa6c3e44cf5de1f4fdc27d45ffd4cdcdfdfe961ebf57b61d1f061d1108c1d",
+      "actual_sha256": "defaa6c3e44cf5de1f4fdc27d45ffd4cdcdfdfe961ebf57b61d1f061d1108c1d"
+    },
+    "EfficientNetB0": {
+      "source": "LiPar-main/BaselineModels/EfficientNet/EfficientNet.py",
+      "expected_sha256": "82ab00b845962b8fe7656c6c2f6d5ec5b6d3c623663218a6ac0d346789ad15e2",
+      "actual_sha256": "82ab00b845962b8fe7656c6c2f6d5ec5b6d3c623663218a6ac0d346789ad15e2"
+    },
+    "MobileNetV3Small": {
+      "source": "LiPar-main/BaselineModels/MobileNetV3/model_v3.py",
+      "expected_sha256": "41b786d5a5c62a0a9ea9cefca4e8e5bf6c5ffb33d00c3c67defdd65672e1819b",
+      "actual_sha256": "41b786d5a5c62a0a9ea9cefca4e8e5bf6c5ffb33d00c3c67defdd65672e1819b"
+    }
+  },
+  "frozen_protocol_sha256": "c9db29cc33dec430932b7932c597a73f1ca940420511c5c1f54d4d9859c968c6",
+  "manifest_sha256": "2bbbe75dc762093cc3810dd0455f30adb98fd9ccedc01317270d11a7ee3a842d",
+  "test_pixels_read": false
+}

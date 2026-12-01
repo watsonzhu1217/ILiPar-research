@@ -1,0 +1,249 @@
+{
+  "method": "torchvision.datasets.folder.find_classes (same function used by ImageFolder); one PNG per class from train and val; test directories only",
+  "splits": {
+    "train": {
+      "classes": [
+        "dos",
+        "fuzzy",
+        "gear",
+        "normal",
+        "rpm"
+      ],
+      "class_to_idx": {
+        "dos": 0,
+        "fuzzy": 1,
+        "gear": 2,
+        "normal": 3,
+        "rpm": 4
+      },
+      "samples": [
+        {
+          "path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/dos/dos_100.png",
+          "original_mode": "RGB",
+          "size": [
+            9,
+            9
+          ],
+          "tensor_shape": [
+            3,
+            9,
+            9
+          ],
+          "dtype": "torch.float32",
+          "range": [
+            -1.0,
+            1.0
+          ],
+          "finite": true
+        },
+        {
+          "path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/fuzzy/fuzzy_100.png",
+          "original_mode": "RGB",
+          "size": [
+            9,
+            9
+          ],
+          "tensor_shape": [
+            3,
+            9,
+            9
+          ],
+          "dtype": "torch.float32",
+          "range": [
+            -1.0,
+            1.0
+          ],
+          "finite": true
+        },
+        {
+          "path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/gear/gear_100.png",
+          "original_mode": "RGB",
+          "size": [
+            9,
+            9
+          ],
+          "tensor_shape": [
+            3,
+            9,
+            9
+          ],
+          "dtype": "torch.float32",
+          "range": [
+            -1.0,
+            1.0
+          ],
+          "finite": true
+        },
+        {
+          "path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/normal/dos_1.png",
+          "original_mode": "RGB",
+          "size": [
+            9,
+            9
+          ],
+          "tensor_shape": [
+            3,
+            9,
+            9
+          ],
+          "dtype": "torch.float32",
+          "range": [
+            -1.0,
+            1.0
+          ],
+          "finite": true
+        },
+        {
+          "path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/train/rpm/rpm_100.png",
+          "original_mode": "RGB",
+          "size": [
+            9,
+            9
+          ],
+          "tensor_shape": [
+            3,
+            9,
+            9
+          ],
+          "dtype": "torch.float32",
+          "range": [
+            -1.0,
+            1.0
+          ],
+          "finite": true
+        }
+      ]
+    },
+    "val": {
+      "classes": [
+        "dos",
+        "fuzzy",
+        "gear",
+        "normal",
+        "rpm"
+      ],
+      "class_to_idx": {
+        "dos": 0,
+        "fuzzy": 1,
+        "gear": 2,
+        "normal": 3,
+        "rpm": 4
+      },
+      "samples": [
+        {
+          "path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/dos/dos_61953.png",
+          "original_mode": "RGB",
+          "size": [
+            9,
+            9
+          ],
+          "tensor_shape": [
+            3,
+            9,
+            9
+          ],
+          "dtype": "torch.float32",
+          "range": [
+            -1.0,
+            1.0
+          ],
+          "finite": true
+        },
+        {
+          "path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/fuzzy/fuzzy_65731.png",
+          "original_mode": "RGB",
+          "size": [
+            9,
+            9
+          ],
+          "tensor_shape": [
+            3,
+            9,
+            9
+          ],
+          "dtype": "torch.float32",
+          "range": [
+            -1.0,
+            1.0
+          ],
+          "finite": true
+        },
+        {
+          "path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/gear/gear_100000.png",
+          "original_mode": "RGB",
+          "size": [
+            9,
+            9
+          ],
+          "tensor_shape": [
+            3,
+            9,
+            9
+          ],
+          "dtype": "torch.float32",
+          "range": [
+            -1.0,
+            1.0
+          ],
+          "finite": true
+        },
+        {
+          "path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/normal/dos_61964.png",
+          "original_mode": "RGB",
+          "size": [
+            9,
+            9
+          ],
+          "tensor_shape": [
+            3,
+            9,
+            9
+          ],
+          "dtype": "torch.float32",
+          "range": [
+            -1.0,
+            1.0
+          ],
+          "finite": true
+        },
+        {
+          "path": "data/15_full_build_integrity_gate/outputs/ilipar-bc-v1-full-20261127-223453/images/val/rpm/rpm_100105.png",
+          "original_mode": "RGB",
+          "size": [
+            9,
+            9
+          ],
+          "tensor_shape": [
+            3,
+            9,
+            9
+          ],
+          "dtype": "torch.float32",
+          "range": [
+            -1.0,
+            1.0
+          ],
+          "finite": true
+        }
+      ]
+    },
+    "test": {
+      "classes": [
+        "dos",
+        "fuzzy",
+        "gear",
+        "normal",
+        "rpm"
+      ],
+      "class_to_idx": {
+        "dos": 0,
+        "fuzzy": 1,
+        "gear": 2,
+        "normal": 3,
+        "rpm": 4
+      },
+      "samples": []
+    }
+  },
+  "mappings_identical": true
+}

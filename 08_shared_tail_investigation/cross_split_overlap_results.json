@@ -1,0 +1,118 @@
+{
+  "git_head": "499c2fec0fb2b818d488e5a63f7a53275cdf90f6",
+  "command": "& '.\\.venv-ilipar-dw\\Scripts\\python.exe' -B '.\\08_shared_tail_investigation\\cross_split_overlap_probe.py'",
+  "scope": "raw message positions in proven four-copy common suffix, assigned to candidate historical PNG split via round-07 TSVs; does not require aligned 27-row windows",
+  "source_order_in_patterns": [
+    "dos",
+    "fuzzy",
+    "gear",
+    "rpm"
+  ],
+  "tail_rows": 891068,
+  "source_window_intervals": {
+    "dos": 33003,
+    "fuzzy": 33003,
+    "gear": 33002,
+    "rpm": 33003
+  },
+  "source_split_message_counts": {
+    "dos": {
+      "train": 117024,
+      "val": 516024,
+      "test": 258012,
+      "no_complete_window": 8
+    },
+    "fuzzy": {
+      "train": 126347,
+      "val": 509814,
+      "test": 254907
+    },
+    "gear": {
+      "train": 125839,
+      "val": 510138,
+      "test": 255069,
+      "no_complete_window": 22
+    },
+    "rpm": {
+      "train": 125317,
+      "val": 510516,
+      "test": 255231,
+      "no_complete_window": 4
+    }
+  },
+  "overlap_counts": {
+    "same_split_all_four": 878610,
+    "same_raw_message_in_train_and_val": 9323,
+    "same_raw_message_in_multiple_splits": 12436,
+    "same_raw_message_in_val_and_test": 3113,
+    "at_least_one_source_trailing_incomplete": 22
+  },
+  "split_patterns": {
+    "no_complete_window|test|no_complete_window|no_complete_window": 4,
+    "no_complete_window|test|no_complete_window|test": 4,
+    "test|test|no_complete_window|test": 14,
+    "test|test|test|test": 254885,
+    "test|val|test|test": 184,
+    "test|val|val|test": 144,
+    "test|val|val|val": 2785,
+    "train|train|train|train": 117024,
+    "val|train|train|train": 8293,
+    "val|train|train|val": 522,
+    "val|train|val|val": 508,
+    "val|val|val|val": 506701
+  },
+  "pairwise_split_patterns": {
+    "dos_vs_fuzzy": {
+      "no_complete_window|test": 8,
+      "test|test": 254899,
+      "test|val": 3113,
+      "train|train": 117024,
+      "val|train": 9323,
+      "val|val": 506701
+    },
+    "dos_vs_gear": {
+      "no_complete_window|no_complete_window": 8,
+      "test|no_complete_window": 14,
+      "test|test": 255069,
+      "test|val": 2929,
+      "train|train": 117024,
+      "val|train": 8815,
+      "val|val": 507209
+    },
+    "dos_vs_rpm": {
+      "no_complete_window|no_complete_window": 4,
+      "no_complete_window|test": 4,
+      "test|test": 255227,
+      "test|val": 2785,
+      "train|train": 117024,
+      "val|train": 8293,
+      "val|val": 507731
+    },
+    "fuzzy_vs_gear": {
+      "test|no_complete_window": 22,
+      "test|test": 254885,
+      "train|train": 125839,
+      "train|val": 508,
+      "val|test": 184,
+      "val|val": 509630
+    },
+    "fuzzy_vs_rpm": {
+      "test|no_complete_window": 4,
+      "test|test": 254903,
+      "train|train": 125317,
+      "train|val": 1030,
+      "val|test": 328,
+      "val|val": 509486
+    },
+    "gear_vs_rpm": {
+      "no_complete_window|no_complete_window": 4,
+      "no_complete_window|test": 18,
+      "test|test": 255069,
+      "train|train": 125317,
+      "train|val": 522,
+      "val|test": 144,
+      "val|val": 509994
+    }
+  },
+  "candidate_image_mapping_not_full_pixel_proof": true
+}

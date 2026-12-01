@@ -1,0 +1,97 @@
+{
+  "git_head": "933c5db5faee9d3725a1eb00e235bcbe59dab38f",
+  "command": "& '.\\.venv-ilipar-dw\\Scripts\\python.exe' -B '.\\07_window_provenance_validation\\analyze_normal_context.py'",
+  "sample_manifest": "06_targeted_validation/sample_manifest.json",
+  "sample_manifest_sha256": "b8fd203c110bf54040d68975dccf519a2d095802e2f79eaf068cbf4d9424c6fc",
+  "output": "07_window_provenance_validation/outputs/sample_provenance_map.jsonl",
+  "output_bytes": 558212,
+  "output_sha256": "b6c90140254d3de17155554119c116c10f55c69147867194f94a1886467fa3a9",
+  "source_manifest_sha256": {
+    "normal": "8cec10efb30f06e3a8eb1147559e5d58fafea786a461395b7ea4307f847b66cb",
+    "dos": "b8c2e22eb9e2dc04cb8523195faf3cc8bff1dcd0059a7b5d25697d6b6c1f3a54",
+    "fuzzy": "a08638992742938daf3a25a7e591b113c350627669c14b00b6ac51b36afa6f49",
+    "gear": "31f546efe1889bcb0c8ff057d9d3807f940e0604cde493dab4660cc9ad36990f",
+    "rpm": "573347c7198b41af3d3b3b6eca1b1a1318b2dfab1938f051eb1f2f706b8cd51e"
+  },
+  "total_samples": 500,
+  "all_samples_no_T_and_27_R": true,
+  "groups": [
+    {
+      "group": "main_normal",
+      "source": "normal",
+      "samples": 100,
+      "all_R_27_no_T": 100,
+      "attack_window_count": 0,
+      "distance_bins": {
+        "1": 0,
+        "2-5": 0,
+        "6-20": 0,
+        ">20": 0,
+        "no_attack_in_source": 100
+      },
+      "valid_time_gap_count": 0
+    },
+    {
+      "group": "dos_normal",
+      "source": "dos",
+      "samples": 100,
+      "all_R_27_no_T": 100,
+      "attack_window_count": 40207,
+      "distance_bins": {
+        "1": 0,
+        "2-5": 0,
+        "6-20": 0,
+        ">20": 100,
+        "no_attack_in_source": 0
+      },
+      "valid_time_gap_count": 100
+    },
+    {
+      "group": "fuzzy_normal",
+      "source": "fuzzy",
+      "samples": 100,
+      "all_R_27_no_T": 100,
+      "attack_window_count": 47769,
+      "distance_bins": {
+        "1": 0,
+        "2-5": 0,
+        "6-20": 0,
+        ">20": 100,
+        "no_attack_in_source": 0
+      },
+      "valid_time_gap_count": 100
+    },
+    {
+      "group": "gear_normal",
+      "source": "gear",
+      "samples": 100,
+      "all_R_27_no_T": 100,
+      "attack_window_count": 70090,
+      "distance_bins": {
+        "1": 0,
+        "2-5": 0,
+        "6-20": 0,
+        ">20": 100,
+        "no_attack_in_source": 0
+      },
+      "valid_time_gap_count": 100
+    },
+    {
+      "group": "rpm_normal",
+      "source": "rpm",
+      "samples": 100,
+      "all_R_27_no_T": 100,
+      "attack_window_count": 76637,
+      "distance_bins": {
+        "1": 0,
+        "2-5": 0,
+        "6-20": 0,
+        ">20": 100,
+        "no_attack_in_source": 0
+      },
+      "valid_time_gap_count": 100
+    }
+  ],
+  "distance_rule": "nearest T window by absolute global-window index; ties choose earlier; bins 1, 2-5, 6-20, >20; independent normal source has no T window",
+  "time_rule": "nonnegative interval gap between sampled window and the same nearest-by-index T window; not a search over every attack timestamp"
+}

@@ -1,0 +1,11 @@
+{
+  "generated_utc": "2026-11-27T20:12:26.055120+00:00",
+  "command": "python -B 18_independent_training_pipeline/scripts/run_unit_tests.py",
+  "tests_run": 15,
+  "passed": 15,
+  "failures": [],
+  "errors": [],
+  "skipped": [],
+  "transcript": "test_all_registered_model_parameter_and_state_keys (test_pipeline.Round18Tests.test_all_registered_model_parameter_and_state_keys) ... ok\ntest_checkpoint_atomic_strict_roundtrip_in_tempdir (test_pipeline.Round18Tests.test_checkpoint_atomic_strict_roundtrip_in_tempdir) ... ok\ntest_fixed_class_mapping_not_alphabetical (test_pipeline.Round18Tests.test_fixed_class_mapping_not_alphabetical) ... ok\ntest_forward_logits_tuple_and_bad_output (test_pipeline.Round18Tests.test_forward_logits_tuple_and_bad_output) ... ok\ntest_loader_shuffle_contract (test_pipeline.Round18Tests.test_loader_shuffle_contract) ... ok\ntest_loss_and_metric_semantics (test_pipeline.Round18Tests.test_loss_and_metric_semantics) ... ok\ntest_metric_rejects_invalid_labels (test_pipeline.Round18Tests.test_metric_rejects_invalid_labels) ... ok\ntest_seed_and_loader_generator_repeat (test_pipeline.Round18Tests.test_seed_and_loader_generator_repeat) ... ok\ntest_sequence_png_roundtrip_and_historical_difference (test_pipeline.Round18Tests.test_sequence_png_roundtrip_and_historical_difference) ... ok\ntest_strict_png_loader_rejects_non_rgb_and_wrong_size (test_pipeline.Round18Tests.test_strict_png_loader_rejects_non_rgb_and_wrong_size) ... ok\ntest_synthetic_loader_all_splits_and_classes (test_pipeline.Round18Tests.test_synthetic_loader_all_splits_and_classes) ... ok\ntest_temporal_adapter_cuda_forward (test_pipeline.Round18Tests.test_temporal_adapter_cuda_forward) ... ok\ntest_temporal_mode_and_shape_rejection (test_pipeline.Round18Tests.test_temporal_mode_and_shape_rejection) ... ok\ntest_temporal_mode_explicit_and_adapter_cpu_forward (test_pipeline.Round18Tests.test_temporal_mode_explicit_and_adapter_cpu_forward) ... ok\ntest_training_authorization_gate (test_pipeline.Round18Tests.test_training_authorization_gate) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 0.670s\n\nOK\n",
+  "training_executed": false
+}

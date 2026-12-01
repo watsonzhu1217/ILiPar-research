@@ -1,0 +1,114 @@
+{
+  "git_head": "933c5db5faee9d3725a1eb00e235bcbe59dab38f",
+  "command": "& '.\\.venv-ilipar-dw\\Scripts\\python.exe' -B '.\\07_window_provenance_validation\\provenance_stream.py' --source dos",
+  "source_id": "dos",
+  "raw_csv": "LiPar-main/OriginalDataset/DoS_Attack_dataset.csv",
+  "raw_csv_absolute": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\LiPar-main\\OriginalDataset\\DoS_Attack_dataset.csv",
+  "processed_csv": "LiPar-main/DataProcessing/PreprocessedData/DoS_dataset.csv",
+  "processed_csv_absolute": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\LiPar-main\\DataProcessing\\PreprocessedData\\DoS_dataset.csv",
+  "manifest": "07_window_provenance_validation/outputs/dos_windows.tsv",
+  "sample_numeric": "07_window_provenance_validation/outputs/dos_sample_numeric.jsonl",
+  "status": "failed",
+  "critical_findings": [
+    "ValueError: Short row prevents safe label/time mapping",
+    "window_count_mismatch",
+    "attack_window_count_mismatch",
+    "normal_window_count_mismatch",
+    "frozen_sample_mapping_count_mismatch",
+    "short_row"
+  ],
+  "counts": {
+    "raw_rows": 37,
+    "processed_rows": 37,
+    "complete_windows": 1,
+    "attack_windows": 0,
+    "normal_windows": 1,
+    "remainder_rows": 0,
+    "selected_matched": 0,
+    "missing_png": 0,
+    "label_mismatch_rows": 0,
+    "feature_mismatch_rows": 0,
+    "timestamp_invalid": 0,
+    "timestamp_backward": 0,
+    "timestamp_duplicate": 0,
+    "timestamp_gap_gt_1s": 0,
+    "pseudoheader_rows": 0
+  },
+  "directory_ranges": {
+    "attack": [
+      {
+        "split": "train",
+        "directory": "LiPar-main/DataProcessing/data_sequential_img/train/1",
+        "count": 28145,
+        "min_index": 1,
+        "max_index": 28145,
+        "contiguous": true,
+        "nonnumeric_files": 0
+      },
+      {
+        "split": "val",
+        "directory": "LiPar-main/DataProcessing/data_sequential_img/val/1",
+        "count": 8042,
+        "min_index": 28146,
+        "max_index": 36187,
+        "contiguous": true,
+        "nonnumeric_files": 0
+      },
+      {
+        "split": "test",
+        "directory": "LiPar-main/DataProcessing/data_sequential_img/test/1",
+        "count": 4020,
+        "min_index": 36188,
+        "max_index": 40207,
+        "contiguous": true,
+        "nonnumeric_files": 0
+      }
+    ],
+    "source_normal": [
+      {
+        "split": "train",
+        "directory": "LiPar-main/DataProcessing/data_sequential_img/0_train/0_1",
+        "count": 66894,
+        "min_index": 1,
+        "max_index": 66894,
+        "contiguous": true,
+        "nonnumeric_files": 0
+      },
+      {
+        "split": "val",
+        "directory": "LiPar-main/DataProcessing/data_sequential_img/0_val/0_1",
+        "count": 19112,
+        "min_index": 66895,
+        "max_index": 86006,
+        "contiguous": true,
+        "nonnumeric_files": 0
+      },
+      {
+        "split": "test",
+        "directory": "LiPar-main/DataProcessing/data_sequential_img/0_test/0_1",
+        "count": 9556,
+        "min_index": 86007,
+        "max_index": 95562,
+        "contiguous": true,
+        "nonnumeric_files": 0
+      }
+    ]
+  },
+  "timestamp_min_valid": 1478198376.389427,
+  "timestamp_max_valid": 1478198376.406684,
+  "max_positive_timestamp_gap_s": 0.003101825714111328,
+  "elapsed_seconds": 0.14385499991476536,
+  "rss_end_bytes": 21966848,
+  "peak_working_set_bytes": 21966848,
+  "manifest_bytes": 653,
+  "sample_numeric_bytes": 0,
+  "free_bytes_after": 168736075776,
+  "expected": {
+    "complete_windows": 135769,
+    "attack_windows": 40207,
+    "normal_windows": 95562
+  },
+  "anomaly_counts": {
+    "short_row": 1
+  }
+}

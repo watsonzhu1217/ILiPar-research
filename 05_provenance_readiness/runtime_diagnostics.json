@@ -1,0 +1,66 @@
+{
+  "git_head": "15a35b9944cc11ed698324566dcc13b9481a8dac",
+  "command": "& '.\\.venv-ilipar-dw\\Scripts\\python.exe' -B '.\\05_provenance_readiness\\runtime_diagnostics.py'",
+  "source": "LiPar-main/new/ST_new/STpar_new.py",
+  "weight": "LiPar-main/new/ST_new/weight_res_seq/ParSTnew_100_epoch15.pth",
+  "input_shape": [
+    2,
+    3,
+    9,
+    9
+  ],
+  "tolerance": {
+    "rtol": 0.0001,
+    "atol": 1e-05
+  },
+  "st100_cpu_probe": {
+    "error_type": "RuntimeError",
+    "message": "Input and hidden tensors are not at the same device, found input tensor at cpu and hidden tensor at cuda:0"
+  },
+  "cross_entropy_tuple": {
+    "error_type": "TypeError",
+    "message": "cross_entropy_loss(): argument 'input' (position 1) must be Tensor, not tuple"
+  },
+  "torch_max_tuple": {
+    "error_type": "TypeError",
+    "message": "max() received an invalid combination of arguments - got (tuple, dim=int), but expected one of:"
+  },
+  "repeat_before_fusion": {
+    "max_abs": 0.0,
+    "allclose": true
+  },
+  "logits_before_after": {
+    "max_abs": 0.00017976760864257812,
+    "allclose": false
+  },
+  "stage_differences": {
+    "branch1": {
+      "max_abs": 9.5367431640625e-07,
+      "allclose": true
+    },
+    "branch2": {
+      "max_abs": 2.384185791015625e-06,
+      "allclose": true
+    },
+    "branch3": {
+      "max_abs": 0.0005079507827758789,
+      "allclose": false
+    },
+    "concat": {
+      "max_abs": 0.0005079507827758789,
+      "allclose": false
+    },
+    "conv": {
+      "max_abs": 0.00012242794036865234,
+      "allclose": false
+    },
+    "pooled": {
+      "max_abs": 6.651878356933594e-05,
+      "allclose": false
+    },
+    "spatial_head": {
+      "max_abs": 0.00035953521728515625,
+      "allclose": true
+    }
+  }
+}

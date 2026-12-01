@@ -1,0 +1,25 @@
+{
+  "images_verified": 189,
+  "selection_sha256": "31b76c9dcb43e9350e5e73b9d2748678fdde1564ad91d261865e6e5a107c6fb5",
+  "manifest_sha256": "91a8e21aa0400bd9040c3776ff9b1bedb4096a06c77b9cdc35a0e24233f0446c",
+  "no_tail_or_embargo": true,
+  "all_source_class_split_labels_match": true,
+  "all_raw_rows_and_masks_match": true,
+  "cell_counts": {
+    "test/dos": 12,
+    "test/fuzzy": 12,
+    "test/gear": 12,
+    "test/normal": 15,
+    "test/rpm": 12,
+    "train/dos": 12,
+    "train/fuzzy": 12,
+    "train/gear": 12,
+    "train/normal": 15,
+    "train/rpm": 12,
+    "val/dos": 12,
+    "val/fuzzy": 12,
+    "val/gear": 12,
+    "val/normal": 15,
+    "val/rpm": 12
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "protocol_config_sha256": "c9db29cc33dec430932b7932c597a73f1ca940420511c5c1f54d4d9859c968c6",
+  "raw_sha256": {
+    "normal": "efde17721247cdc02884691cbc4c42fe68c9f350cb298f90488dd1d1d0158bf0",
+    "dos": "09bf3136647b1d846d13c374f26208f06ffeba18369093fc57c8076fc56b795e",
+    "fuzzy": "a0e78dff6365a1ad3d314973f1ac5879b57f9b80c40eb07b1e3bbe4aeddaecfe",
+    "gear": "b4eba43605fff337117ff30e13c33f63b56eec3b00927c8bccb31192df3bee23",
+    "rpm": "6718c6cb0a5fe6bdf0e966a680f1d6d7d79c063d603254d6118c16aaeb74974d"
+  },
+  "window_tsv_sha256": {
+    "normal": "8cec10efb30f06e3a8eb1147559e5d58fafea786a461395b7ea4307f847b66cb",
+    "dos": "b8c2e22eb9e2dc04cb8523195faf3cc8bff1dcd0059a7b5d25697d6b6c1f3a54",
+    "fuzzy": "a08638992742938daf3a25a7e591b113c350627669c14b00b6ac51b36afa6f49",
+    "gear": "31f546efe1889bcb0c8ff057d9d3807f940e0604cde493dab4660cc9ad36990f",
+    "rpm": "573347c7198b41af3d3b3b6eca1b1a1318b2dfab1938f051eb1f2f706b8cd51e"
+  },
+  "full_target": 509835,
+  "all_preflight_checks_passed_before_output": true
+}

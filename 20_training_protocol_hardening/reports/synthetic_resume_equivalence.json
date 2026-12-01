@@ -1,0 +1,361 @@
+{
+  "status": "PASS",
+  "source_commit": "9ba3ffb152b54e9bb6f31f66d70170befc60fb8b",
+  "scope": "in-memory synthetic tiny model only",
+  "config": {
+    "status": "PROPOSAL_ONLY",
+    "training_authorized": false,
+    "synthetic_only": true,
+    "model_name": "SyntheticTinyNet",
+    "dataset_run_id": "SYNTHETIC",
+    "class_order": [
+      "normal",
+      "dos",
+      "fuzzy",
+      "gear",
+      "rpm"
+    ],
+    "class_to_index": {
+      "normal": 0,
+      "dos": 1,
+      "fuzzy": 2,
+      "gear": 3,
+      "rpm": 4
+    },
+    "selection_metric": "val_macro_f1",
+    "device": "cpu",
+    "precision": "fp32",
+    "batch_size": 5,
+    "max_epochs": 2,
+    "seed": 20261128,
+    "num_workers": 0,
+    "pin_memory": false,
+    "optimizer": {
+      "name": "Adam",
+      "learning_rate": 0.001,
+      "weight_decay": 0.0
+    },
+    "scheduler": {
+      "name": "ReduceLROnPlateau",
+      "mode": "max",
+      "factor": 0.5,
+      "patience": 0,
+      "threshold": 0.0,
+      "min_lr": 1e-06
+    },
+    "early_stopping": {
+      "patience": 3,
+      "min_delta": 0.0
+    },
+    "experiment_id": "r20-synthetic-resume",
+    "git_commit": "9ba3ffb152b54e9bb6f31f66d70170befc60fb8b",
+    "test_loader": null,
+    "gradient_clip_norm": null
+  },
+  "checks": {
+    "model_state_exact": true,
+    "optimizer_state_exact": true,
+    "scheduler_state_exact": true,
+    "rng_state_exact": true,
+    "second_epoch_order_exact": true,
+    "second_epoch_loss_exact": true,
+    "second_epoch_lr_exact": true,
+    "continuous_complete": true,
+    "resumed_complete": true,
+    "failure_marker_correct": true,
+    "best_and_last_separate": true
+  },
+  "continuous_epochs": 2,
+  "resumed_epochs": 2,
+  "continuous_second_epoch": {
+    "epoch": 2,
+    "train_loss": 1.4689575284719467,
+    "train_samples": 40,
+    "val_loss": 1.6951379179954529,
+    "val_samples": 10,
+    "accuracy": 0.3,
+    "macro_precision": 0.13,
+    "macro_recall": 0.3,
+    "macro_f1": 0.18095238095238098,
+    "per_class": {
+      "normal": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      },
+      "dos": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      },
+      "fuzzy": {
+        "precision": 0.4,
+        "recall": 1.0,
+        "f1": 0.5714285714285715,
+        "support": 2
+      },
+      "gear": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      },
+      "rpm": {
+        "precision": 0.25,
+        "recall": 0.5,
+        "f1": 0.3333333333333333,
+        "support": 2
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "confusion_rows": "true_class",
+    "confusion_columns": "predicted_class",
+    "learning_rate": 0.001,
+    "next_learning_rate": 0.0005,
+    "epoch_seconds": 0.009759699925780296,
+    "cumulative_seconds": 0.026536599965766072,
+    "gpu_peak_allocated_bytes": 0,
+    "best_epoch": 1,
+    "early_stopping": {
+      "improved": false,
+      "stop": false,
+      "best_score": 0.18095238095238098,
+      "best_epoch": 1,
+      "bad_epochs": 1
+    },
+    "synthetic_order_trace": [
+      23,
+      21,
+      36,
+      0,
+      22,
+      12,
+      4,
+      24,
+      14,
+      34,
+      3,
+      18,
+      19,
+      30,
+      1,
+      39,
+      2,
+      27,
+      31,
+      37,
+      11,
+      5,
+      10,
+      26,
+      17,
+      7,
+      28,
+      8,
+      6,
+      33,
+      38,
+      35,
+      9,
+      32,
+      16,
+      20,
+      29,
+      15,
+      25,
+      13
+    ],
+    "nonzero_gradient_tensors": 32,
+    "last_checkpoint": {
+      "relative_path": "checkpoints/last-epoch-0002.pth",
+      "sha256": "bb87511a57400dbdb891d17a9465c772cd68138eed64d050fab3346b890c43c6",
+      "bytes": 73962
+    },
+    "best_checkpoint": null
+  },
+  "resumed_second_epoch": {
+    "epoch": 2,
+    "train_loss": 1.4689575284719467,
+    "train_samples": 40,
+    "val_loss": 1.6951379179954529,
+    "val_samples": 10,
+    "accuracy": 0.3,
+    "macro_precision": 0.13,
+    "macro_recall": 0.3,
+    "macro_f1": 0.18095238095238098,
+    "per_class": {
+      "normal": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      },
+      "dos": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      },
+      "fuzzy": {
+        "precision": 0.4,
+        "recall": 1.0,
+        "f1": 0.5714285714285715,
+        "support": 2
+      },
+      "gear": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 2
+      },
+      "rpm": {
+        "precision": 0.25,
+        "recall": 0.5,
+        "f1": 0.3333333333333333,
+        "support": 2
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "confusion_rows": "true_class",
+    "confusion_columns": "predicted_class",
+    "learning_rate": 0.001,
+    "next_learning_rate": 0.0005,
+    "epoch_seconds": 0.009382100077345967,
+    "cumulative_seconds": 0.018563699908554554,
+    "gpu_peak_allocated_bytes": 0,
+    "best_epoch": 1,
+    "early_stopping": {
+      "improved": false,
+      "stop": false,
+      "best_score": 0.18095238095238098,
+      "best_epoch": 1,
+      "bad_epochs": 1
+    },
+    "synthetic_order_trace": [
+      23,
+      21,
+      36,
+      0,
+      22,
+      12,
+      4,
+      24,
+      14,
+      34,
+      3,
+      18,
+      19,
+      30,
+      1,
+      39,
+      2,
+      27,
+      31,
+      37,
+      11,
+      5,
+      10,
+      26,
+      17,
+      7,
+      28,
+      8,
+      6,
+      33,
+      38,
+      35,
+      9,
+      32,
+      16,
+      20,
+      29,
+      15,
+      25,
+      13
+    ],
+    "nonzero_gradient_tensors": 32,
+    "last_checkpoint": {
+      "relative_path": "checkpoints/last-epoch-0002.pth",
+      "sha256": "3f9520a022c684c186e6bbe6b3cb773ce1324985d30cb14cc7406de999482c5d",
+      "bytes": 73962
+    },
+    "best_checkpoint": null
+  },
+  "test_pixels_read": false,
+  "official_model_optimizer_steps": 0,
+  "temporary_directory_cleaned_after_context": true
+}

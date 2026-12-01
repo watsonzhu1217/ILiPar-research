@@ -1,0 +1,19 @@
+{
+  "status": "PREFLIGHT_ONLY",
+  "training_authorized": false,
+  "formal_training_executed": false,
+  "official_optimizer_updates_allowed": false,
+  "test_pixel_access": false,
+  "dataset_run_id": "ilipar-bc-v1-full-20261127-223453",
+  "protocol_version": "ILiPar-B-C-v1.0",
+  "protocol_sha256": "c9db29cc33dec430932b7932c597a73f1ca940420511c5c1f54d4d9859c968c6",
+  "manifest_sha256": "2bbbe75dc762093cc3810dd0455f30adb98fd9ccedc01317270d11a7ee3a842d",
+  "class_order": ["normal", "dos", "fuzzy", "gear", "rpm"],
+  "input_shape": [3, 9, 9],
+  "candidate_batch_sizes": [8, 16, 32],
+  "candidate_workers": [0, 2, 4],
+  "seed": 20261128,
+  "model_name": null,
+  "git_commit": null,
+  "training_parameters": null
+}

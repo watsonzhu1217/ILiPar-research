@@ -1,0 +1,311 @@
+{
+  "protocol_version": "ILiPar-B-C-v1.0",
+  "git_baseline_commit": "189357623335e5dd786f7f1e0efbef7c25e8121d",
+  "inputs_from": "09_protocol_feasibility/protocol_counts.json and 10_protocol_freeze_preflight/freeze_candidate_results.json",
+  "window_anchor": "raw physical row 1; consecutive nonoverlapping 27 rows; no re-anchoring after rejection",
+  "window_rows": 27,
+  "shape": [
+    9,
+    9,
+    3
+  ],
+  "shared_tail": {
+    "canonical_raw_stream_group": "shared-tail-08",
+    "relative_row_base": 1,
+    "rows_per_source": 891068,
+    "raw_start_physical_line_inclusive": {
+      "dos": 2774704,
+      "fuzzy": 2947793,
+      "gear": 3552075,
+      "rpm": 3730635
+    },
+    "identity_rule": "one canonical group and same relative raw row across four files; B excludes every source copy"
+  },
+  "split": {
+    "initial_fraction_cuts": [
+      0.6,
+      0.8
+    ],
+    "snap_rule": "if both adjacent windows contain T, move to nearest edge of maximal contiguous T run; tie earlier",
+    "minimum_windows_each_side": 100,
+    "minimum_seconds_each_side": 7.0,
+    "shared_tail_B": "exclude_entire_group",
+    "normal_pseudoheader_window": "reject_window_1"
+  },
+  "label": {
+    "attack_source_explicit_values": [
+      "R",
+      "T"
+    ],
+    "window_attack_if_any_T": true,
+    "normal_source_label": "source_assigned_R",
+    "invalid_record": "reject_whole_original_window"
+  },
+  "encoding": {
+    "feature_order": [
+      "CAN_ID",
+      "Data[0]",
+      "Data[1]",
+      "Data[2]",
+      "Data[3]",
+      "Data[4]",
+      "Data[5]",
+      "Data[6]",
+      "Data[7]"
+    ],
+    "can_id_min": 0,
+    "can_id_max": 2047,
+    "data_byte_min": 0,
+    "data_byte_max": 255,
+    "can_id_normalization": "id/2047",
+    "valid_byte_normalization": "byte/255",
+    "invalid_DLC_slots": "zero_pixel_and_manifest_mask",
+    "pixel_quantization": "floor(255*x), uint8; no clipping of invalid input",
+    "array_order": "27x9 row-major reshape 9x9x3 RGB",
+    "exclude_from_pixels": [
+      "Label",
+      "timestamp",
+      "source",
+      "DLC",
+      "mask"
+    ]
+  },
+  "quantile_transformer": "not fitted; future preregistered train-only sensitivity comparison",
+  "pilot_sampling": {
+    "attack_windows_per_split_class": 12,
+    "normal_windows_per_split_source": 3,
+    "deterministic_rule": "equally spaced by global window rank; normal/train includes source-normal window 2 for legal short-DLC case",
+    "max_per_split_class": 100,
+    "seed": 42
+  },
+  "sources": {
+    "normal": {
+      "raw_csv": "LiPar-main/OriginalDataset/normal.csv",
+      "raw_sha256": "efde17721247cdc02884691cbc4c42fe68c9f350cb298f90488dd1d1d0158bf0",
+      "raw_rows": 988872,
+      "eligible_complete_windows": 36624,
+      "initial_cut_windows": [
+        21974,
+        29299
+      ],
+      "snapped_cut_windows": [
+        21974,
+        29299
+      ],
+      "boundary_midpoint_timestamps": [
+        1479121738.6971736,
+        1479121839.9858446
+      ],
+      "expected_counts": {
+        "train": {
+          "normal": 21466
+        },
+        "val": {
+          "normal": 6311
+        },
+        "test": {
+          "normal": 6818
+        },
+        "embargo": {
+          "normal": 2028
+        },
+        "quality_reject": {
+          "normal": 1
+        }
+      }
+    },
+    "dos": {
+      "raw_csv": "LiPar-main/OriginalDataset/DoS_Attack_dataset.csv",
+      "raw_sha256": "09bf3136647b1d846d13c374f26208f06ffeba18369093fc57c8076fc56b795e",
+      "raw_rows": 3665771,
+      "eligible_complete_windows": 102766,
+      "initial_cut_windows": [
+        61659,
+        82212
+      ],
+      "snapped_cut_windows": [
+        61677,
+        82212
+      ],
+      "boundary_midpoint_timestamps": [
+        1478199785.6757216,
+        1478200263.472633
+      ],
+      "expected_counts": {
+        "train": {
+          "normal": 36104,
+          "dos": 25303
+        },
+        "val": {
+          "dos": 7575,
+          "normal": 12371
+        },
+        "test": {
+          "normal": 13388,
+          "dos": 6870
+        },
+        "embargo": {
+          "normal": 696,
+          "dos": 459
+        },
+        "quality_reject": {}
+      }
+    },
+    "fuzzy": {
+      "raw_csv": "LiPar-main/OriginalDataset/Fuzzy_Attack_dataset.csv",
+      "raw_sha256": "a0e78dff6365a1ad3d314973f1ac5879b57f9b80c40eb07b1e3bbe4aeddaecfe",
+      "raw_rows": 3838860,
+      "eligible_complete_windows": 109177,
+      "initial_cut_windows": [
+        65506,
+        87341
+      ],
+      "snapped_cut_windows": [
+        65506,
+        87412
+      ],
+      "boundary_midpoint_timestamps": [
+        1478197022.7038546,
+        1478197626.996389
+      ],
+      "expected_counts": {
+        "train": {
+          "normal": 32752,
+          "fuzzy": 32550
+        },
+        "val": {
+          "fuzzy": 6929,
+          "normal": 14413
+        },
+        "test": {
+          "fuzzy": 7849,
+          "normal": 13624
+        },
+        "embargo": {
+          "normal": 619,
+          "fuzzy": 441
+        },
+        "quality_reject": {}
+      }
+    },
+    "gear": {
+      "raw_csv": "LiPar-main/OriginalDataset/Spoofing_the_drive_gear_dataset.csv",
+      "raw_sha256": "b4eba43605fff337117ff30e13c33f63b56eec3b00927c8bccb31192df3bee23",
+      "raw_rows": 4443142,
+      "eligible_complete_windows": 131558,
+      "initial_cut_windows": [
+        78934,
+        105246
+      ],
+      "snapped_cut_windows": [
+        78973,
+        105331
+      ],
+      "boundary_midpoint_timestamps": [
+        1478194370.3346596,
+        1478194757.441408
+      ],
+      "expected_counts": {
+        "train": {
+          "normal": 36656,
+          "gear": 41765
+        },
+        "val": {
+          "normal": 11672,
+          "gear": 13658
+        },
+        "test": {
+          "normal": 12255,
+          "gear": 13465
+        },
+        "embargo": {
+          "gear": 1202,
+          "normal": 885
+        },
+        "quality_reject": {}
+      }
+    },
+    "rpm": {
+      "raw_csv": "LiPar-main/OriginalDataset/Spoofing_the_RPM_gauge_dataset.csv",
+      "raw_sha256": "6718c6cb0a5fe6bdf0e966a680f1d6d7d79c063d603254d6118c16aaeb74974d",
+      "raw_rows": 4621702,
+      "eligible_complete_windows": 138171,
+      "initial_cut_windows": [
+        82902,
+        110536
+      ],
+      "snapped_cut_windows": [
+        82903,
+        110493
+      ],
+      "boundary_midpoint_timestamps": [
+        1478192231.5044703,
+        1478192604.2291055
+      ],
+      "expected_counts": {
+        "train": {
+          "normal": 37323,
+          "rpm": 45076
+        },
+        "val": {
+          "normal": 11343,
+          "rpm": 15194
+        },
+        "test": {
+          "rpm": 15117,
+          "normal": 11988
+        },
+        "embargo": {
+          "rpm": 1250,
+          "normal": 880
+        },
+        "quality_reject": {}
+      }
+    }
+  },
+  "expected_total_counts": {
+    "train": {
+      "normal": 164301,
+      "dos": 25303,
+      "fuzzy": 32550,
+      "gear": 41765,
+      "rpm": 45076
+    },
+    "val": {
+      "normal": 56110,
+      "dos": 7575,
+      "fuzzy": 6929,
+      "gear": 13658,
+      "rpm": 15194
+    },
+    "test": {
+      "normal": 58073,
+      "dos": 6870,
+      "fuzzy": 7849,
+      "gear": 13465,
+      "rpm": 15117
+    },
+    "embargo": {
+      "normal": 5108,
+      "dos": 459,
+      "fuzzy": 441,
+      "gear": 1202,
+      "rpm": 1250
+    },
+    "quality_reject": {
+      "normal": 1
+    }
+  },
+  "acceptance": {
+    "strict_input_sha256": true,
+    "all_count_conservation": true,
+    "no_embargo_or_tail_PNG": true,
+    "pixel_roundtrip_exact": true,
+    "no_training_or_full_build": true
+  },
+  "environment": {
+    "python": "3.11.9",
+    "pillow": "13.0.0",
+    "os": "Windows-10-10.0.26200-SP0"
+  }
+}

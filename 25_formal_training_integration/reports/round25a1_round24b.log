@@ -1,0 +1,14 @@
+{
+  "all_passed": true,
+  "base": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\stage-b-20261130-013829",
+  "checks": [
+    "continuous_cuda",
+    "cuda_checkpoint_and_resume",
+    "abrupt_kill_and_recovery",
+    "checkpoint_integrity",
+    "cross_process_lock",
+    "python_failure_and_explicit_retry",
+    "pause_and_resume",
+    "windows_background_lifetime"
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "parent_commit": "50778d4685d51e196b73d746d6d154d4dab00a88",
+  "commands": {
+    "unit_tests": ".\\.venv-ilipar-dw\\Scripts\\python.exe 13_full_build_final_gate/test_readiness.py",
+    "build": ".\\.venv-ilipar-dw\\Scripts\\python.exe 13_full_build_final_gate/stream_build.py --mode bounded --run-id finalgate_1500_20261126 --per-cell 100",
+    "verify": ".\\.venv-ilipar-dw\\Scripts\\python.exe 13_full_build_final_gate/independent_verify.py finalgate_1500_20261126",
+    "allocation": ".\\.venv-ilipar-dw\\Scripts\\python.exe 13_full_build_final_gate/measure_allocation.py 13_full_build_final_gate/outputs/finalgate_1500_20261126"
+  },
+  "environment": {
+    "python": "3.11.9",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "pillow": "13.0.0"
+  },
+  "protocol_config_sha256": "c9db29cc33dec430932b7932c597a73f1ca940420511c5c1f54d4d9859c968c6",
+  "input_sha256": {
+    "normal": "efde17721247cdc02884691cbc4c42fe68c9f350cb298f90488dd1d1d0158bf0",
+    "dos": "09bf3136647b1d846d13c374f26208f06ffeba18369093fc57c8076fc56b795e",
+    "fuzzy": "a0e78dff6365a1ad3d314973f1ac5879b57f9b80c40eb07b1e3bbe4aeddaecfe",
+    "gear": "b4eba43605fff337117ff30e13c33f63b56eec3b00927c8bccb31192df3bee23",
+    "rpm": "6718c6cb0a5fe6bdf0e966a680f1d6d7d79c063d603254d6118c16aaeb74974d"
+  },
+  "window_tsv_sha256": {
+    "normal": "8cec10efb30f06e3a8eb1147559e5d58fafea786a461395b7ea4307f847b66cb",
+    "dos": "b8c2e22eb9e2dc04cb8523195faf3cc8bff1dcd0059a7b5d25697d6b6c1f3a54",
+    "fuzzy": "a08638992742938daf3a25a7e591b113c350627669c14b00b6ac51b36afa6f49",
+    "gear": "31f546efe1889bcb0c8ff057d9d3807f940e0604cde493dab4660cc9ad36990f",
+    "rpm": "573347c7198b41af3d3b3b6eca1b1a1318b2dfab1938f051eb1f2f706b8cd51e"
+  },
+  "run_id": "finalgate_1500_20261126",
+  "status": "BOUNDED_COMPLETE",
+  "run_meta_sha256": "a82afefb675c86a46243c4bc3787613dd31d2e7c90719aacab4a8e9693aa0e65",
+  "manifest_sha256": "13d3bf54c4b2e8b5f785306135f07db5184bf7848f1c3a65a0c4d38665179e03",
+  "verification_sha256": "c700dfbc6fa6b4c9fa363f2ed3f276b6ec0e1fe8a16a937fc971992568328934",
+  "completion_marker_sha256": "618bc6ccb53effe15c4d6d9ca2337784d19165a170674288d4527669225cd6ec",
+  "verified": {
+    "verified_images": 1500,
+    "counts": {
+      "test/dos": 100,
+      "test/fuzzy": 100,
+      "test/gear": 100,
+      "test/normal": 100,
+      "test/rpm": 100,
+      "train/dos": 100,
+      "train/fuzzy": 100,
+      "train/gear": 100,
+      "train/normal": 100,
+      "train/rpm": 100,
+      "val/dos": 100,
+      "val/fuzzy": 100,
+      "val/gear": 100,
+      "val/normal": 100,
+      "val/rpm": 100
+    },
+    "short_DLC_images": 369,
+    "expected_cell_counts": {
+      "train/normal": 100,
+      "train/dos": 100,
+      "train/fuzzy": 100,
+      "train/gear": 100,
+      "train/rpm": 100,
+      "val/normal": 100,
+      "val/dos": 100,
+      "val/fuzzy": 100,
+      "val/gear": 100,
+      "val/rpm": 100,
+      "test/normal": 100,
+      "test/dos": 100,
+      "test/fuzzy": 100,
+      "test/gear": 100,
+      "test/rpm": 100
+    },
+    "metadata_verified_for_all_images": true,
+    "manifest_sha256": "13d3bf54c4b2e8b5f785306135f07db5184bf7848f1c3a65a0c4d38665179e03",
+    "all_pixels_labels_splits_exact": true,
+    "complete_target_met": true
+  },
+  "builder_metrics": {
+    "status": "verified",
+    "mode": "bounded",
+    "images": 1500,
+    "png_bytes": 372315,
+    "manifest_bytes": 2623903,
+    "encode_and_png_hash_seconds": 7.092021399177611,
+    "mean_image_encode_and_hash_seconds": 0.004728014266118407,
+    "independent_verify_seconds": 4.7748527999501675,
+    "elapsed_seconds": 17.64130669995211,
+    "peak_working_set_bytes": 30216192
+  },
+  "allocation": {
+    "run_path": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\13_full_build_final_gate\\outputs\\finalgate_1500_20261126",
+    "file_system": "NTFS",
+    "allocation_unit_bytes": 4096,
+    "file_counts": {
+      "other": 3,
+      "manifest": 1,
+      "PNG": 1500
+    },
+    "logical_bytes": {
+      "other": 5434,
+      "manifest": 2623903,
+      "PNG": 372315
+    },
+    "allocated_bytes": {
+      "other": 8424,
+      "manifest": 2625536,
+      "PNG": 377608
+    },
+    "png_logical_size_min_max": [
+      123,
+      320
+    ],
+    "png_allocated_size_min_max": [
+      128,
+      320
+    ],
+    "png_logical_size_mean": 248.21,
+    "png_allocated_size_mean": 251.73866666666666,
+    "note": "FileStandardInfo AllocationSize counts data allocation. Small resident files may be below one cluster; directory and MFT metadata are additional."
+  },
+  "source_counts": {
+    "normal": 60,
+    "dos": 360,
+    "fuzzy": 360,
+    "gear": 360,
+    "rpm": 360
+  },
+  "short_DLC_images_by_source": {
+    "normal": 60,
+    "dos": 51,
+    "fuzzy": 124,
+    "gear": 68,
+    "rpm": 66
+  },
+  "DLC_record_counts": {
+    "2": 265,
+    "5": 161,
+    "8": 40074
+  },
+  "byte_mask_counts": {
+    "valid_slots": 321927,
+    "invalid_slots": 2073,
+    "valid_zero_bytes": 146199,
+    "invalid_zero_bytes": 2073
+  },
+  "unit_tests": {
+    "tests_run": 16,
+    "failures": 0,
+    "errors": 0,
+    "synthetic_interruption_passed": true,
+    "no_full_build_executed": true
+  }
+}

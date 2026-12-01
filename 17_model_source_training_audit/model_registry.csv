@@ -1,0 +1,12 @@
+paper_name,source,python_class,type,status,parameters,trainable,output_classes
+DWPar,LiPar-main/DWParNet/par_DWconv2.py,ParDW,space,historical,2427813,2427813,5
+STPar,LiPar-main/STParNet/par_DW_LSTM4.py,ParDWLSTM,spatiotemporal,historical,374410,374410,5
+IDWPar_100,LiPar-main/new/DW_new/DWpar_new.py,ParDW_100,space,improved,2430117,2430117,5
+IDWPar_075,LiPar-main/new/DW_new/DWpar_new.py,ParDW_075,space,improved,1370045,1370045,5
+IDWPar_050,LiPar-main/new/DW_new/DWpar_new.py,ParDW_050,space,improved,611669,611669,5
+ISTPar_100,LiPar-main/new/ST_new/STpar_new.py,ParST_100,spatiotemporal,improved,373226,373226,5
+ISTPar_075,LiPar-main/new/ST_new/STpar_new.py,ParST_075,spatiotemporal,improved,272514,272514,5
+ISTPar_050,LiPar-main/new/ST_new/STpar_new.py,ParST_050,spatiotemporal,improved,178586,178586,5
+CANet,LiPar-main/BaselineModels/CANet/CANet.py,CANet,baseline,historical,6125,6125,5
+EfficientNetB0,LiPar-main/BaselineModels/EfficientNet/EfficientNet.py,efficientnet_b0,baseline,historical,4013953,4013953,5
+MobileNetV3Small,LiPar-main/BaselineModels/MobileNetV3/model_v3.py,mobilenet_v3_small,baseline,historical,1522981,1522981,5

@@ -1,0 +1,12 @@
+# Round 20 scope and staged execution
+
+Baseline: `audit/19-training-chain-validation` at `8f6f360dd685a1f03aac6a151b769aa92e9d454f`, parent `2b98a2685533c91fde4f8ed2fa436b0656134943`. The new local branch is `audit/20-training-protocol-hardening`. At the start, local HEAD and `origin/audit/19-training-chain-validation` agreed; the authenticated GitHub comparison independently showed the same remote SHA, `main` remained at `15a35b9944cc11ed698324566dcc13b9481a8dac`, and the worktree was clean. `git fetch origin --prune` and then `git ls-remote` were attempted but the local Git HTTPS connection reset; this is a network observation, not evidence of remote divergence. Before either push, remote state must be checked again. No branch reset or history rewrite is permitted.
+
+Only `20_training_protocol_hardening/` may contain new source, tests, configs and reports. Earlier source trees, frozen configuration, 509,835 official PNGs, CSV/TSV, full manifest and historical weights remain untouched. The proposal configuration always has `status=PROPOSAL_ONLY` and `training_authorized=false`. All runtime outputs belong in Git-ignored `20_training_protocol_hardening/outputs/`; the static reports and small JSON summaries may be tracked.
+
+## Evidence stages
+
+1. **Source stage:** direct Round 18/19 gap audit, research protocol proposal, independent guarded engine and CPU/synthetic unit tests. Static source SHA checks and Python syntax checks are performed before a source commit. The source commit must be pushed and its full SHA independently checked before the next stage.
+2. **Runtime stage:** only after the source-stage remote SHA is verified and the worktree is clean, run isolated in-memory tiny-model epoch/resume integration and the bounded eleven-model **synthetic-input** CUDA deterministic probe. The official models receive no `optimizer.step()` in this round. Train/Val PNG loading, if exercised, is bounded; Test pixels remain unread. Preserve native child return code, stdout/stderr, environment and per-model failures. Archive small results and final reports in a direct child commit, then push and verify it.
+
+No official complete epoch, formal checkpoint, model selection on Test, dataset modification, new dependency installation, or training authorization is included. A successful synthetic engine test is not a scientific model result. If a strict CUDA operation fails, retain that failure and do not fall back to warning-only determinism.

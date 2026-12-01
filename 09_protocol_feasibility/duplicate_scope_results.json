@@ -1,0 +1,125 @@
+{
+  "git_head": "a59c92293898a063b5b6e81beb5164ca2c24ec87",
+  "command": "& '.\\.venv-ilipar-dw\\Scripts\\python.exe' -B '.\\09_protocol_feasibility\\duplicate_scope_probe.py'",
+  "scope": "Two 4096-row regions per source at file byte fractions 0 and 0.2, confirmed before shared-tail byte boundary; rolling 128-row exact byte blocks, all offsets within regions. No whole-prefix negative proof.",
+  "regions": [
+    {
+      "region": "dos@0.0",
+      "raw_csv": "LiPar-main/OriginalDataset/DoS_Attack_dataset.csv",
+      "raw_full_sha256": "09bf3136647b1d846d13c374f26208f06ffeba18369093fc57c8076fc56b795e",
+      "first_byte_offset": 0,
+      "end_byte_offset_exclusive": 212578,
+      "pre_gap_end_byte_offset_exclusive": 143896332,
+      "sampled_rows": 4096,
+      "unique_128_row_hashes": 3969
+    },
+    {
+      "region": "dos@0.2",
+      "raw_csv": "LiPar-main/OriginalDataset/DoS_Attack_dataset.csv",
+      "raw_full_sha256": "09bf3136647b1d846d13c374f26208f06ffeba18369093fc57c8076fc56b795e",
+      "first_byte_offset": 38011760,
+      "end_byte_offset_exclusive": 38224536,
+      "pre_gap_end_byte_offset_exclusive": 143896332,
+      "sampled_rows": 4096,
+      "unique_128_row_hashes": 3969
+    },
+    {
+      "region": "fuzzy@0.0",
+      "raw_csv": "LiPar-main/OriginalDataset/Fuzzy_Attack_dataset.csv",
+      "raw_full_sha256": "a0e78dff6365a1ad3d314973f1ac5879b57f9b80c40eb07b1e3bbe4aeddaecfe",
+      "first_byte_offset": 0,
+      "end_byte_offset_exclusive": 210706,
+      "pre_gap_end_byte_offset_exclusive": 152358391,
+      "sampled_rows": 4096,
+      "unique_128_row_hashes": 3969
+    },
+    {
+      "region": "fuzzy@0.2",
+      "raw_csv": "LiPar-main/OriginalDataset/Fuzzy_Attack_dataset.csv",
+      "raw_full_sha256": "a0e78dff6365a1ad3d314973f1ac5879b57f9b80c40eb07b1e3bbe4aeddaecfe",
+      "first_byte_offset": 39704203,
+      "end_byte_offset_exclusive": 39915746,
+      "pre_gap_end_byte_offset_exclusive": 152358391,
+      "sampled_rows": 4096,
+      "unique_128_row_hashes": 3969
+    },
+    {
+      "region": "gear@0.0",
+      "raw_csv": "LiPar-main/OriginalDataset/Spoofing_the_drive_gear_dataset.csv",
+      "raw_full_sha256": "b4eba43605fff337117ff30e13c33f63b56eec3b00927c8bccb31192df3bee23",
+      "first_byte_offset": 0,
+      "end_byte_offset_exclusive": 212362,
+      "pre_gap_end_byte_offset_exclusive": 184158038,
+      "sampled_rows": 4096,
+      "unique_128_row_hashes": 3969
+    },
+    {
+      "region": "gear@0.2",
+      "raw_csv": "LiPar-main/OriginalDataset/Spoofing_the_drive_gear_dataset.csv",
+      "raw_full_sha256": "b4eba43605fff337117ff30e13c33f63b56eec3b00927c8bccb31192df3bee23",
+      "first_byte_offset": 46064100,
+      "end_byte_offset_exclusive": 46276732,
+      "pre_gap_end_byte_offset_exclusive": 184158038,
+      "sampled_rows": 4096,
+      "unique_128_row_hashes": 3969
+    },
+    {
+      "region": "rpm@0.0",
+      "raw_csv": "LiPar-main/OriginalDataset/Spoofing_the_RPM_gauge_dataset.csv",
+      "raw_full_sha256": "6718c6cb0a5fe6bdf0e966a680f1d6d7d79c063d603254d6118c16aaeb74974d",
+      "first_byte_offset": 0,
+      "end_byte_offset_exclusive": 212362,
+      "pre_gap_end_byte_offset_exclusive": 193419560,
+      "sampled_rows": 4096,
+      "unique_128_row_hashes": 3969
+    },
+    {
+      "region": "rpm@0.2",
+      "raw_csv": "LiPar-main/OriginalDataset/Spoofing_the_RPM_gauge_dataset.csv",
+      "raw_full_sha256": "6718c6cb0a5fe6bdf0e966a680f1d6d7d79c063d603254d6118c16aaeb74974d",
+      "first_byte_offset": 47916388,
+      "end_byte_offset_exclusive": 48128606,
+      "pre_gap_end_byte_offset_exclusive": 193419560,
+      "sampled_rows": 4096,
+      "unique_128_row_hashes": 3969
+    }
+  ],
+  "pairs": [
+    {
+      "left": "dos",
+      "right": "fuzzy",
+      "matched_exact_128_row_blocks": 0,
+      "first_matches": []
+    },
+    {
+      "left": "dos",
+      "right": "gear",
+      "matched_exact_128_row_blocks": 0,
+      "first_matches": []
+    },
+    {
+      "left": "dos",
+      "right": "rpm",
+      "matched_exact_128_row_blocks": 0,
+      "first_matches": []
+    },
+    {
+      "left": "fuzzy",
+      "right": "gear",
+      "matched_exact_128_row_blocks": 0,
+      "first_matches": []
+    },
+    {
+      "left": "fuzzy",
+      "right": "rpm",
+      "matched_exact_128_row_blocks": 0,
+      "first_matches": []
+    },
+    {
+      "left": "gear",
+      "right": "rpm",
+      "matched_exact_128_row_blocks": 0,
+      "first_matches": []
+    }
+  ]
+}

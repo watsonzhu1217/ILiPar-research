@@ -1,0 +1,13 @@
+{
+  "schema": "ILiPar-R24-engine-policy-v1",
+  "stage": "A_CPU_SYNTHETIC_ONLY",
+  "training_authorized": false,
+  "proposal_path": "20_training_protocol_hardening/configs/training_protocol_proposal.json",
+  "proposal_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+  "candidate_seeds": [20261128, 20261129, 20261130],
+  "checkpoint_format": "ILiPar-R24-1",
+  "retain_last": 2,
+  "heartbeat_seconds": 30,
+  "minimum_free_bytes": 6442450944,
+  "authorization_scope": "ROUND24_FORMAL_TRAINING"
+}

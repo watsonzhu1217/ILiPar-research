@@ -1,0 +1,925 @@
+{
+  "status": "PASS",
+  "source_commit": "9ba3ffb152b54e9bb6f31f66d70170befc60fb8b",
+  "seed": 20261128,
+  "device": "cuda:0",
+  "input_shape": [
+    2,
+    3,
+    9,
+    9
+  ],
+  "class_labels": [
+    0,
+    1
+  ],
+  "repeats_per_model": 2,
+  "official_png_pixels_read": false,
+  "optimizer_steps": 0,
+  "started_utc": "2026-11-28T10:19:50.097337+00:00",
+  "models": [
+    {
+      "model_name": "DWPar",
+      "status": "PASS",
+      "same_environment_exact_repeat": true,
+      "attempts": [
+        {
+          "model_name": "DWPar",
+          "source": "LiPar-main/DWParNet/par_DWconv2.py",
+          "model_source_sha256": "4bd33d83f1a79bf614effc067453db9b2f6fce532994819340a9e2ac1bf04582",
+          "temporal_order_mode": null,
+          "parameters": 2427813,
+          "input_shape": [
+            2,
+            3,
+            9,
+            9
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "logits_shape": [
+            2,
+            5
+          ],
+          "logits_finite": true,
+          "loss": 1.4928712844848633,
+          "loss_finite": true,
+          "gradient_finite": true,
+          "nonzero_gradient_tensors": 41,
+          "gradient_tensor_count": 41,
+          "synthetic_input_sha256": "bc4fbc24e5f43a6058be542774c7d80f5ad4875d6b5f361355bd0095529c11cc",
+          "logits_sha256": "87e5fd7aa92f44f5bc0b0cd8d290148e7a3cf8706d4073458082b4014b6ace74",
+          "gpu_peak_allocated_bytes": 103089152,
+          "cpu_peak_working_set_bytes": 1247412224,
+          "elapsed_seconds": 0.9694989998824894,
+          "optimizer_constructed": false,
+          "optimizer_step_calls": 0,
+          "official_png_pixels_read": false
+        },
+        {
+          "model_name": "DWPar",
+          "source": "LiPar-main/DWParNet/par_DWconv2.py",
+          "model_source_sha256": "4bd33d83f1a79bf614effc067453db9b2f6fce532994819340a9e2ac1bf04582",
+          "temporal_order_mode": null,
+          "parameters": 2427813,
+          "input_shape": [
+            2,
+            3,
+            9,
+            9
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "logits_shape": [
+            2,
+            5
+          ],
+          "logits_finite": true,
+          "loss": 1.4928712844848633,
+          "loss_finite": true,
+          "gradient_finite": true,
+          "nonzero_gradient_tensors": 41,
+          "gradient_tensor_count": 41,
+          "synthetic_input_sha256": "bc4fbc24e5f43a6058be542774c7d80f5ad4875d6b5f361355bd0095529c11cc",
+          "logits_sha256": "87e5fd7aa92f44f5bc0b0cd8d290148e7a3cf8706d4073458082b4014b6ace74",
+          "gpu_peak_allocated_bytes": 117654528,
+          "cpu_peak_working_set_bytes": 1257394176,
+          "elapsed_seconds": 0.13686760002747178,
+          "optimizer_constructed": false,
+          "optimizer_step_calls": 0,
+          "official_png_pixels_read": false
+        }
+      ],
+      "optimizer_step_calls": 0,
+      "reason": null
+    },
+    {
+      "model_name": "STPar",
+      "status": "PASS",
+      "same_environment_exact_repeat": true,
+      "attempts": [
+        {
+          "model_name": "STPar",
+          "source": "LiPar-main/STParNet/par_DW_LSTM4.py",
+          "model_source_sha256": "e25ff0c2d14478150699a193afb58b0fb37c2e18f8bc53da5e44e5cdc8e2476d",
+          "temporal_order_mode": "correct",
+          "parameters": 374410,
+          "input_shape": [
+            2,
+            3,
+            9,
+            9
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "logits_shape": [
+            2,
+            5
+          ],
+          "logits_finite": true,
+          "loss": 1.6401426792144775,
+          "loss_finite": true,
+          "gradient_finite": true,
+          "nonzero_gradient_tensors": 51,
+          "gradient_tensor_count": 51,
+          "synthetic_input_sha256": "bc4fbc24e5f43a6058be542774c7d80f5ad4875d6b5f361355bd0095529c11cc",
+          "logits_sha256": "9b12db50475e49424cfc293d3942c975556097c670c88af10b4e405ba88eac8f",
+          "gpu_peak_allocated_bytes": 87229952,
+          "cpu_peak_working_set_bytes": 1344159744,
+          "elapsed_seconds": 0.14079670002683997,
+          "optimizer_constructed": false,
+          "optimizer_step_calls": 0,
+          "official_png_pixels_read": false
+        },
+        {
+          "model_name": "STPar",
+          "source": "LiPar-main/STParNet/par_DW_LSTM4.py",
+          "model_source_sha256": "e25ff0c2d14478150699a193afb58b0fb37c2e18f8bc53da5e44e5cdc8e2476d",
+          "temporal_order_mode": "correct",
+          "parameters": 374410,
+          "input_shape": [
+            2,
+            3,
+            9,
+            9
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "logits_shape": [
+            2,
+            5
+          ],
+          "logits_finite": true,
+          "loss": 1.6401426792144775,
+          "loss_finite": true,
+          "gradient_finite": true,
+          "nonzero_gradient_tensors": 51,
+          "gradient_tensor_count": 51,
+          "synthetic_input_sha256": "bc4fbc24e5f43a6058be542774c7d80f5ad4875d6b5f361355bd0095529c11cc",
+          "logits_sha256": "9b12db50475e49424cfc293d3942c975556097c670c88af10b4e405ba88eac8f",
+          "gpu_peak_allocated_bytes": 87229952,
+          "cpu_peak_working_set_bytes": 1344167936,
+          "elapsed_seconds": 0.03043489996343851,
+          "optimizer_constructed": false,
+          "optimizer_step_calls": 0,
+          "official_png_pixels_read": false
+        }
+      ],
+      "optimizer_step_calls": 0,
+      "reason": null
+    },
+    {
+      "model_name": "IDWPar_100",
+      "status": "PASS",
+      "same_environment_exact_repeat": true,
+      "attempts": [
+        {
+          "model_name": "IDWPar_100",
+          "source": "LiPar-main/new/DW_new/DWpar_new.py",
+          "model_source_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+          "temporal_order_mode": null,
+          "parameters": 2430117,
+          "input_shape": [
+            2,
+            3,
+            9,
+            9
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "logits_shape": [
+            2,
+            5
+          ],
+          "logits_finite": true,
+          "loss": 1.6170488595962524,
+          "loss_finite": true,
+          "gradient_finite": true,
+          "nonzero_gradient_tensors": 59,
+          "gradient_tensor_count": 59,
+          "synthetic_input_sha256": "bc4fbc24e5f43a6058be542774c7d80f5ad4875d6b5f361355bd0095529c11cc",
+          "logits_sha256": "682ddf262e198a0cda1387405597580a2dd611ad8d322a8eaf75c6ecd5480518",
+          "gpu_peak_allocated_bytes": 117725696,
+          "cpu_peak_working_set_bytes": 1348452352,
+          "elapsed_seconds": 0.05122789996676147,
+          "optimizer_constructed": false,
+          "optimizer_step_calls": 0,
+          "official_png_pixels_read": false
+        },
+        {
+          "model_name": "IDWPar_100",
+          "source": "LiPar-main/new/DW_new/DWpar_new.py",
+          "model_source_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+          "temporal_order_mode": null,
+          "parameters": 2430117,
+          "input_shape": [
+            2,
+            3,
+            9,
+            9
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "logits_shape": [
+            2,
+            5
+          ],
+          "logits_finite": true,
+          "loss": 1.6170488595962524,
+          "loss_finite": true,
+          "gradient_finite": true,
+          "nonzero_gradient_tensors": 59,
+          "gradient_tensor_count": 59,
+          "synthetic_input_sha256": "bc4fbc24e5f43a6058be542774c7d80f5ad4875d6b5f361355bd0095529c11cc",
+          "logits_sha256": "682ddf262e198a0cda1387405597580a2dd611ad8d322a8eaf75c6ecd5480518",
+          "gpu_peak_allocated_bytes": 117725696,
+          "cpu_peak_working_set_bytes": 1352585216,
+          "elapsed_seconds": 0.04570810007862747,
+          "optimizer_constructed": false,
+          "optimizer_step_calls": 0,
+          "official_png_pixels_read": false
+        }
+      ],
+      "optimizer_step_calls": 0,
+      "reason": null
+    },
+    {
+      "model_name": "IDWPar_075",
+      "status": "PASS",
+      "same_environment_exact_repeat": true,
+      "attempts": [
+        {
+          "model_name": "IDWPar_075",
+          "source": "LiPar-main/new/DW_new/DWpar_new.py",
+          "model_source_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+          "temporal_order_mode": null,
+          "parameters": 1370045,
+          "input_shape": [
+            2,
+            3,
+            9,
+            9
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "logits_shape": [
+            2,
+            5
+          ],
+          "logits_finite": true,
+          "loss": 1.8574779033660889,
+          "loss_finite": true,
+          "gradient_finite": true,
+          "nonzero_gradient_tensors": 59,
+          "gradient_tensor_count": 59,
+          "synthetic_input_sha256": "bc4fbc24e5f43a6058be542774c7d80f5ad4875d6b5f361355bd0095529c11cc",
+          "logits_sha256": "f43e805af8a63474292c23b79ac4209ce802dc506232243f381e9dadd235208d",
+          "gpu_peak_allocated_bytes": 96279040,
+          "cpu_peak_working_set_bytes": 1353469952,
+          "elapsed_seconds": 0.046862600138410926,
+          "optimizer_constructed": false,
+          "optimizer_step_calls": 0,
+          "official_png_pixels_read": false
+        },
+        {
+          "model_name": "IDWPar_075",
+          "source": "LiPar-main/new/DW_new/DWpar_new.py",
+          "model_source_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+          "temporal_order_mode": null,
+          "parameters": 1370045,
+          "input_shape": [
+            2,
+            3,
+            9,
+            9
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "logits_shape": [
+            2,
+            5
+          ],
+          "logits_finite": true,
+          "loss": 1.8574779033660889,
+          "loss_finite": true,
+          "gradient_finite": true,
+          "nonzero_gradient_tensors": 59,
+          "gradient_tensor_count": 59,
+          "synthetic_input_sha256": "bc4fbc24e5f43a6058be542774c7d80f5ad4875d6b5f361355bd0095529c11cc",
+          "logits_sha256": "f43e805af8a63474292c23b79ac4209ce802dc506232243f381e9dadd235208d",
+          "gpu_peak_allocated_bytes": 96279040,
+          "cpu_peak_working_set_bytes": 1353547776,
+          "elapsed_seconds": 0.03741380013525486,
+          "optimizer_constructed": false,
+          "optimizer_step_calls": 0,
+          "official_png_pixels_read": false
+        }
+      ],
+      "optimizer_step_calls": 0,
+      "reason": null
+    },
+    {
+      "model_name": "IDWPar_050",
+      "status": "PASS",
+      "same_environment_exact_repeat": true,
+      "attempts": [
+        {
+          "model_name": "IDWPar_050",
+          "source": "LiPar-main/new/DW_new/DWpar_new.py",
+          "model_source_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+          "temporal_order_mode": null,
+          "parameters": 611669,
+          "input_shape": [
+            2,
+            3,
+            9,
+            9
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "logits_shape": [
+            2,
+            5
+          ],
+          "logits_finite": true,
+          "loss": 1.4427857398986816,
+          "loss_finite": true,
+          "gradient_finite": true,
+          "nonzero_gradient_tensors": 59,
+          "gradient_tensor_count": 59,
+          "synthetic_input_sha256": "bc4fbc24e5f43a6058be542774c7d80f5ad4875d6b5f361355bd0095529c11cc",
+          "logits_sha256": "ff21f96e278417b20708568dec13aac034415e16e3c6d1682435969440e78882",
+          "gpu_peak_allocated_bytes": 80596992,
+          "cpu_peak_working_set_bytes": 1353973760,
+          "elapsed_seconds": 0.04505890002474189,
+          "optimizer_constructed": false,
+          "optimizer_step_calls": 0,
+          "official_png_pixels_read": false
+        },
+        {
+          "model_name": "IDWPar_050",
+          "source": "LiPar-main/new/DW_new/DWpar_new.py",
+          "model_source_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+          "temporal_order_mode": null,
+          "parameters": 611669,
+          "input_shape": [
+            2,
+            3,
+            9,
+            9
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "logits_shape": [
+            2,
+            5
+          ],
+          "logits_finite": true,
+          "loss": 1.4427857398986816,
+          "loss_finite": true,
+          "gradient_finite": true,
+          "nonzero_gradient_tensors": 59,
+          "gradient_tensor_count": 59,
+          "synthetic_input_sha256": "bc4fbc24e5f43a6058be542774c7d80f5ad4875d6b5f361355bd0095529c11cc",
+          "logits_sha256": "ff21f96e278417b20708568dec13aac034415e16e3c6d1682435969440e78882",
+          "gpu_peak_allocated_bytes": 80596992,
+          "cpu_peak_working_set_bytes": 1353973760,
+          "elapsed_seconds": 0.03297629998996854,
+          "optimizer_constructed": false,
+          "optimizer_step_calls": 0,
+          "official_png_pixels_read": false
+        }
+      ],
+      "optimizer_step_calls": 0,
+      "reason": null
+    },
+    {
+      "model_name": "ISTPar_100",
+      "status": "PASS",
+      "same_environment_exact_repeat": true,
+      "attempts": [
+        {
+          "model_name": "ISTPar_100",
+          "source": "LiPar-main/new/ST_new/STpar_new.py",
+          "model_source_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+          "temporal_order_mode": "correct",
+          "parameters": 373226,
+          "input_shape": [
+            2,
+            3,
+            9,
+            9
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "logits_shape": [
+            2,
+            5
+          ],
+          "logits_finite": true,
+          "loss": 1.5056244134902954,
+          "loss_finite": true,
+          "gradient_finite": true,
+          "nonzero_gradient_tensors": 69,
+          "gradient_tensor_count": 69,
+          "synthetic_input_sha256": "bc4fbc24e5f43a6058be542774c7d80f5ad4875d6b5f361355bd0095529c11cc",
+          "logits_sha256": "7d4fc856056c3f48bff23d8763eec0f9e733d9ecc1da5b64ba27e59747cee2b7",
+          "gpu_peak_allocated_bytes": 87224320,
+          "cpu_peak_working_set_bytes": 1353973760,
+          "elapsed_seconds": 0.04721209988929331,
+          "optimizer_constructed": false,
+          "optimizer_step_calls": 0,
+          "official_png_pixels_read": false
+        },
+        {
+          "model_name": "ISTPar_100",
+          "source": "LiPar-main/new/ST_new/STpar_new.py",
+          "model_source_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+          "temporal_order_mode": "correct",
+          "parameters": 373226,
+          "input_shape": [
+            2,
+            3,
+            9,
+            9
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "logits_shape": [
+            2,
+            5
+          ],
+          "logits_finite": true,
+          "loss": 1.5056244134902954,
+          "loss_finite": true,
+          "gradient_finite": true,
+          "nonzero_gradient_tensors": 69,
+          "gradient_tensor_count": 69,
+          "synthetic_input_sha256": "bc4fbc24e5f43a6058be542774c7d80f5ad4875d6b5f361355bd0095529c11cc",
+          "logits_sha256": "7d4fc856056c3f48bff23d8763eec0f9e733d9ecc1da5b64ba27e59747cee2b7",
+          "gpu_peak_allocated_bytes": 87224320,
+          "cpu_peak_working_set_bytes": 1353973760,
+          "elapsed_seconds": 0.03728349995799363,
+          "optimizer_constructed": false,
+          "optimizer_step_calls": 0,
+          "official_png_pixels_read": false
+        }
+      ],
+      "optimizer_step_calls": 0,
+      "reason": null
+    },
+    {
+      "model_name": "ISTPar_075",
+      "status": "PASS",
+      "same_environment_exact_repeat": true,
+      "attempts": [
+        {
+          "model_name": "ISTPar_075",
+          "source": "LiPar-main/new/ST_new/STpar_new.py",
+          "model_source_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+          "temporal_order_mode": "correct",
+          "parameters": 272514,
+          "input_shape": [
+            2,
+            3,
+            9,
+            9
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "logits_shape": [
+            2,
+            5
+          ],
+          "logits_finite": true,
+          "loss": 1.5033564567565918,
+          "loss_finite": true,
+          "gradient_finite": true,
+          "nonzero_gradient_tensors": 69,
+          "gradient_tensor_count": 69,
+          "synthetic_input_sha256": "bc4fbc24e5f43a6058be542774c7d80f5ad4875d6b5f361355bd0095529c11cc",
+          "logits_sha256": "49e1dad2826de294b66593bc358d241fd2bb8917fcd230bbf8186b3a2484e57f",
+          "gpu_peak_allocated_bytes": 86432768,
+          "cpu_peak_working_set_bytes": 1353973760,
+          "elapsed_seconds": 0.042827799916267395,
+          "optimizer_constructed": false,
+          "optimizer_step_calls": 0,
+          "official_png_pixels_read": false
+        },
+        {
+          "model_name": "ISTPar_075",
+          "source": "LiPar-main/new/ST_new/STpar_new.py",
+          "model_source_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+          "temporal_order_mode": "correct",
+          "parameters": 272514,
+          "input_shape": [
+            2,
+            3,
+            9,
+            9
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "logits_shape": [
+            2,
+            5
+          ],
+          "logits_finite": true,
+          "loss": 1.5033564567565918,
+          "loss_finite": true,
+          "gradient_finite": true,
+          "nonzero_gradient_tensors": 69,
+          "gradient_tensor_count": 69,
+          "synthetic_input_sha256": "bc4fbc24e5f43a6058be542774c7d80f5ad4875d6b5f361355bd0095529c11cc",
+          "logits_sha256": "49e1dad2826de294b66593bc358d241fd2bb8917fcd230bbf8186b3a2484e57f",
+          "gpu_peak_allocated_bytes": 86432768,
+          "cpu_peak_working_set_bytes": 1353973760,
+          "elapsed_seconds": 0.036898099817335606,
+          "optimizer_constructed": false,
+          "optimizer_step_calls": 0,
+          "official_png_pixels_read": false
+        }
+      ],
+      "optimizer_step_calls": 0,
+      "reason": null
+    },
+    {
+      "model_name": "ISTPar_050",
+      "status": "PASS",
+      "same_environment_exact_repeat": true,
+      "attempts": [
+        {
+          "model_name": "ISTPar_050",
+          "source": "LiPar-main/new/ST_new/STpar_new.py",
+          "model_source_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+          "temporal_order_mode": "correct",
+          "parameters": 178586,
+          "input_shape": [
+            2,
+            3,
+            9,
+            9
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "logits_shape": [
+            2,
+            5
+          ],
+          "logits_finite": true,
+          "loss": 1.4905498027801514,
+          "loss_finite": true,
+          "gradient_finite": true,
+          "nonzero_gradient_tensors": 69,
+          "gradient_tensor_count": 69,
+          "synthetic_input_sha256": "bc4fbc24e5f43a6058be542774c7d80f5ad4875d6b5f361355bd0095529c11cc",
+          "logits_sha256": "69dadf32f908e338a827becba678a5ed9aca3d859e25aaa2d1ab140ab10432d1",
+          "gpu_peak_allocated_bytes": 85669888,
+          "cpu_peak_working_set_bytes": 1353973760,
+          "elapsed_seconds": 0.036094099981710315,
+          "optimizer_constructed": false,
+          "optimizer_step_calls": 0,
+          "official_png_pixels_read": false
+        },
+        {
+          "model_name": "ISTPar_050",
+          "source": "LiPar-main/new/ST_new/STpar_new.py",
+          "model_source_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+          "temporal_order_mode": "correct",
+          "parameters": 178586,
+          "input_shape": [
+            2,
+            3,
+            9,
+            9
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "logits_shape": [
+            2,
+            5
+          ],
+          "logits_finite": true,
+          "loss": 1.4905498027801514,
+          "loss_finite": true,
+          "gradient_finite": true,
+          "nonzero_gradient_tensors": 69,
+          "gradient_tensor_count": 69,
+          "synthetic_input_sha256": "bc4fbc24e5f43a6058be542774c7d80f5ad4875d6b5f361355bd0095529c11cc",
+          "logits_sha256": "69dadf32f908e338a827becba678a5ed9aca3d859e25aaa2d1ab140ab10432d1",
+          "gpu_peak_allocated_bytes": 85669888,
+          "cpu_peak_working_set_bytes": 1353973760,
+          "elapsed_seconds": 0.037310600047931075,
+          "optimizer_constructed": false,
+          "optimizer_step_calls": 0,
+          "official_png_pixels_read": false
+        }
+      ],
+      "optimizer_step_calls": 0,
+      "reason": null
+    },
+    {
+      "model_name": "CANet",
+      "status": "PASS",
+      "same_environment_exact_repeat": true,
+      "attempts": [
+        {
+          "model_name": "CANet",
+          "source": "LiPar-main/BaselineModels/CANet/CANet.py",
+          "model_source_sha256": "defaa6c3e44cf5de1f4fdc27d45ffd4cdcdfdfe961ebf57b61d1f061d1108c1d",
+          "temporal_order_mode": "correct",
+          "parameters": 6125,
+          "input_shape": [
+            2,
+            3,
+            9,
+            9
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "logits_shape": [
+            2,
+            5
+          ],
+          "logits_finite": true,
+          "loss": 1.5818710327148438,
+          "loss_finite": true,
+          "gradient_finite": true,
+          "nonzero_gradient_tensors": 10,
+          "gradient_tensor_count": 10,
+          "synthetic_input_sha256": "bc4fbc24e5f43a6058be542774c7d80f5ad4875d6b5f361355bd0095529c11cc",
+          "logits_sha256": "3ee12aab8a344154c6b69273fe41c0933a7a36367d52d34f26c8597bf422237f",
+          "gpu_peak_allocated_bytes": 75783680,
+          "cpu_peak_working_set_bytes": 1353973760,
+          "elapsed_seconds": 0.016655399929732084,
+          "optimizer_constructed": false,
+          "optimizer_step_calls": 0,
+          "official_png_pixels_read": false
+        },
+        {
+          "model_name": "CANet",
+          "source": "LiPar-main/BaselineModels/CANet/CANet.py",
+          "model_source_sha256": "defaa6c3e44cf5de1f4fdc27d45ffd4cdcdfdfe961ebf57b61d1f061d1108c1d",
+          "temporal_order_mode": "correct",
+          "parameters": 6125,
+          "input_shape": [
+            2,
+            3,
+            9,
+            9
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "logits_shape": [
+            2,
+            5
+          ],
+          "logits_finite": true,
+          "loss": 1.5818710327148438,
+          "loss_finite": true,
+          "gradient_finite": true,
+          "nonzero_gradient_tensors": 10,
+          "gradient_tensor_count": 10,
+          "synthetic_input_sha256": "bc4fbc24e5f43a6058be542774c7d80f5ad4875d6b5f361355bd0095529c11cc",
+          "logits_sha256": "3ee12aab8a344154c6b69273fe41c0933a7a36367d52d34f26c8597bf422237f",
+          "gpu_peak_allocated_bytes": 75783680,
+          "cpu_peak_working_set_bytes": 1353973760,
+          "elapsed_seconds": 0.008012800011783838,
+          "optimizer_constructed": false,
+          "optimizer_step_calls": 0,
+          "official_png_pixels_read": false
+        }
+      ],
+      "optimizer_step_calls": 0,
+      "reason": null
+    },
+    {
+      "model_name": "EfficientNetB0",
+      "status": "PASS",
+      "same_environment_exact_repeat": true,
+      "attempts": [
+        {
+          "model_name": "EfficientNetB0",
+          "source": "LiPar-main/BaselineModels/EfficientNet/EfficientNet.py",
+          "model_source_sha256": "82ab00b845962b8fe7656c6c2f6d5ec5b6d3c623663218a6ac0d346789ad15e2",
+          "temporal_order_mode": null,
+          "parameters": 4013953,
+          "input_shape": [
+            2,
+            3,
+            9,
+            9
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "logits_shape": [
+            2,
+            5
+          ],
+          "logits_finite": true,
+          "loss": 1.558500051498413,
+          "loss_finite": true,
+          "gradient_finite": true,
+          "nonzero_gradient_tensors": 213,
+          "gradient_tensor_count": 213,
+          "synthetic_input_sha256": "bc4fbc24e5f43a6058be542774c7d80f5ad4875d6b5f361355bd0095529c11cc",
+          "logits_sha256": "4f2854f6cfd156d90cd35b3f0d61166fa4a3b155ea739bfec7944eb76a31fb1a",
+          "gpu_peak_allocated_bytes": 102898688,
+          "cpu_peak_working_set_bytes": 1470861312,
+          "elapsed_seconds": 0.30765199987217784,
+          "optimizer_constructed": false,
+          "optimizer_step_calls": 0,
+          "official_png_pixels_read": false
+        },
+        {
+          "model_name": "EfficientNetB0",
+          "source": "LiPar-main/BaselineModels/EfficientNet/EfficientNet.py",
+          "model_source_sha256": "82ab00b845962b8fe7656c6c2f6d5ec5b6d3c623663218a6ac0d346789ad15e2",
+          "temporal_order_mode": null,
+          "parameters": 4013953,
+          "input_shape": [
+            2,
+            3,
+            9,
+            9
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "logits_shape": [
+            2,
+            5
+          ],
+          "logits_finite": true,
+          "loss": 1.558500051498413,
+          "loss_finite": true,
+          "gradient_finite": true,
+          "nonzero_gradient_tensors": 213,
+          "gradient_tensor_count": 213,
+          "synthetic_input_sha256": "bc4fbc24e5f43a6058be542774c7d80f5ad4875d6b5f361355bd0095529c11cc",
+          "logits_sha256": "4f2854f6cfd156d90cd35b3f0d61166fa4a3b155ea739bfec7944eb76a31fb1a",
+          "gpu_peak_allocated_bytes": 102898688,
+          "cpu_peak_working_set_bytes": 1485402112,
+          "elapsed_seconds": 0.14865390001796186,
+          "optimizer_constructed": false,
+          "optimizer_step_calls": 0,
+          "official_png_pixels_read": false
+        }
+      ],
+      "optimizer_step_calls": 0,
+      "reason": null
+    },
+    {
+      "model_name": "MobileNetV3Small",
+      "status": "PASS",
+      "same_environment_exact_repeat": true,
+      "attempts": [
+        {
+          "model_name": "MobileNetV3Small",
+          "source": "LiPar-main/BaselineModels/MobileNetV3/model_v3.py",
+          "model_source_sha256": "41b786d5a5c62a0a9ea9cefca4e8e5bf6c5ffb33d00c3c67defdd65672e1819b",
+          "temporal_order_mode": null,
+          "parameters": 1522981,
+          "input_shape": [
+            2,
+            3,
+            9,
+            9
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "logits_shape": [
+            2,
+            5
+          ],
+          "logits_finite": true,
+          "loss": 1.6258549690246582,
+          "loss_finite": true,
+          "gradient_finite": true,
+          "nonzero_gradient_tensors": 142,
+          "gradient_tensor_count": 142,
+          "synthetic_input_sha256": "bc4fbc24e5f43a6058be542774c7d80f5ad4875d6b5f361355bd0095529c11cc",
+          "logits_sha256": "d70c2aea30f9f35230a4fa2be5eda2202bb1bcd0b5d9412abc24db62a7c55f9b",
+          "gpu_peak_allocated_bytes": 83563008,
+          "cpu_peak_working_set_bytes": 1524989952,
+          "elapsed_seconds": 0.19151340005919337,
+          "optimizer_constructed": false,
+          "optimizer_step_calls": 0,
+          "official_png_pixels_read": false
+        },
+        {
+          "model_name": "MobileNetV3Small",
+          "source": "LiPar-main/BaselineModels/MobileNetV3/model_v3.py",
+          "model_source_sha256": "41b786d5a5c62a0a9ea9cefca4e8e5bf6c5ffb33d00c3c67defdd65672e1819b",
+          "temporal_order_mode": null,
+          "parameters": 1522981,
+          "input_shape": [
+            2,
+            3,
+            9,
+            9
+          ],
+          "labels": [
+            0,
+            1
+          ],
+          "logits_shape": [
+            2,
+            5
+          ],
+          "logits_finite": true,
+          "loss": 1.6258549690246582,
+          "loss_finite": true,
+          "gradient_finite": true,
+          "nonzero_gradient_tensors": 142,
+          "gradient_tensor_count": 142,
+          "synthetic_input_sha256": "bc4fbc24e5f43a6058be542774c7d80f5ad4875d6b5f361355bd0095529c11cc",
+          "logits_sha256": "d70c2aea30f9f35230a4fa2be5eda2202bb1bcd0b5d9412abc24db62a7c55f9b",
+          "gpu_peak_allocated_bytes": 83563008,
+          "cpu_peak_working_set_bytes": 1528217600,
+          "elapsed_seconds": 0.08564960001967847,
+          "optimizer_constructed": false,
+          "optimizer_step_calls": 0,
+          "official_png_pixels_read": false
+        }
+      ],
+      "optimizer_step_calls": 0,
+      "reason": null
+    }
+  ],
+  "environment": {
+    "python": "3.11.9",
+    "torch": "2.7.1+cu128",
+    "torchvision": "0.22.1+cu128",
+    "numpy": "2.4.6",
+    "cuda_runtime": "12.8",
+    "cudnn_version": 90701,
+    "cuda_available": true,
+    "cuda_initialized": true,
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "gpu_total_bytes": 8546484224,
+    "driver_version": "573.22",
+    "os": "Windows-10-10.0.26200-SP0",
+    "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+    "PYTHONHASHSEED": "20261128",
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "deterministic_algorithms": true,
+    "deterministic_warn_only": false,
+    "matmul_allow_tf32": false,
+    "cudnn_allow_tf32": false,
+    "amp_enabled": false,
+    "precision": "fp32",
+    "seed": 20261128,
+    "dataloader_config": {
+      "num_workers": 0,
+      "pin_memory": false,
+      "data_source": "synthetic_cuda_tensors"
+    }
+  },
+  "gpu_free_before_bytes": 7283408896,
+  "gpu_total_bytes": 8546484224,
+  "finished_utc": "2026-11-28T10:19:52.901793+00:00",
+  "cpu_peak_working_set_bytes": 1528217600
+}

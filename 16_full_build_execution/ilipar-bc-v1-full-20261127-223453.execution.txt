@@ -1,0 +1,2 @@
+﻿run_id=ilipar-bc-v1-full-20261127-223453 start_local=2026-11-27 22:35:24 +08:00 python=C:\Users\23646\Desktop\各种改稿\ILiPar\.venv-ilipar-dw\Scripts\python.exe branch=data/15-full-build-integrity-gate HEAD=d8fdb92d03da80c8abf6599b81f264de43104dc9 command=.\.venv-ilipar-dw\Scripts\python.exe -B data/15_full_build_integrity_gate/stream_build.py --mode full --run-id ilipar-bc-v1-full-20261127-223453 --allow-full
+end_local=2026-11-27 23:21:33 +08:00 elapsed_seconds=2768.5412435 exit_code=0
