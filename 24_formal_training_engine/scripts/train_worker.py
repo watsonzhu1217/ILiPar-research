@@ -33,7 +33,7 @@ def main(argv=None):
         from engine.worker import record_failure, run_task  # Imports Torch only now.
         try:
             result = run_task(task, code, directory, authorization_path=args.authorization,
-                              confirmation=args.confirm_formal_training)
+                              confirmation=args.confirm_formal_training, attempt_id=args.attempt_id)
             print(f"{task['experiment_id']}: {result}", flush=True)
             return 0
         except Exception as error:

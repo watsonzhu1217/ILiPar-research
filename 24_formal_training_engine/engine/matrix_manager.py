@@ -184,10 +184,14 @@ def run_matrix(matrix_id, authorization_path, confirmation):
                     return "FAILED"
                 proposal_sha = read_json(ROUND / "configs/engine_policy.json")["proposal_sha256"]
                 if attempt and attempt["status"] == "FAILED":
-                    attempts.consume_retry(directory, task, code["commit"], proposal_sha)
+                    consumed = attempts.consume_retry(directory, task, code["commit"], proposal_sha)
                     run = directory / "runs" / task["experiment_id"]
                     if (run / "run_state.json").is_file():
-                        write_new_json(run / "retry_approval.json", {"failed_attempt": attempt["attempt_id"], "approved_utc": utc()})
+                        write_new_json(run / "retry_approval.json", {
+                            "failed_attempt": attempt["attempt_id"], "code_sha": code["commit"],
+                            "proposal_sha": proposal_sha, "consumed_approval": str(consumed.relative_to(directory)),
+                            "consumed_approval_sha256": sha(consumed),
+                            "approved_utc": utc()})
                 attempt = attempts.start(directory, matrix_id, task, code, proposal_sha)
                 env = os.environ.copy()
                 env["CUBLAS_WORKSPACE_CONFIG"] = ":4096:8"
@@ -290,5 +294,20 @@ def approve_failed_retry(directory, experiment_id):
                 # always carry identity and must use the attempt-bound approval.
                 return write_new_json(legacy_run / "retry_approval.json", {"synthetic_legacy_fixture": True})
         code = git_identity(require_clean=True)
+        latest = attempts.latest(directory, experiment_id)
+        if latest is None or latest["status"] != "FAILED":
+            raise RuntimeError("Only a FAILED attempt may be retried")
+        if (attempts.task_dir(directory, experiment_id) / "retry_approval.json").exists():
+            raise FileExistsError("Retry already approved")
+        stale = legacy_run / "retry_approval.json"
+        if stale.exists():
+            record = read_json(stale)
+            if (not isinstance(record.get("failed_attempt"), str)
+                    or not isinstance(record.get("consumed_approval"), str)
+                    or not isinstance(record.get("code_sha"), str)
+                    or not isinstance(record.get("proposal_sha"), str)):
+                raise ValueError("Unrecognized run-level retry approval; manual audit required")
+            archive = legacy_run / f"retry_approval_abandoned-{uuid.uuid4().hex}.json"
+            os.rename(stale, archive)  # Explicit operator approval archives, never silently reuses.
         return attempts.approve_retry(directory, task, code["commit"],
                                       read_json(ROUND / "configs/engine_policy.json")["proposal_sha256"])

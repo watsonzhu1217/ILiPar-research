@@ -1,0 +1,33 @@
+test_adam_scheduler_rng_and_early_stop_restore (test_stage_a.StageATests.test_adam_scheduler_rng_and_early_stop_restore) ... ok
+test_atomic_checkpoint_and_safe_sha_load (test_stage_a.StageATests.test_atomic_checkpoint_and_safe_sha_load) ... ok
+test_authorization_code_sha_mismatch_rejected (test_stage_a.StageATests.test_authorization_code_sha_mismatch_rejected) ... ok
+test_authorization_missing_or_confirmation_missing_rejected (test_stage_a.StageATests.test_authorization_missing_or_confirmation_missing_rejected) ... ok
+test_c2_c4_pairing_direct_initialization_for_three_seeds (test_stage_a.StageATests.test_c2_c4_pairing_direct_initialization_for_three_seeds) ... ok
+test_checkpoint_identity_and_config_rejection (test_stage_a.StageATests.test_checkpoint_identity_and_config_rejection) ... ok
+test_complete_task_recognized_for_skip (test_stage_a.StageATests.test_complete_task_recognized_for_skip) ... ok
+test_completion_marker_crash_window_reconciles (test_stage_a.StageATests.test_completion_marker_crash_window_reconciles) ... ok
+test_corrupt_last_rejects_completion (test_stage_a.StageATests.test_corrupt_last_rejects_completion) ... ok
+test_cross_process_safe_load_cpu_synthetic (test_stage_a.StageATests.test_cross_process_safe_load_cpu_synthetic) ... ok
+test_direct_worker_function_cannot_bypass_authorization (test_stage_a.StageATests.test_direct_worker_function_cannot_bypass_authorization) ... ok
+test_disk_budget_has_safety_margin (test_stage_a.StageATests.test_disk_budget_has_safety_margin) ... ok
+test_duplicate_process_lock_rejected (test_stage_a.StageATests.test_duplicate_process_lock_rejected) ... ok
+test_epoch_commit_file_without_state_is_uncommitted (test_stage_a.StageATests.test_epoch_commit_file_without_state_is_uncommitted) ... ok
+test_epoch_transaction_recovery_ignores_orphan_last (test_stage_a.StageATests.test_epoch_transaction_recovery_ignores_orphan_last) ... ok
+test_failed_requires_explicit_retry (test_stage_a.StageATests.test_failed_requires_explicit_retry) ... ok
+test_forged_authorization_sha_rejected (test_stage_a.StageATests.test_forged_authorization_sha_rejected) ... ok
+test_incomplete_removed_only_after_verified_complete (test_stage_a.StageATests.test_incomplete_removed_only_after_verified_complete) ... ok
+test_matrix_has_39_unique_serial_tasks (test_stage_a.StageATests.test_matrix_has_39_unique_serial_tasks) ... ok
+test_matrix_meta_config_change_rejected (test_stage_a.StageATests.test_matrix_meta_config_change_rejected) ... ok
+test_pause_request_and_status (test_stage_a.StageATests.test_pause_request_and_status) ... ok
+test_policy_mutation_rejected (test_stage_a.StageATests.test_policy_mutation_rejected) ... ok
+test_policy_remains_unauthorized (test_stage_a.StageATests.test_policy_remains_unauthorized) ... ok
+test_resume_request_requires_idle_locks_and_clears_pause (test_stage_a.StageATests.test_resume_request_requires_idle_locks_and_clears_pause) ... ok
+test_run_meta_mutation_rejects_resume (test_stage_a.StageATests.test_run_meta_mutation_rejects_resume) ... ok
+test_stale_running_becomes_interrupted (test_stage_a.StageATests.test_stale_running_becomes_interrupted) ... ok
+test_test_loader_rejected_before_data_access (test_stage_a.StageATests.test_test_loader_rejected_before_data_access) ... ok
+test_two_last_current_best_and_strict_improvement (test_stage_a.StageATests.test_two_last_current_best_and_strict_improvement) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 5.002s
+
+OK

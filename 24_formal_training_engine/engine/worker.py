@@ -157,7 +157,42 @@ def _best_payload(last):
                                    "model_state_dict", "completed_epoch", "best_epoch", "best_metric")} | {"kind": "best"}
 
 
-def run_task(task, code, matrix_dir, *, authorization_path=None, confirmation=False):
+def consume_run_retry_approval(run_dir, matrix_dir, task, code_sha, proposal_sha, attempt_id):
+    """Check the run-level handoff against the current attempt before consuming it."""
+    from .attempts import latest, task_dir
+    approval = Path(run_dir) / "retry_approval.json"
+    if not approval.is_file():
+        raise PermissionError("FAILED task requires explicit retry-failed approval")
+    current = latest(matrix_dir, task["experiment_id"])
+    record = read_json(approval)
+    if (not attempt_id or current is None or current.get("attempt_id") != attempt_id
+            or current.get("status") != "RUNNING"
+            or record.get("failed_attempt") != current.get("previous_attempt")
+            or record.get("code_sha") != code_sha
+            or record.get("proposal_sha") != proposal_sha):
+        raise PermissionError("Run-level retry approval identity mismatch")
+    reference = record.get("consumed_approval")
+    if not isinstance(reference, str) or not isinstance(record.get("consumed_approval_sha256"), str):
+        raise PermissionError("Consumed approval reference missing")
+    consumed = (Path(matrix_dir) / reference).resolve()
+    if consumed.parent != task_dir(matrix_dir, task["experiment_id"]).resolve():
+        raise PermissionError("Consumed approval path escaped attempt journal")
+    consumed_record = read_json(consumed)
+    if (consumed.name != f"retry_used-{consumed_record.get('approval_id')}.json"
+            or sha(consumed) != record["consumed_approval_sha256"]
+            or consumed_record.get("experiment_id") != task["experiment_id"]
+            or consumed_record.get("failed_attempt") != current["previous_attempt"]
+            or consumed_record.get("code_sha") != code_sha
+            or consumed_record.get("training_config_sha256") != proposal_sha):
+        raise PermissionError("Consumed retry approval does not match run handoff")
+    used = Path(run_dir) / f"retry_approval_used-{attempt_id}.json"
+    if used.exists():
+        raise FileExistsError("Run-level approval already consumed")
+    os.rename(approval, used)
+    return used
+
+
+def run_task(task, code, matrix_dir, *, authorization_path=None, confirmation=False, attempt_id=None):
     """Repeat the independent gate even for direct Python callers."""
     actual_code = git_identity(require_clean=True)
     if code != actual_code:
@@ -196,10 +231,8 @@ def run_task(task, code, matrix_dir, *, authorization_path=None, confirmation=Fa
                                                 expected_environment=environment)
         check_matrix(matrix_dir, environment)
         if state["status"] == "FAILED":
-            approval = run_dir / "retry_approval.json"
-            if not approval.is_file():
-                raise PermissionError("FAILED task requires explicit retry-failed approval")
-            os.replace(approval, run_dir / f"retry_approval_used-{int(time.time())}.json")
+            consume_run_retry_approval(run_dir, matrix_dir, task, code["commit"],
+                                       cfg["proposal_sha256"], attempt_id)
         if state["status"] not in ("RUNNING", "PAUSED", "INTERRUPTED", "FAILED", "PLANNED"):
             raise ValueError("Run state cannot be resumed")
         if last is not None:

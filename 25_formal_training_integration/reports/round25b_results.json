@@ -1,0 +1,4222 @@
+{
+  "scope": "SYNTHETIC_CUDA_REAL_PROCESSES_ONLY",
+  "base": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60",
+  "started_utc": "2026-12-01T11:15:47.119865+00:00",
+  "cases": {
+    "normal_full_epoch_commit": {
+      "manager": {
+        "command": [
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+          "--matrix-id",
+          "round25b-20261201-191547-ca2d60-normal",
+          "--batch-delay",
+          "0.02"
+        ],
+        "native_exit_code": 0,
+        "pid": 281812,
+        "stdout": "round25b-20261201-191547-ca2d60-normal/operator-720cae4b3f.stdout.log",
+        "stderr": "round25b-20261201-191547-ca2d60-normal/operator-720cae4b3f.stderr.log",
+        "stdout_tail": "{\"status\": \"COMPLETE\", \"matrix\": \"C:\\\\Users\\\\23646\\\\Desktop\\\\\\u5404\\u79cd\\u6539\\u7a3f\\\\ILiPar\\\\24_formal_training_engine\\\\outputs\\\\round25b-20261201-191547-ca2d60-normal\"}\n",
+        "stderr_tail": ""
+      },
+      "evidence": {
+        "run_status": "COMPLETE",
+        "completed_epoch": 3,
+        "last_sha256": "8788fed068d31813b71490db81779016c3157e65bb5e797334993ea5ce7811d6",
+        "head_commit_sha256": "56ef97a3e57b2efb86e7219bd88a54121bde5806d4133b3a55896f91ac5eb489",
+        "attempt": {
+          "attempt_id": "68c8e36eb0e04012969182fdef7b39dc",
+          "code_sha": "d1c7ddec0fc999d6b32880f446088e68085132e7",
+          "experiment_id": "DWPar-20261128",
+          "finished_utc": "2026-12-01T11:15:51.683140+00:00",
+          "launch_committed": true,
+          "matrix_id": "round25b-20261201-191547-ca2d60-normal",
+          "native_returncode": 0,
+          "pid": 288436,
+          "previous_attempt": null,
+          "proposal_sha": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+          "started_utc": "2026-12-01T11:15:47.248773+00:00",
+          "status": "COMPLETE",
+          "stderr": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-normal\\logs\\DWPar-20261128.stderr.log",
+          "stdout": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-normal\\logs\\DWPar-20261128.stdout.log",
+          "updated_utc": "2026-12-01T11:15:51.683140+00:00"
+        },
+        "worker_starts": 1,
+        "worker_activations": 1,
+        "worker_pids": [
+          298344
+        ],
+        "attempt_ids": [
+          "68c8e36eb0e04012969182fdef7b39dc"
+        ],
+        "epoch_rows": 3,
+        "epoch_metrics": [
+          {
+            "epoch": 1,
+            "model": "53a979edbfb5989a6d50cf544c7bf5dd8db6cb6ae3c1e295b3d3178f3cedb4e3",
+            "adam": "494b89328c371152b7369338a48201ee90f83ce10ba86259ef23f9981bbb8dd6",
+            "scheduler": "2defe3997b00eaca7b79f7cd4647ee20881285098c9039e0dfb52a3d44e60f96",
+            "rng": "e5d7e7bc23ae032542377399da3a690ba6f97085673c5c9ae31f2004ebc6d403",
+            "order": [
+              1,
+              5,
+              14,
+              11,
+              6,
+              17,
+              3,
+              18,
+              2,
+              10,
+              0,
+              15,
+              9,
+              4,
+              8,
+              12,
+              19,
+              16,
+              13,
+              7
+            ],
+            "f1": 0.06666666666666668,
+            "train_loss": 1.6706272125244142,
+            "val_loss": 1.5909150838851929,
+            "confusion_matrix": [
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ]
+            ],
+            "early_stopping": {
+              "bad_epochs": 0,
+              "best_epoch": 1,
+              "best_score": 0.06666666666666668,
+              "improved": true,
+              "stop": false
+            }
+          },
+          {
+            "epoch": 2,
+            "model": "4c709722426affa2258dffd4d21f129a9a65e50f9078f73c542abc7a7086168e",
+            "adam": "4a74794dc69eeb86c5acc57ad92e398cea9f1116b4997b0db851e9ff2c3eb893",
+            "scheduler": "90f5add3335cbed1011f9968506614fbf95e71c5e25fcf7af73b49540d75adac",
+            "rng": "4c081180e514e61c036d3194fd2b20d3e876f4394281fa3c75a772e20798a505",
+            "order": [
+              11,
+              17,
+              16,
+              9,
+              6,
+              3,
+              5,
+              1,
+              8,
+              14,
+              18,
+              7,
+              12,
+              2,
+              0,
+              15,
+              4,
+              10,
+              19,
+              13
+            ],
+            "f1": 0.04,
+            "train_loss": 1.7010169267654418,
+            "val_loss": 1.5153448581695557,
+            "confusion_matrix": [
+              [
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ]
+            ],
+            "early_stopping": {
+              "bad_epochs": 1,
+              "best_epoch": 1,
+              "best_score": 0.06666666666666668,
+              "improved": false,
+              "stop": false
+            }
+          },
+          {
+            "epoch": 3,
+            "model": "c1ed9b96559a9001f8c5eb61ed07b310e5d02fc786d763fc6b75028ac9c9aa5b",
+            "adam": "bdbd0d79fc97d820edb90ab41eb5a5857f81704c6f44a0114e7668b167c4b7d8",
+            "scheduler": "20f11f7201afefd5052a07154111a6ae57401573978d64379da9bd13a8a7ecc0",
+            "rng": "472f1da2e11f34f31d9e994899812cd126d9054dde56c60af32cf6adfbac2906",
+            "order": [
+              3,
+              1,
+              18,
+              9,
+              2,
+              12,
+              16,
+              11,
+              14,
+              7,
+              13,
+              15,
+              19,
+              10,
+              17,
+              5,
+              6,
+              4,
+              0,
+              8
+            ],
+            "f1": 0.19047619047619047,
+            "train_loss": 1.5751399278640748,
+            "val_loss": 1.4856365323066711,
+            "confusion_matrix": [
+              [
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ]
+            ],
+            "early_stopping": {
+              "bad_epochs": 0,
+              "best_epoch": 3,
+              "best_score": 0.19047619047619047,
+              "improved": true,
+              "stop": false
+            }
+          }
+        ]
+      },
+      "chain": {
+        "epoch": 3,
+        "last_loaded": true,
+        "last_sha256": "8788fed068d31813b71490db81779016c3157e65bb5e797334993ea5ce7811d6"
+      },
+      "control_status": {
+        "matrix_dir": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-normal",
+        "matrix_state": {
+          "completed_tasks": 39,
+          "status": "COMPLETE",
+          "updated_utc": "2026-12-01T11:15:51.692541+00:00"
+        },
+        "counts": {
+          "PLANNED": 38,
+          "RUNNING": 0,
+          "PAUSE_REQUESTED": 0,
+          "PAUSED": 0,
+          "INTERRUPTED": 0,
+          "FAILED": 0,
+          "COMPLETE": 1
+        },
+        "completed": 1,
+        "failed": 0,
+        "current_experiment": null,
+        "last_checkpoint": null,
+        "current_model": "Round24StageBTinyNet",
+        "current_seed": 20261128,
+        "current_epoch": 3,
+        "current_batch": 0,
+        "last_heartbeat_utc": "2026-12-01T11:15:50.878577+00:00",
+        "heartbeat": {
+          "batch": 0,
+          "epoch": 3,
+          "experiment_id": "DWPar-20261128",
+          "last_checkpoint_sha256": "8788fed068d31813b71490db81779016c3157e65bb5e797334993ea5ce7811d6",
+          "model": "Round24StageBTinyNet",
+          "phase": "committed",
+          "pid": 298344,
+          "seed": 20261128,
+          "updated_utc": "2026-12-01T11:15:50.878577+00:00"
+        },
+        "pause_requested": false,
+        "io_retry_stats": {
+          "read": 0,
+          "replace": 0,
+          "cleanup": 0
+        }
+      },
+      "pass": true
+    },
+    "manager_before_popen": {
+      "crash": {
+        "command": [
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+          "--matrix-id",
+          "round25b-20261201-191547-ca2d60-before_popen",
+          "--phase",
+          "before_popen"
+        ],
+        "native_exit_code": 71,
+        "pid": 300436,
+        "stdout": "round25b-20261201-191547-ca2d60-before_popen/operator-6479ca79f6.stdout.log",
+        "stderr": "round25b-20261201-191547-ca2d60-before_popen/operator-6479ca79f6.stderr.log",
+        "stdout_tail": "",
+        "stderr_tail": ""
+      },
+      "restart": {
+        "command": [
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+          "--matrix-id",
+          "round25b-20261201-191547-ca2d60-before_popen"
+        ],
+        "native_exit_code": 0,
+        "pid": 274816,
+        "stdout": "round25b-20261201-191547-ca2d60-before_popen/operator-f41c4b8dd4.stdout.log",
+        "stderr": "round25b-20261201-191547-ca2d60-before_popen/operator-f41c4b8dd4.stderr.log",
+        "stdout_tail": "{\"status\": \"FAILED\", \"matrix\": \"C:\\\\Users\\\\23646\\\\Desktop\\\\\\u5404\\u79cd\\u6539\\u7a3f\\\\ILiPar\\\\24_formal_training_engine\\\\outputs\\\\round25b-20261201-191547-ca2d60-before_popen\"}\n",
+        "stderr_tail": ""
+      },
+      "evidence": {
+        "run_status": null,
+        "completed_epoch": null,
+        "last_sha256": null,
+        "head_commit_sha256": null,
+        "attempt": {
+          "attempt_id": "90b41bc9897b4bd7b6682b585ef8507f",
+          "code_sha": "d1c7ddec0fc999d6b32880f446088e68085132e7",
+          "experiment_id": "DWPar-20261128",
+          "launch_committed": false,
+          "matrix_id": "round25b-20261201-191547-ca2d60-before_popen",
+          "pid": null,
+          "previous_attempt": null,
+          "proposal_sha": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+          "recovery": "worker_exited_before_run_publication",
+          "started_utc": "2026-12-01T11:15:52.066280+00:00",
+          "status": "FAILED",
+          "updated_utc": "2026-12-01T11:15:52.163582+00:00"
+        },
+        "worker_starts": 0,
+        "worker_activations": 0,
+        "worker_pids": [],
+        "attempt_ids": [],
+        "epoch_rows": 0,
+        "epoch_metrics": []
+      },
+      "control_status": {
+        "matrix_dir": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-before_popen",
+        "matrix_state": {
+          "current_experiment": "DWPar-20261128",
+          "status": "FAILED",
+          "updated_utc": "2026-12-01T11:15:52.168459+00:00"
+        },
+        "counts": {
+          "PLANNED": 38,
+          "RUNNING": 0,
+          "PAUSE_REQUESTED": 0,
+          "PAUSED": 0,
+          "INTERRUPTED": 0,
+          "FAILED": 1,
+          "COMPLETE": 0
+        },
+        "completed": 0,
+        "failed": 1,
+        "current_experiment": "DWPar-20261128",
+        "last_checkpoint": null,
+        "current_model": null,
+        "current_seed": null,
+        "current_epoch": null,
+        "current_batch": null,
+        "last_heartbeat_utc": null,
+        "heartbeat": null,
+        "pause_requested": false,
+        "io_retry_stats": {
+          "read": 0,
+          "replace": 0,
+          "cleanup": 0
+        }
+      },
+      "pass": true
+    },
+    "manager_after_popen_before_pid": {
+      "crash": {
+        "command": [
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+          "--matrix-id",
+          "round25b-20261201-191547-ca2d60-after_popen",
+          "--phase",
+          "after_popen"
+        ],
+        "native_exit_code": 72,
+        "pid": 264476,
+        "stdout": "round25b-20261201-191547-ca2d60-after_popen/operator-2c2eca5ce9.stdout.log",
+        "stderr": "round25b-20261201-191547-ca2d60-after_popen/operator-2c2eca5ce9.stderr.log",
+        "stdout_tail": "",
+        "stderr_tail": ""
+      },
+      "restart": {
+        "command": [
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+          "--matrix-id",
+          "round25b-20261201-191547-ca2d60-after_popen"
+        ],
+        "native_exit_code": 0,
+        "pid": 263196,
+        "stdout": "round25b-20261201-191547-ca2d60-after_popen/operator-1346ffb8f0.stdout.log",
+        "stderr": "round25b-20261201-191547-ca2d60-after_popen/operator-1346ffb8f0.stderr.log",
+        "stdout_tail": "{\"status\": \"FAILED\", \"matrix\": \"C:\\\\Users\\\\23646\\\\Desktop\\\\\\u5404\\u79cd\\u6539\\u7a3f\\\\ILiPar\\\\24_formal_training_engine\\\\outputs\\\\round25b-20261201-191547-ca2d60-after_popen\"}\n",
+        "stderr_tail": ""
+      },
+      "evidence": {
+        "run_status": null,
+        "completed_epoch": null,
+        "last_sha256": null,
+        "head_commit_sha256": null,
+        "attempt": {
+          "attempt_id": "8ed67dc01e1d4b858fe97ac7e15b0286",
+          "code_sha": "d1c7ddec0fc999d6b32880f446088e68085132e7",
+          "experiment_id": "DWPar-20261128",
+          "launch_committed": false,
+          "matrix_id": "round25b-20261201-191547-ca2d60-after_popen",
+          "pid": null,
+          "previous_attempt": null,
+          "proposal_sha": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+          "recovery": "worker_exited_before_run_publication",
+          "started_utc": "2026-12-01T11:15:52.382458+00:00",
+          "status": "FAILED",
+          "updated_utc": "2026-12-01T11:15:52.583289+00:00"
+        },
+        "worker_starts": 1,
+        "worker_activations": 0,
+        "worker_pids": [
+          281464
+        ],
+        "attempt_ids": [
+          "8ed67dc01e1d4b858fe97ac7e15b0286"
+        ],
+        "epoch_rows": 0,
+        "epoch_metrics": []
+      },
+      "control_status": {
+        "matrix_dir": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-after_popen",
+        "matrix_state": {
+          "current_experiment": "DWPar-20261128",
+          "status": "FAILED",
+          "updated_utc": "2026-12-01T11:15:52.588613+00:00"
+        },
+        "counts": {
+          "PLANNED": 38,
+          "RUNNING": 0,
+          "PAUSE_REQUESTED": 0,
+          "PAUSED": 0,
+          "INTERRUPTED": 0,
+          "FAILED": 1,
+          "COMPLETE": 0
+        },
+        "completed": 0,
+        "failed": 1,
+        "current_experiment": "DWPar-20261128",
+        "last_checkpoint": null,
+        "current_model": null,
+        "current_seed": null,
+        "current_epoch": null,
+        "current_batch": null,
+        "last_heartbeat_utc": null,
+        "heartbeat": null,
+        "pause_requested": false,
+        "io_retry_stats": {
+          "read": 0,
+          "replace": 0,
+          "cleanup": 0
+        }
+      },
+      "pass": true
+    },
+    "manager_after_pid_live_worker_and_recovery": {
+      "crash": {
+        "command": [
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+          "--matrix-id",
+          "round25b-20261201-191547-ca2d60-after_pid",
+          "--phase",
+          "after_pid",
+          "--batch-delay",
+          "0.1"
+        ],
+        "native_exit_code": 73,
+        "pid": 274068,
+        "stdout": "round25b-20261201-191547-ca2d60-after_pid/operator-d8b038dfa3.stdout.log",
+        "stderr": "round25b-20261201-191547-ca2d60-after_pid/operator-d8b038dfa3.stderr.log",
+        "stdout_tail": "",
+        "stderr_tail": ""
+      },
+      "live_status": {
+        "matrix_dir": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-after_pid",
+        "matrix_state": {
+          "data_integrity": {
+            "real_png_opened": false,
+            "synthetic_only": true
+          },
+          "disk_budget": {
+            "sufficient": true,
+            "synthetic_only": true
+          },
+          "pid": 279788,
+          "status": "RUNNING",
+          "updated_utc": "2026-12-01T11:15:52.790313+00:00"
+        },
+        "counts": {
+          "PLANNED": 38,
+          "RUNNING": 1,
+          "PAUSE_REQUESTED": 0,
+          "PAUSED": 0,
+          "INTERRUPTED": 0,
+          "FAILED": 0,
+          "COMPLETE": 0
+        },
+        "completed": 0,
+        "failed": 0,
+        "current_experiment": "DWPar-20261128",
+        "last_checkpoint": null,
+        "current_model": "Round24StageBTinyNet",
+        "current_seed": 20261128,
+        "current_epoch": 1,
+        "current_batch": 1,
+        "last_heartbeat_utc": "2026-12-01T11:15:55.887717+00:00",
+        "heartbeat": {
+          "batch": 1,
+          "epoch": 1,
+          "experiment_id": "DWPar-20261128",
+          "last_checkpoint_sha256": null,
+          "model": "Round24StageBTinyNet",
+          "phase": "train",
+          "pid": 279092,
+          "seed": 20261128,
+          "updated_utc": "2026-12-01T11:15:55.887717+00:00"
+        },
+        "pause_requested": false,
+        "io_retry_stats": {
+          "read": 0,
+          "replace": 0,
+          "cleanup": 0
+        }
+      },
+      "concurrent_restart": {
+        "command": [
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+          "--matrix-id",
+          "round25b-20261201-191547-ca2d60-after_pid"
+        ],
+        "native_exit_code": 1,
+        "pid": 277608,
+        "stdout": "round25b-20261201-191547-ca2d60-after_pid/operator-e8693c4cf1.stdout.log",
+        "stderr": "round25b-20261201-191547-ca2d60-after_pid/operator-e8693c4cf1.stderr.log",
+        "stdout_tail": "",
+        "stderr_tail": "e>\n    main()\n  File \"C:\\Users\\23646\\Desktop\\���ָĸ�\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py\", line 98, in main\n    status = manager.run_matrix(a.matrix_id, Path(\"SYNTHETIC_NO_FORMAL_AUTH\"), True)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\23646\\Desktop\\���ָĸ�\\ILiPar\\24_formal_training_engine\\engine\\matrix_manager.py\", line 176, in run_matrix\n    with ProcessLock(_task_lock(directory, task)):\n  File \"C:\\Users\\23646\\Desktop\\���ָĸ�\\ILiPar\\24_formal_training_engine\\engine\\common.py\", line 237, in __enter__\n    return self.acquire()\n           ^^^^^^^^^^^^^^\n  File \"C:\\Users\\23646\\Desktop\\���ָĸ�\\ILiPar\\24_formal_training_engine\\engine\\common.py\", line 221, in acquire\n    raise RuntimeError(f\"Already locked: {self.path}\") from None\nRuntimeError: Already locked: C:\\Users\\23646\\Desktop\\���ָĸ�\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-after_pid\\locks\\DWPar-20261128.lock\n"
+      },
+      "after_worker_restart": {
+        "command": [
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+          "--matrix-id",
+          "round25b-20261201-191547-ca2d60-after_pid"
+        ],
+        "native_exit_code": 0,
+        "pid": 310284,
+        "stdout": "round25b-20261201-191547-ca2d60-after_pid/operator-cdd2f736b7.stdout.log",
+        "stderr": "round25b-20261201-191547-ca2d60-after_pid/operator-cdd2f736b7.stderr.log",
+        "stdout_tail": "{\"status\": \"COMPLETE\", \"matrix\": \"C:\\\\Users\\\\23646\\\\Desktop\\\\\\u5404\\u79cd\\u6539\\u7a3f\\\\ILiPar\\\\24_formal_training_engine\\\\outputs\\\\round25b-20261201-191547-ca2d60-after_pid\"}\n",
+        "stderr_tail": ""
+      },
+      "evidence": {
+        "run_status": "COMPLETE",
+        "completed_epoch": 3,
+        "last_sha256": "8788fed068d31813b71490db81779016c3157e65bb5e797334993ea5ce7811d6",
+        "head_commit_sha256": "05672088f4bf72f41a728621605eff76f0d8e4c8f0d10a08b9f280bb2828dd1a",
+        "attempt": {
+          "attempt_id": "485576518a014d93b9f2c659cd53073a",
+          "code_sha": "d1c7ddec0fc999d6b32880f446088e68085132e7",
+          "experiment_id": "DWPar-20261128",
+          "launch_committed": true,
+          "matrix_id": "round25b-20261201-191547-ca2d60-after_pid",
+          "pid": 311160,
+          "previous_attempt": null,
+          "proposal_sha": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+          "recovery": "manager_died_after_worker_completion",
+          "started_utc": "2026-12-01T11:15:52.793336+00:00",
+          "status": "COMPLETE",
+          "stderr": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-after_pid\\logs\\DWPar-20261128.stderr.log",
+          "stdout": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-after_pid\\logs\\DWPar-20261128.stdout.log",
+          "updated_utc": "2026-12-01T11:15:57.773481+00:00"
+        },
+        "worker_starts": 1,
+        "worker_activations": 1,
+        "worker_pids": [
+          279092
+        ],
+        "attempt_ids": [
+          "485576518a014d93b9f2c659cd53073a"
+        ],
+        "epoch_rows": 3,
+        "epoch_metrics": [
+          {
+            "epoch": 1,
+            "model": "53a979edbfb5989a6d50cf544c7bf5dd8db6cb6ae3c1e295b3d3178f3cedb4e3",
+            "adam": "494b89328c371152b7369338a48201ee90f83ce10ba86259ef23f9981bbb8dd6",
+            "scheduler": "2defe3997b00eaca7b79f7cd4647ee20881285098c9039e0dfb52a3d44e60f96",
+            "rng": "e5d7e7bc23ae032542377399da3a690ba6f97085673c5c9ae31f2004ebc6d403",
+            "order": [
+              1,
+              5,
+              14,
+              11,
+              6,
+              17,
+              3,
+              18,
+              2,
+              10,
+              0,
+              15,
+              9,
+              4,
+              8,
+              12,
+              19,
+              16,
+              13,
+              7
+            ],
+            "f1": 0.06666666666666668,
+            "train_loss": 1.6706272125244142,
+            "val_loss": 1.5909150838851929,
+            "confusion_matrix": [
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ]
+            ],
+            "early_stopping": {
+              "bad_epochs": 0,
+              "best_epoch": 1,
+              "best_score": 0.06666666666666668,
+              "improved": true,
+              "stop": false
+            }
+          },
+          {
+            "epoch": 2,
+            "model": "4c709722426affa2258dffd4d21f129a9a65e50f9078f73c542abc7a7086168e",
+            "adam": "4a74794dc69eeb86c5acc57ad92e398cea9f1116b4997b0db851e9ff2c3eb893",
+            "scheduler": "90f5add3335cbed1011f9968506614fbf95e71c5e25fcf7af73b49540d75adac",
+            "rng": "4c081180e514e61c036d3194fd2b20d3e876f4394281fa3c75a772e20798a505",
+            "order": [
+              11,
+              17,
+              16,
+              9,
+              6,
+              3,
+              5,
+              1,
+              8,
+              14,
+              18,
+              7,
+              12,
+              2,
+              0,
+              15,
+              4,
+              10,
+              19,
+              13
+            ],
+            "f1": 0.04,
+            "train_loss": 1.7010169267654418,
+            "val_loss": 1.5153448581695557,
+            "confusion_matrix": [
+              [
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ]
+            ],
+            "early_stopping": {
+              "bad_epochs": 1,
+              "best_epoch": 1,
+              "best_score": 0.06666666666666668,
+              "improved": false,
+              "stop": false
+            }
+          },
+          {
+            "epoch": 3,
+            "model": "c1ed9b96559a9001f8c5eb61ed07b310e5d02fc786d763fc6b75028ac9c9aa5b",
+            "adam": "bdbd0d79fc97d820edb90ab41eb5a5857f81704c6f44a0114e7668b167c4b7d8",
+            "scheduler": "20f11f7201afefd5052a07154111a6ae57401573978d64379da9bd13a8a7ecc0",
+            "rng": "472f1da2e11f34f31d9e994899812cd126d9054dde56c60af32cf6adfbac2906",
+            "order": [
+              3,
+              1,
+              18,
+              9,
+              2,
+              12,
+              16,
+              11,
+              14,
+              7,
+              13,
+              15,
+              19,
+              10,
+              17,
+              5,
+              6,
+              4,
+              0,
+              8
+            ],
+            "f1": 0.19047619047619047,
+            "train_loss": 1.5751399278640748,
+            "val_loss": 1.4856365323066711,
+            "confusion_matrix": [
+              [
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ]
+            ],
+            "early_stopping": {
+              "bad_epochs": 0,
+              "best_epoch": 3,
+              "best_score": 0.19047619047619047,
+              "improved": true,
+              "stop": false
+            }
+          }
+        ]
+      },
+      "chain": {
+        "epoch": 3,
+        "last_loaded": true,
+        "last_sha256": "8788fed068d31813b71490db81779016c3157e65bb5e797334993ea5ce7811d6"
+      },
+      "pass": true
+    },
+    "manager_after_last_before_attempt_final": {
+      "crash": {
+        "command": [
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+          "--matrix-id",
+          "round25b-20261201-191547-ca2d60-after_worker",
+          "--phase",
+          "after_worker"
+        ],
+        "native_exit_code": 74,
+        "pid": 272292,
+        "stdout": "round25b-20261201-191547-ca2d60-after_worker/operator-1013f200d6.stdout.log",
+        "stderr": "round25b-20261201-191547-ca2d60-after_worker/operator-1013f200d6.stderr.log",
+        "stdout_tail": "",
+        "stderr_tail": ""
+      },
+      "restart": {
+        "command": [
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+          "--matrix-id",
+          "round25b-20261201-191547-ca2d60-after_worker"
+        ],
+        "native_exit_code": 0,
+        "pid": 310632,
+        "stdout": "round25b-20261201-191547-ca2d60-after_worker/operator-b764ba00c9.stdout.log",
+        "stderr": "round25b-20261201-191547-ca2d60-after_worker/operator-b764ba00c9.stderr.log",
+        "stdout_tail": "{\"status\": \"COMPLETE\", \"matrix\": \"C:\\\\Users\\\\23646\\\\Desktop\\\\\\u5404\\u79cd\\u6539\\u7a3f\\\\ILiPar\\\\24_formal_training_engine\\\\outputs\\\\round25b-20261201-191547-ca2d60-after_worker\"}\n",
+        "stderr_tail": ""
+      },
+      "evidence": {
+        "run_status": "COMPLETE",
+        "completed_epoch": 3,
+        "last_sha256": "8788fed068d31813b71490db81779016c3157e65bb5e797334993ea5ce7811d6",
+        "head_commit_sha256": "599c6827140ecdb79688328a94d043c932c191259a40e5f7a81941438fa39357",
+        "attempt": {
+          "attempt_id": "48a788d5134545d3a274235f08a64491",
+          "code_sha": "d1c7ddec0fc999d6b32880f446088e68085132e7",
+          "experiment_id": "DWPar-20261128",
+          "launch_committed": true,
+          "matrix_id": "round25b-20261201-191547-ca2d60-after_worker",
+          "pid": 298568,
+          "previous_attempt": null,
+          "proposal_sha": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+          "recovery": "manager_died_after_worker_completion",
+          "started_utc": "2026-12-01T11:15:58.067434+00:00",
+          "status": "COMPLETE",
+          "stderr": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-after_worker\\logs\\DWPar-20261128.stderr.log",
+          "stdout": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-after_worker\\logs\\DWPar-20261128.stdout.log",
+          "updated_utc": "2026-12-01T11:16:02.218398+00:00"
+        },
+        "worker_starts": 1,
+        "worker_activations": 1,
+        "worker_pids": [
+          308664
+        ],
+        "attempt_ids": [
+          "48a788d5134545d3a274235f08a64491"
+        ],
+        "epoch_rows": 3,
+        "epoch_metrics": [
+          {
+            "epoch": 1,
+            "model": "53a979edbfb5989a6d50cf544c7bf5dd8db6cb6ae3c1e295b3d3178f3cedb4e3",
+            "adam": "494b89328c371152b7369338a48201ee90f83ce10ba86259ef23f9981bbb8dd6",
+            "scheduler": "2defe3997b00eaca7b79f7cd4647ee20881285098c9039e0dfb52a3d44e60f96",
+            "rng": "e5d7e7bc23ae032542377399da3a690ba6f97085673c5c9ae31f2004ebc6d403",
+            "order": [
+              1,
+              5,
+              14,
+              11,
+              6,
+              17,
+              3,
+              18,
+              2,
+              10,
+              0,
+              15,
+              9,
+              4,
+              8,
+              12,
+              19,
+              16,
+              13,
+              7
+            ],
+            "f1": 0.06666666666666668,
+            "train_loss": 1.6706272125244142,
+            "val_loss": 1.5909150838851929,
+            "confusion_matrix": [
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ]
+            ],
+            "early_stopping": {
+              "bad_epochs": 0,
+              "best_epoch": 1,
+              "best_score": 0.06666666666666668,
+              "improved": true,
+              "stop": false
+            }
+          },
+          {
+            "epoch": 2,
+            "model": "4c709722426affa2258dffd4d21f129a9a65e50f9078f73c542abc7a7086168e",
+            "adam": "4a74794dc69eeb86c5acc57ad92e398cea9f1116b4997b0db851e9ff2c3eb893",
+            "scheduler": "90f5add3335cbed1011f9968506614fbf95e71c5e25fcf7af73b49540d75adac",
+            "rng": "4c081180e514e61c036d3194fd2b20d3e876f4394281fa3c75a772e20798a505",
+            "order": [
+              11,
+              17,
+              16,
+              9,
+              6,
+              3,
+              5,
+              1,
+              8,
+              14,
+              18,
+              7,
+              12,
+              2,
+              0,
+              15,
+              4,
+              10,
+              19,
+              13
+            ],
+            "f1": 0.04,
+            "train_loss": 1.7010169267654418,
+            "val_loss": 1.5153448581695557,
+            "confusion_matrix": [
+              [
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ]
+            ],
+            "early_stopping": {
+              "bad_epochs": 1,
+              "best_epoch": 1,
+              "best_score": 0.06666666666666668,
+              "improved": false,
+              "stop": false
+            }
+          },
+          {
+            "epoch": 3,
+            "model": "c1ed9b96559a9001f8c5eb61ed07b310e5d02fc786d763fc6b75028ac9c9aa5b",
+            "adam": "bdbd0d79fc97d820edb90ab41eb5a5857f81704c6f44a0114e7668b167c4b7d8",
+            "scheduler": "20f11f7201afefd5052a07154111a6ae57401573978d64379da9bd13a8a7ecc0",
+            "rng": "472f1da2e11f34f31d9e994899812cd126d9054dde56c60af32cf6adfbac2906",
+            "order": [
+              3,
+              1,
+              18,
+              9,
+              2,
+              12,
+              16,
+              11,
+              14,
+              7,
+              13,
+              15,
+              19,
+              10,
+              17,
+              5,
+              6,
+              4,
+              0,
+              8
+            ],
+            "f1": 0.19047619047619047,
+            "train_loss": 1.5751399278640748,
+            "val_loss": 1.4856365323066711,
+            "confusion_matrix": [
+              [
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ]
+            ],
+            "early_stopping": {
+              "bad_epochs": 0,
+              "best_epoch": 3,
+              "best_score": 0.19047619047619047,
+              "improved": true,
+              "stop": false
+            }
+          }
+        ]
+      },
+      "chain": {
+        "epoch": 3,
+        "last_loaded": true,
+        "last_sha256": "8788fed068d31813b71490db81779016c3157e65bb5e797334993ea5ce7811d6"
+      },
+      "pass": true
+    },
+    "pause_commit_resume": {
+      "live_status": {
+        "matrix_dir": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-pause",
+        "matrix_state": {
+          "current_experiment": "DWPar-20261128",
+          "status": "RUNNING",
+          "updated_utc": "2026-12-01T11:16:02.364490+00:00",
+          "worker_pid": 301480
+        },
+        "counts": {
+          "PLANNED": 38,
+          "RUNNING": 1,
+          "PAUSE_REQUESTED": 0,
+          "PAUSED": 0,
+          "INTERRUPTED": 0,
+          "FAILED": 0,
+          "COMPLETE": 0
+        },
+        "completed": 0,
+        "failed": 0,
+        "current_experiment": "DWPar-20261128",
+        "last_checkpoint": null,
+        "current_model": "Round24StageBTinyNet",
+        "current_seed": 20261128,
+        "current_epoch": 1,
+        "current_batch": 0,
+        "last_heartbeat_utc": "2026-12-01T11:16:05.388840+00:00",
+        "heartbeat": {
+          "batch": 0,
+          "epoch": 1,
+          "experiment_id": "DWPar-20261128",
+          "last_checkpoint_sha256": null,
+          "model": "Round24StageBTinyNet",
+          "phase": "train",
+          "pid": 265956,
+          "seed": 20261128,
+          "updated_utc": "2026-12-01T11:16:05.388840+00:00"
+        },
+        "pause_requested": false,
+        "io_retry_stats": {
+          "read": 0,
+          "replace": 0,
+          "cleanup": 0
+        }
+      },
+      "paused": {
+        "command": [
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+          "--matrix-id",
+          "round25b-20261201-191547-ca2d60-pause",
+          "--batch-delay",
+          "0.12"
+        ],
+        "native_exit_code": 0,
+        "pid": 295000,
+        "stdout": "round25b-20261201-191547-ca2d60-pause/operator-6b5d4564ae.stdout.log",
+        "stderr": "round25b-20261201-191547-ca2d60-pause/operator-6b5d4564ae.stderr.log",
+        "stderr_tail": ""
+      },
+      "resume": {
+        "command": [
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+          "--matrix-id",
+          "round25b-20261201-191547-ca2d60-pause",
+          "--resume"
+        ],
+        "native_exit_code": 0,
+        "pid": 266520,
+        "stdout": "round25b-20261201-191547-ca2d60-pause/operator-489c8530de.stdout.log",
+        "stderr": "round25b-20261201-191547-ca2d60-pause/operator-489c8530de.stderr.log",
+        "stdout_tail": "{\"status\": \"COMPLETE\", \"matrix\": \"C:\\\\Users\\\\23646\\\\Desktop\\\\\\u5404\\u79cd\\u6539\\u7a3f\\\\ILiPar\\\\24_formal_training_engine\\\\outputs\\\\round25b-20261201-191547-ca2d60-pause\"}\n",
+        "stderr_tail": ""
+      },
+      "evidence": {
+        "run_status": "COMPLETE",
+        "completed_epoch": 3,
+        "last_sha256": "b9cd4c2a7df94ee933e0ed3be5a2157653c92cca5944659df610c0787f48274d",
+        "head_commit_sha256": "1f0878a58b8ce361cedca958296121d721e76b283c01f2739fcf3cb33bbaf1ed",
+        "attempt": {
+          "attempt_id": "eba10f77ee774cb5ba7e298d2a4b8279",
+          "code_sha": "d1c7ddec0fc999d6b32880f446088e68085132e7",
+          "experiment_id": "DWPar-20261128",
+          "finished_utc": "2026-12-01T11:16:10.975928+00:00",
+          "launch_committed": true,
+          "matrix_id": "round25b-20261201-191547-ca2d60-pause",
+          "native_returncode": 0,
+          "pid": 269548,
+          "previous_attempt": "f820d24bd8a446448f27c7b0916ad856",
+          "proposal_sha": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+          "started_utc": "2026-12-01T11:16:07.016976+00:00",
+          "status": "COMPLETE",
+          "stderr": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-pause\\logs\\DWPar-20261128.stderr.log",
+          "stdout": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-pause\\logs\\DWPar-20261128.stdout.log",
+          "updated_utc": "2026-12-01T11:16:10.975928+00:00"
+        },
+        "worker_starts": 2,
+        "worker_activations": 2,
+        "worker_pids": [
+          287720,
+          265956
+        ],
+        "attempt_ids": [
+          "eba10f77ee774cb5ba7e298d2a4b8279",
+          "f820d24bd8a446448f27c7b0916ad856"
+        ],
+        "epoch_rows": 3,
+        "epoch_metrics": [
+          {
+            "epoch": 1,
+            "model": "53a979edbfb5989a6d50cf544c7bf5dd8db6cb6ae3c1e295b3d3178f3cedb4e3",
+            "adam": "494b89328c371152b7369338a48201ee90f83ce10ba86259ef23f9981bbb8dd6",
+            "scheduler": "2defe3997b00eaca7b79f7cd4647ee20881285098c9039e0dfb52a3d44e60f96",
+            "rng": "e5d7e7bc23ae032542377399da3a690ba6f97085673c5c9ae31f2004ebc6d403",
+            "order": [
+              1,
+              5,
+              14,
+              11,
+              6,
+              17,
+              3,
+              18,
+              2,
+              10,
+              0,
+              15,
+              9,
+              4,
+              8,
+              12,
+              19,
+              16,
+              13,
+              7
+            ],
+            "f1": 0.06666666666666668,
+            "train_loss": 1.6706272125244142,
+            "val_loss": 1.5909150838851929,
+            "confusion_matrix": [
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ]
+            ],
+            "early_stopping": {
+              "bad_epochs": 0,
+              "best_epoch": 1,
+              "best_score": 0.06666666666666668,
+              "improved": true,
+              "stop": false
+            }
+          },
+          {
+            "epoch": 2,
+            "model": "4c709722426affa2258dffd4d21f129a9a65e50f9078f73c542abc7a7086168e",
+            "adam": "4a74794dc69eeb86c5acc57ad92e398cea9f1116b4997b0db851e9ff2c3eb893",
+            "scheduler": "90f5add3335cbed1011f9968506614fbf95e71c5e25fcf7af73b49540d75adac",
+            "rng": "4c081180e514e61c036d3194fd2b20d3e876f4394281fa3c75a772e20798a505",
+            "order": [
+              11,
+              17,
+              16,
+              9,
+              6,
+              3,
+              5,
+              1,
+              8,
+              14,
+              18,
+              7,
+              12,
+              2,
+              0,
+              15,
+              4,
+              10,
+              19,
+              13
+            ],
+            "f1": 0.04,
+            "train_loss": 1.7010169267654418,
+            "val_loss": 1.5153448581695557,
+            "confusion_matrix": [
+              [
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ]
+            ],
+            "early_stopping": {
+              "bad_epochs": 1,
+              "best_epoch": 1,
+              "best_score": 0.06666666666666668,
+              "improved": false,
+              "stop": false
+            }
+          },
+          {
+            "epoch": 3,
+            "model": "c1ed9b96559a9001f8c5eb61ed07b310e5d02fc786d763fc6b75028ac9c9aa5b",
+            "adam": "bdbd0d79fc97d820edb90ab41eb5a5857f81704c6f44a0114e7668b167c4b7d8",
+            "scheduler": "20f11f7201afefd5052a07154111a6ae57401573978d64379da9bd13a8a7ecc0",
+            "rng": "472f1da2e11f34f31d9e994899812cd126d9054dde56c60af32cf6adfbac2906",
+            "order": [
+              3,
+              1,
+              18,
+              9,
+              2,
+              12,
+              16,
+              11,
+              14,
+              7,
+              13,
+              15,
+              19,
+              10,
+              17,
+              5,
+              6,
+              4,
+              0,
+              8
+            ],
+            "f1": 0.19047619047619047,
+            "train_loss": 1.5751399278640748,
+            "val_loss": 1.4856365323066711,
+            "confusion_matrix": [
+              [
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ]
+            ],
+            "early_stopping": {
+              "bad_epochs": 0,
+              "best_epoch": 3,
+              "best_score": 0.19047619047619047,
+              "improved": true,
+              "stop": false
+            }
+          }
+        ]
+      },
+      "chain": {
+        "epoch": 3,
+        "last_loaded": true,
+        "last_sha256": "b9cd4c2a7df94ee933e0ed3be5a2157653c92cca5944659df610c0787f48274d"
+      },
+      "pass": true
+    },
+    "worker_mid_epoch_kill_resume_exact": {
+      "kill_at": {
+        "batch": 1,
+        "epoch": 2,
+        "experiment_id": "DWPar-20261128",
+        "last_checkpoint_sha256": "27f784ce0a26024b3bb6a15b2b007bd56037595e89c85eff7a43e82f41f7edd9",
+        "model": "Round24StageBTinyNet",
+        "phase": "train",
+        "pid": 292268,
+        "seed": 20261128,
+        "updated_utc": "2026-12-01T11:16:15.199309+00:00"
+      },
+      "checkpoint_before_kill": "27f784ce0a26024b3bb6a15b2b007bd56037595e89c85eff7a43e82f41f7edd9",
+      "manager_after_kill": {
+        "command": [
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+          "--matrix-id",
+          "round25b-20261201-191547-ca2d60-mid_epoch_kill",
+          "--batch-delay",
+          "0.16"
+        ],
+        "native_exit_code": 0,
+        "pid": 278304,
+        "stdout": "round25b-20261201-191547-ca2d60-mid_epoch_kill/operator-14c36bc251.stdout.log",
+        "stderr": "round25b-20261201-191547-ca2d60-mid_epoch_kill/operator-14c36bc251.stderr.log",
+        "stderr_tail": ""
+      },
+      "without_approval": {
+        "command": [
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+          "--matrix-id",
+          "round25b-20261201-191547-ca2d60-mid_epoch_kill"
+        ],
+        "native_exit_code": 0,
+        "pid": 305028,
+        "stdout": "round25b-20261201-191547-ca2d60-mid_epoch_kill/operator-d3c5beeed1.stdout.log",
+        "stderr": "round25b-20261201-191547-ca2d60-mid_epoch_kill/operator-d3c5beeed1.stderr.log",
+        "stdout_tail": "{\"status\": \"FAILED\", \"matrix\": \"C:\\\\Users\\\\23646\\\\Desktop\\\\\\u5404\\u79cd\\u6539\\u7a3f\\\\ILiPar\\\\24_formal_training_engine\\\\outputs\\\\round25b-20261201-191547-ca2d60-mid_epoch_kill\"}\n",
+        "stderr_tail": ""
+      },
+      "approval": {
+        "command": [
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+          "--matrix-id",
+          "round25b-20261201-191547-ca2d60-mid_epoch_kill",
+          "--approve"
+        ],
+        "native_exit_code": 0,
+        "pid": 296896,
+        "stdout": "round25b-20261201-191547-ca2d60-mid_epoch_kill/operator-16053728a6.stdout.log",
+        "stderr": "round25b-20261201-191547-ca2d60-mid_epoch_kill/operator-16053728a6.stderr.log",
+        "stdout_tail": "{\"approval\": \"{'path': 'retry_approval.json', 'sha256': '556b27d5dcc29bddd99a359f744546b0193f41e289cadf67b545881e9d07d17b', 'bytes': 332}\"}\n",
+        "stderr_tail": ""
+      },
+      "resumed": {
+        "command": [
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+          "--matrix-id",
+          "round25b-20261201-191547-ca2d60-mid_epoch_kill"
+        ],
+        "native_exit_code": 0,
+        "pid": 263464,
+        "stdout": "round25b-20261201-191547-ca2d60-mid_epoch_kill/operator-e8b3d98bb7.stdout.log",
+        "stderr": "round25b-20261201-191547-ca2d60-mid_epoch_kill/operator-e8b3d98bb7.stderr.log",
+        "stdout_tail": "{\"status\": \"COMPLETE\", \"matrix\": \"C:\\\\Users\\\\23646\\\\Desktop\\\\\\u5404\\u79cd\\u6539\\u7a3f\\\\ILiPar\\\\24_formal_training_engine\\\\outputs\\\\round25b-20261201-191547-ca2d60-mid_epoch_kill\"}\n",
+        "stderr_tail": ""
+      },
+      "evidence": {
+        "run_status": "COMPLETE",
+        "completed_epoch": 3,
+        "last_sha256": "b9cd4c2a7df94ee933e0ed3be5a2157653c92cca5944659df610c0787f48274d",
+        "head_commit_sha256": "c1590c63f7ef6151ca6551041301782df04b514d87adb943efd80e87bca3ad4a",
+        "attempt": {
+          "attempt_id": "c44b738a28534b40b421bba27a904336",
+          "code_sha": "d1c7ddec0fc999d6b32880f446088e68085132e7",
+          "experiment_id": "DWPar-20261128",
+          "finished_utc": "2026-12-01T11:16:19.605103+00:00",
+          "launch_committed": true,
+          "matrix_id": "round25b-20261201-191547-ca2d60-mid_epoch_kill",
+          "native_returncode": 0,
+          "pid": 285800,
+          "previous_attempt": "2f71335838404c25a794c123f58c6c88",
+          "proposal_sha": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+          "started_utc": "2026-12-01T11:16:15.644797+00:00",
+          "status": "COMPLETE",
+          "stderr": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-mid_epoch_kill\\logs\\DWPar-20261128.stderr.log",
+          "stdout": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-mid_epoch_kill\\logs\\DWPar-20261128.stdout.log",
+          "updated_utc": "2026-12-01T11:16:19.605103+00:00"
+        },
+        "worker_starts": 2,
+        "worker_activations": 2,
+        "worker_pids": [
+          292268,
+          270544
+        ],
+        "attempt_ids": [
+          "2f71335838404c25a794c123f58c6c88",
+          "c44b738a28534b40b421bba27a904336"
+        ],
+        "epoch_rows": 3,
+        "epoch_metrics": [
+          {
+            "epoch": 1,
+            "model": "53a979edbfb5989a6d50cf544c7bf5dd8db6cb6ae3c1e295b3d3178f3cedb4e3",
+            "adam": "494b89328c371152b7369338a48201ee90f83ce10ba86259ef23f9981bbb8dd6",
+            "scheduler": "2defe3997b00eaca7b79f7cd4647ee20881285098c9039e0dfb52a3d44e60f96",
+            "rng": "e5d7e7bc23ae032542377399da3a690ba6f97085673c5c9ae31f2004ebc6d403",
+            "order": [
+              1,
+              5,
+              14,
+              11,
+              6,
+              17,
+              3,
+              18,
+              2,
+              10,
+              0,
+              15,
+              9,
+              4,
+              8,
+              12,
+              19,
+              16,
+              13,
+              7
+            ],
+            "f1": 0.06666666666666668,
+            "train_loss": 1.6706272125244142,
+            "val_loss": 1.5909150838851929,
+            "confusion_matrix": [
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ]
+            ],
+            "early_stopping": {
+              "bad_epochs": 0,
+              "best_epoch": 1,
+              "best_score": 0.06666666666666668,
+              "improved": true,
+              "stop": false
+            }
+          },
+          {
+            "epoch": 2,
+            "model": "4c709722426affa2258dffd4d21f129a9a65e50f9078f73c542abc7a7086168e",
+            "adam": "4a74794dc69eeb86c5acc57ad92e398cea9f1116b4997b0db851e9ff2c3eb893",
+            "scheduler": "90f5add3335cbed1011f9968506614fbf95e71c5e25fcf7af73b49540d75adac",
+            "rng": "4c081180e514e61c036d3194fd2b20d3e876f4394281fa3c75a772e20798a505",
+            "order": [
+              11,
+              17,
+              16,
+              9,
+              6,
+              3,
+              5,
+              1,
+              8,
+              14,
+              18,
+              7,
+              12,
+              2,
+              0,
+              15,
+              4,
+              10,
+              19,
+              13
+            ],
+            "f1": 0.04,
+            "train_loss": 1.7010169267654418,
+            "val_loss": 1.5153448581695557,
+            "confusion_matrix": [
+              [
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ]
+            ],
+            "early_stopping": {
+              "bad_epochs": 1,
+              "best_epoch": 1,
+              "best_score": 0.06666666666666668,
+              "improved": false,
+              "stop": false
+            }
+          },
+          {
+            "epoch": 3,
+            "model": "c1ed9b96559a9001f8c5eb61ed07b310e5d02fc786d763fc6b75028ac9c9aa5b",
+            "adam": "bdbd0d79fc97d820edb90ab41eb5a5857f81704c6f44a0114e7668b167c4b7d8",
+            "scheduler": "20f11f7201afefd5052a07154111a6ae57401573978d64379da9bd13a8a7ecc0",
+            "rng": "472f1da2e11f34f31d9e994899812cd126d9054dde56c60af32cf6adfbac2906",
+            "order": [
+              3,
+              1,
+              18,
+              9,
+              2,
+              12,
+              16,
+              11,
+              14,
+              7,
+              13,
+              15,
+              19,
+              10,
+              17,
+              5,
+              6,
+              4,
+              0,
+              8
+            ],
+            "f1": 0.19047619047619047,
+            "train_loss": 1.5751399278640748,
+            "val_loss": 1.4856365323066711,
+            "confusion_matrix": [
+              [
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ]
+            ],
+            "early_stopping": {
+              "bad_epochs": 0,
+              "best_epoch": 3,
+              "best_score": 0.19047619047619047,
+              "improved": true,
+              "stop": false
+            }
+          }
+        ]
+      },
+      "chain": {
+        "epoch": 3,
+        "last_loaded": true,
+        "last_sha256": "b9cd4c2a7df94ee933e0ed3be5a2157653c92cca5944659df610c0787f48274d"
+      },
+      "trajectory_exact": true,
+      "pass": true
+    },
+    "failed_twice_two_bound_approvals": {
+      "initial_failure": {
+        "command": [
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+          "--matrix-id",
+          "round25b-20261201-191547-ca2d60-failure",
+          "--fail-after",
+          "1"
+        ],
+        "native_exit_code": 0,
+        "pid": 290984,
+        "stdout": "round25b-20261201-191547-ca2d60-failure/operator-80160295b0.stdout.log",
+        "stderr": "round25b-20261201-191547-ca2d60-failure/operator-80160295b0.stderr.log",
+        "stdout_tail": "{\"status\": \"FAILED\", \"matrix\": \"C:\\\\Users\\\\23646\\\\Desktop\\\\\\u5404\\u79cd\\u6539\\u7a3f\\\\ILiPar\\\\24_formal_training_engine\\\\outputs\\\\round25b-20261201-191547-ca2d60-failure\"}\n",
+        "stderr_tail": ""
+      },
+      "without_approval": {
+        "command": [
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+          "--matrix-id",
+          "round25b-20261201-191547-ca2d60-failure"
+        ],
+        "native_exit_code": 0,
+        "pid": 308452,
+        "stdout": "round25b-20261201-191547-ca2d60-failure/operator-1f204c1605.stdout.log",
+        "stderr": "round25b-20261201-191547-ca2d60-failure/operator-1f204c1605.stderr.log",
+        "stdout_tail": "{\"status\": \"FAILED\", \"matrix\": \"C:\\\\Users\\\\23646\\\\Desktop\\\\\\u5404\\u79cd\\u6539\\u7a3f\\\\ILiPar\\\\24_formal_training_engine\\\\outputs\\\\round25b-20261201-191547-ca2d60-failure\"}\n",
+        "stderr_tail": ""
+      },
+      "approval1": {
+        "command": [
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+          "--matrix-id",
+          "round25b-20261201-191547-ca2d60-failure",
+          "--approve"
+        ],
+        "native_exit_code": 0,
+        "pid": 300380,
+        "stdout": "round25b-20261201-191547-ca2d60-failure/operator-c00cb29485.stdout.log",
+        "stderr": "round25b-20261201-191547-ca2d60-failure/operator-c00cb29485.stderr.log",
+        "stdout_tail": "{\"approval\": \"{'path': 'retry_approval.json', 'sha256': 'e5948215abf0197ef7b9ee6f7dd5be639c290e7d1ec3e32b47bc79e5dddf0f5c', 'bytes': 332}\"}\n",
+        "stderr_tail": ""
+      },
+      "second_failure": {
+        "command": [
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+          "--matrix-id",
+          "round25b-20261201-191547-ca2d60-failure",
+          "--fail-after",
+          "2"
+        ],
+        "native_exit_code": 0,
+        "pid": 300112,
+        "stdout": "round25b-20261201-191547-ca2d60-failure/operator-4bf1ed1371.stdout.log",
+        "stderr": "round25b-20261201-191547-ca2d60-failure/operator-4bf1ed1371.stderr.log",
+        "stdout_tail": "{\"status\": \"FAILED\", \"matrix\": \"C:\\\\Users\\\\23646\\\\Desktop\\\\\\u5404\\u79cd\\u6539\\u7a3f\\\\ILiPar\\\\24_formal_training_engine\\\\outputs\\\\round25b-20261201-191547-ca2d60-failure\"}\n",
+        "stderr_tail": ""
+      },
+      "approval2": {
+        "command": [
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+          "--matrix-id",
+          "round25b-20261201-191547-ca2d60-failure",
+          "--approve"
+        ],
+        "native_exit_code": 0,
+        "pid": 289736,
+        "stdout": "round25b-20261201-191547-ca2d60-failure/operator-d49f34ccce.stdout.log",
+        "stderr": "round25b-20261201-191547-ca2d60-failure/operator-d49f34ccce.stderr.log",
+        "stdout_tail": "{\"approval\": \"{'path': 'retry_approval.json', 'sha256': '7a649e54d2e5183fcae57faedf793bcbb90e6f56fb7d462e359573eac9340e34', 'bytes': 332}\"}\n",
+        "stderr_tail": ""
+      },
+      "final": {
+        "command": [
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+          "-B",
+          "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+          "--matrix-id",
+          "round25b-20261201-191547-ca2d60-failure"
+        ],
+        "native_exit_code": 0,
+        "pid": 282240,
+        "stdout": "round25b-20261201-191547-ca2d60-failure/operator-0426a79e83.stdout.log",
+        "stderr": "round25b-20261201-191547-ca2d60-failure/operator-0426a79e83.stderr.log",
+        "stdout_tail": "{\"status\": \"COMPLETE\", \"matrix\": \"C:\\\\Users\\\\23646\\\\Desktop\\\\\\u5404\\u79cd\\u6539\\u7a3f\\\\ILiPar\\\\24_formal_training_engine\\\\outputs\\\\round25b-20261201-191547-ca2d60-failure\"}\n",
+        "stderr_tail": ""
+      },
+      "consumed_approval_sha256": [
+        "7a649e54d2e5183fcae57faedf793bcbb90e6f56fb7d462e359573eac9340e34",
+        "e5948215abf0197ef7b9ee6f7dd5be639c290e7d1ec3e32b47bc79e5dddf0f5c"
+      ],
+      "evidence": {
+        "run_status": "COMPLETE",
+        "completed_epoch": 3,
+        "last_sha256": "b9cd4c2a7df94ee933e0ed3be5a2157653c92cca5944659df610c0787f48274d",
+        "head_commit_sha256": "2b06a7a808a355941a41294839780eb4be4af20ee734fa3f7fec39df89bbf474",
+        "attempt": {
+          "attempt_id": "c57038fd6e6042638f8f8bcf34aae99f",
+          "code_sha": "d1c7ddec0fc999d6b32880f446088e68085132e7",
+          "experiment_id": "DWPar-20261128",
+          "finished_utc": "2026-12-01T11:16:31.717660+00:00",
+          "launch_committed": true,
+          "matrix_id": "round25b-20261201-191547-ca2d60-failure",
+          "native_returncode": 0,
+          "pid": 299172,
+          "previous_attempt": "d40cf51c32fe4d52b051165ed49e9070",
+          "proposal_sha": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+          "started_utc": "2026-12-01T11:16:27.890493+00:00",
+          "status": "COMPLETE",
+          "stderr": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-failure\\logs\\DWPar-20261128.stderr.log",
+          "stdout": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-failure\\logs\\DWPar-20261128.stdout.log",
+          "updated_utc": "2026-12-01T11:16:31.718661+00:00"
+        },
+        "worker_starts": 3,
+        "worker_activations": 3,
+        "worker_pids": [
+          268228,
+          288260,
+          286328
+        ],
+        "attempt_ids": [
+          "c57038fd6e6042638f8f8bcf34aae99f",
+          "d40cf51c32fe4d52b051165ed49e9070",
+          "faf8ecab53c64d808abbfb6330688e7c"
+        ],
+        "epoch_rows": 3,
+        "epoch_metrics": [
+          {
+            "epoch": 1,
+            "model": "53a979edbfb5989a6d50cf544c7bf5dd8db6cb6ae3c1e295b3d3178f3cedb4e3",
+            "adam": "494b89328c371152b7369338a48201ee90f83ce10ba86259ef23f9981bbb8dd6",
+            "scheduler": "2defe3997b00eaca7b79f7cd4647ee20881285098c9039e0dfb52a3d44e60f96",
+            "rng": "e5d7e7bc23ae032542377399da3a690ba6f97085673c5c9ae31f2004ebc6d403",
+            "order": [
+              1,
+              5,
+              14,
+              11,
+              6,
+              17,
+              3,
+              18,
+              2,
+              10,
+              0,
+              15,
+              9,
+              4,
+              8,
+              12,
+              19,
+              16,
+              13,
+              7
+            ],
+            "f1": 0.06666666666666668,
+            "train_loss": 1.6706272125244142,
+            "val_loss": 1.5909150838851929,
+            "confusion_matrix": [
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ]
+            ],
+            "early_stopping": {
+              "bad_epochs": 0,
+              "best_epoch": 1,
+              "best_score": 0.06666666666666668,
+              "improved": true,
+              "stop": false
+            }
+          },
+          {
+            "epoch": 2,
+            "model": "4c709722426affa2258dffd4d21f129a9a65e50f9078f73c542abc7a7086168e",
+            "adam": "4a74794dc69eeb86c5acc57ad92e398cea9f1116b4997b0db851e9ff2c3eb893",
+            "scheduler": "90f5add3335cbed1011f9968506614fbf95e71c5e25fcf7af73b49540d75adac",
+            "rng": "4c081180e514e61c036d3194fd2b20d3e876f4394281fa3c75a772e20798a505",
+            "order": [
+              11,
+              17,
+              16,
+              9,
+              6,
+              3,
+              5,
+              1,
+              8,
+              14,
+              18,
+              7,
+              12,
+              2,
+              0,
+              15,
+              4,
+              10,
+              19,
+              13
+            ],
+            "f1": 0.04,
+            "train_loss": 1.7010169267654418,
+            "val_loss": 1.5153448581695557,
+            "confusion_matrix": [
+              [
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ]
+            ],
+            "early_stopping": {
+              "bad_epochs": 1,
+              "best_epoch": 1,
+              "best_score": 0.06666666666666668,
+              "improved": false,
+              "stop": false
+            }
+          },
+          {
+            "epoch": 3,
+            "model": "c1ed9b96559a9001f8c5eb61ed07b310e5d02fc786d763fc6b75028ac9c9aa5b",
+            "adam": "bdbd0d79fc97d820edb90ab41eb5a5857f81704c6f44a0114e7668b167c4b7d8",
+            "scheduler": "20f11f7201afefd5052a07154111a6ae57401573978d64379da9bd13a8a7ecc0",
+            "rng": "472f1da2e11f34f31d9e994899812cd126d9054dde56c60af32cf6adfbac2906",
+            "order": [
+              3,
+              1,
+              18,
+              9,
+              2,
+              12,
+              16,
+              11,
+              14,
+              7,
+              13,
+              15,
+              19,
+              10,
+              17,
+              5,
+              6,
+              4,
+              0,
+              8
+            ],
+            "f1": 0.19047619047619047,
+            "train_loss": 1.5751399278640748,
+            "val_loss": 1.4856365323066711,
+            "confusion_matrix": [
+              [
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ]
+            ],
+            "early_stopping": {
+              "bad_epochs": 0,
+              "best_epoch": 3,
+              "best_score": 0.19047619047619047,
+              "improved": true,
+              "stop": false
+            }
+          }
+        ]
+      },
+      "chain": {
+        "epoch": 3,
+        "last_loaded": true,
+        "last_sha256": "b9cd4c2a7df94ee933e0ed3be5a2157653c92cca5944659df610c0787f48274d"
+      },
+      "pass": true
+    },
+    "retry_handoff_six_boundaries": {
+      "fixture": {
+        "run_status": "FAILED",
+        "completed_epoch": 1,
+        "last_sha256": "27f784ce0a26024b3bb6a15b2b007bd56037595e89c85eff7a43e82f41f7edd9",
+        "head_commit_sha256": "037ea35066226abc999e8458721c178a983ee170ebc43cf91fcb17c742194af3",
+        "attempt": {
+          "attempt_id": "2f251151acff4aa78496d56bd6c5a201",
+          "code_sha": "d1c7ddec0fc999d6b32880f446088e68085132e7",
+          "experiment_id": "DWPar-20261128",
+          "finished_utc": "2026-12-01T11:16:35.785731+00:00",
+          "launch_committed": true,
+          "matrix_id": "round25b-20261201-191547-ca2d60-retry_fixture",
+          "native_returncode": 1,
+          "pid": 268572,
+          "previous_attempt": null,
+          "proposal_sha": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+          "started_utc": "2026-12-01T11:16:31.887276+00:00",
+          "status": "FAILED",
+          "stderr": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-retry_fixture\\logs\\DWPar-20261128.stderr.log",
+          "stdout": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-retry_fixture\\logs\\DWPar-20261128.stdout.log",
+          "updated_utc": "2026-12-01T11:16:35.785731+00:00"
+        },
+        "worker_starts": 1,
+        "worker_activations": 1,
+        "worker_pids": [
+          306024
+        ],
+        "attempt_ids": [
+          "2f251151acff4aa78496d56bd6c5a201"
+        ],
+        "epoch_rows": 1,
+        "epoch_metrics": [
+          {
+            "epoch": 1,
+            "model": "53a979edbfb5989a6d50cf544c7bf5dd8db6cb6ae3c1e295b3d3178f3cedb4e3",
+            "adam": "494b89328c371152b7369338a48201ee90f83ce10ba86259ef23f9981bbb8dd6",
+            "scheduler": "2defe3997b00eaca7b79f7cd4647ee20881285098c9039e0dfb52a3d44e60f96",
+            "rng": "e5d7e7bc23ae032542377399da3a690ba6f97085673c5c9ae31f2004ebc6d403",
+            "order": [
+              1,
+              5,
+              14,
+              11,
+              6,
+              17,
+              3,
+              18,
+              2,
+              10,
+              0,
+              15,
+              9,
+              4,
+              8,
+              12,
+              19,
+              16,
+              13,
+              7
+            ],
+            "f1": 0.06666666666666668,
+            "train_loss": 1.6706272125244142,
+            "val_loss": 1.5909150838851929,
+            "confusion_matrix": [
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ]
+            ],
+            "early_stopping": {
+              "bad_epochs": 0,
+              "best_epoch": 1,
+              "best_score": 0.06666666666666668,
+              "improved": true,
+              "stop": false
+            }
+          }
+        ]
+      },
+      "phases": {
+        "after_consume": {
+          "crash": {
+            "command": [
+              "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+              "-B",
+              "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+              "--matrix-id",
+              "round25b-20261201-191547-ca2d60-retry_after_consume",
+              "--phase",
+              "after_consume",
+              "--batch-delay",
+              "0.1"
+            ],
+            "native_exit_code": 68,
+            "pid": 310684,
+            "stdout": "round25b-20261201-191547-ca2d60-retry_after_consume/operator-238d264db5.stdout.log",
+            "stderr": "round25b-20261201-191547-ca2d60-retry_after_consume/operator-238d264db5.stderr.log",
+            "stdout_tail": "",
+            "stderr_tail": ""
+          },
+          "recovery": {
+            "command": [
+              "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+              "-B",
+              "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+              "--matrix-id",
+              "round25b-20261201-191547-ca2d60-retry_after_consume"
+            ],
+            "native_exit_code": 0,
+            "pid": 271264,
+            "stdout": "round25b-20261201-191547-ca2d60-retry_after_consume/operator-600530e3fb.stdout.log",
+            "stderr": "round25b-20261201-191547-ca2d60-retry_after_consume/operator-600530e3fb.stderr.log",
+            "stdout_tail": "{\"status\": \"FAILED\", \"matrix\": \"C:\\\\Users\\\\23646\\\\Desktop\\\\\\u5404\\u79cd\\u6539\\u7a3f\\\\ILiPar\\\\24_formal_training_engine\\\\outputs\\\\round25b-20261201-191547-ca2d60-retry_after_consume\"}\n",
+            "stderr_tail": ""
+          },
+          "evidence": {
+            "run_status": "COMPLETE",
+            "completed_epoch": 3,
+            "last_sha256": "b9cd4c2a7df94ee933e0ed3be5a2157653c92cca5944659df610c0787f48274d",
+            "head_commit_sha256": "88784292b67db253981429aade1cd0347c06cc3ebbc62f4d0a73a4b37d33f445",
+            "attempt": {
+              "attempt_id": "edd417f9140c4cc1a9ac0923625c3f7d",
+              "code_sha": "d1c7ddec0fc999d6b32880f446088e68085132e7",
+              "experiment_id": "DWPar-20261128",
+              "finished_utc": "2026-12-01T11:16:40.379063+00:00",
+              "launch_committed": true,
+              "matrix_id": "round25b-20261201-191547-ca2d60-retry_after_consume",
+              "native_returncode": 0,
+              "pid": 287560,
+              "previous_attempt": "2f251151acff4aa78496d56bd6c5a201",
+              "proposal_sha": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+              "started_utc": "2026-12-01T11:16:36.343269+00:00",
+              "status": "COMPLETE",
+              "stderr": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-retry_after_consume\\logs\\DWPar-20261128.stderr.log",
+              "stdout": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-retry_after_consume\\logs\\DWPar-20261128.stdout.log",
+              "updated_utc": "2026-12-01T11:16:40.380066+00:00"
+            },
+            "worker_starts": 2,
+            "worker_activations": 2,
+            "worker_pids": [
+              306024,
+              279244
+            ],
+            "attempt_ids": [
+              "2f251151acff4aa78496d56bd6c5a201",
+              "edd417f9140c4cc1a9ac0923625c3f7d"
+            ],
+            "epoch_rows": 3,
+            "epoch_metrics": [
+              {
+                "epoch": 1,
+                "model": "53a979edbfb5989a6d50cf544c7bf5dd8db6cb6ae3c1e295b3d3178f3cedb4e3",
+                "adam": "494b89328c371152b7369338a48201ee90f83ce10ba86259ef23f9981bbb8dd6",
+                "scheduler": "2defe3997b00eaca7b79f7cd4647ee20881285098c9039e0dfb52a3d44e60f96",
+                "rng": "e5d7e7bc23ae032542377399da3a690ba6f97085673c5c9ae31f2004ebc6d403",
+                "order": [
+                  1,
+                  5,
+                  14,
+                  11,
+                  6,
+                  17,
+                  3,
+                  18,
+                  2,
+                  10,
+                  0,
+                  15,
+                  9,
+                  4,
+                  8,
+                  12,
+                  19,
+                  16,
+                  13,
+                  7
+                ],
+                "f1": 0.06666666666666668,
+                "train_loss": 1.6706272125244142,
+                "val_loss": 1.5909150838851929,
+                "confusion_matrix": [
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ]
+                ],
+                "early_stopping": {
+                  "bad_epochs": 0,
+                  "best_epoch": 1,
+                  "best_score": 0.06666666666666668,
+                  "improved": true,
+                  "stop": false
+                }
+              },
+              {
+                "epoch": 2,
+                "model": "4c709722426affa2258dffd4d21f129a9a65e50f9078f73c542abc7a7086168e",
+                "adam": "4a74794dc69eeb86c5acc57ad92e398cea9f1116b4997b0db851e9ff2c3eb893",
+                "scheduler": "90f5add3335cbed1011f9968506614fbf95e71c5e25fcf7af73b49540d75adac",
+                "rng": "4c081180e514e61c036d3194fd2b20d3e876f4394281fa3c75a772e20798a505",
+                "order": [
+                  11,
+                  17,
+                  16,
+                  9,
+                  6,
+                  3,
+                  5,
+                  1,
+                  8,
+                  14,
+                  18,
+                  7,
+                  12,
+                  2,
+                  0,
+                  15,
+                  4,
+                  10,
+                  19,
+                  13
+                ],
+                "f1": 0.04,
+                "train_loss": 1.7010169267654418,
+                "val_loss": 1.5153448581695557,
+                "confusion_matrix": [
+                  [
+                    0,
+                    0,
+                    1,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ]
+                ],
+                "early_stopping": {
+                  "bad_epochs": 1,
+                  "best_epoch": 1,
+                  "best_score": 0.06666666666666668,
+                  "improved": false,
+                  "stop": false
+                }
+              },
+              {
+                "epoch": 3,
+                "model": "c1ed9b96559a9001f8c5eb61ed07b310e5d02fc786d763fc6b75028ac9c9aa5b",
+                "adam": "bdbd0d79fc97d820edb90ab41eb5a5857f81704c6f44a0114e7668b167c4b7d8",
+                "scheduler": "20f11f7201afefd5052a07154111a6ae57401573978d64379da9bd13a8a7ecc0",
+                "rng": "472f1da2e11f34f31d9e994899812cd126d9054dde56c60af32cf6adfbac2906",
+                "order": [
+                  3,
+                  1,
+                  18,
+                  9,
+                  2,
+                  12,
+                  16,
+                  11,
+                  14,
+                  7,
+                  13,
+                  15,
+                  19,
+                  10,
+                  17,
+                  5,
+                  6,
+                  4,
+                  0,
+                  8
+                ],
+                "f1": 0.19047619047619047,
+                "train_loss": 1.5751399278640748,
+                "val_loss": 1.4856365323066711,
+                "confusion_matrix": [
+                  [
+                    0,
+                    0,
+                    1,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    2,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ]
+                ],
+                "early_stopping": {
+                  "bad_epochs": 0,
+                  "best_epoch": 3,
+                  "best_score": 0.19047619047619047,
+                  "improved": true,
+                  "stop": false
+                }
+              }
+            ]
+          },
+          "chain": {
+            "epoch": 3,
+            "last_loaded": true,
+            "last_sha256": "b9cd4c2a7df94ee933e0ed3be5a2157653c92cca5944659df610c0787f48274d"
+          }
+        },
+        "after_run_approval": {
+          "crash": {
+            "command": [
+              "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+              "-B",
+              "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+              "--matrix-id",
+              "round25b-20261201-191547-ca2d60-retry_after_run_approval",
+              "--phase",
+              "after_run_approval",
+              "--batch-delay",
+              "0.1"
+            ],
+            "native_exit_code": 69,
+            "pid": 276244,
+            "stdout": "round25b-20261201-191547-ca2d60-retry_after_run_approval/operator-f504d8145f.stdout.log",
+            "stderr": "round25b-20261201-191547-ca2d60-retry_after_run_approval/operator-f504d8145f.stderr.log",
+            "stdout_tail": "",
+            "stderr_tail": ""
+          },
+          "recovery": {
+            "command": [
+              "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+              "-B",
+              "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+              "--matrix-id",
+              "round25b-20261201-191547-ca2d60-retry_after_run_approval"
+            ],
+            "native_exit_code": 0,
+            "pid": 296152,
+            "stdout": "round25b-20261201-191547-ca2d60-retry_after_run_approval/operator-8e79a5f126.stdout.log",
+            "stderr": "round25b-20261201-191547-ca2d60-retry_after_run_approval/operator-8e79a5f126.stderr.log",
+            "stdout_tail": "{\"status\": \"FAILED\", \"matrix\": \"C:\\\\Users\\\\23646\\\\Desktop\\\\\\u5404\\u79cd\\u6539\\u7a3f\\\\ILiPar\\\\24_formal_training_engine\\\\outputs\\\\round25b-20261201-191547-ca2d60-retry_after_run_approval\"}\n",
+            "stderr_tail": ""
+          },
+          "evidence": {
+            "run_status": "COMPLETE",
+            "completed_epoch": 3,
+            "last_sha256": "b9cd4c2a7df94ee933e0ed3be5a2157653c92cca5944659df610c0787f48274d",
+            "head_commit_sha256": "340c1c071e6647fe487ffed99b9d1dc74192d080af264211846f291d796ce58f",
+            "attempt": {
+              "attempt_id": "7a810eac3bf046bfa212c168e5f9bb3c",
+              "code_sha": "d1c7ddec0fc999d6b32880f446088e68085132e7",
+              "experiment_id": "DWPar-20261128",
+              "finished_utc": "2026-12-01T11:16:44.950737+00:00",
+              "launch_committed": true,
+              "matrix_id": "round25b-20261201-191547-ca2d60-retry_after_run_approval",
+              "native_returncode": 0,
+              "pid": 307856,
+              "previous_attempt": "2f251151acff4aa78496d56bd6c5a201",
+              "proposal_sha": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+              "started_utc": "2026-12-01T11:16:40.948003+00:00",
+              "status": "COMPLETE",
+              "stderr": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-retry_after_run_approval\\logs\\DWPar-20261128.stderr.log",
+              "stdout": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-retry_after_run_approval\\logs\\DWPar-20261128.stdout.log",
+              "updated_utc": "2026-12-01T11:16:44.951861+00:00"
+            },
+            "worker_starts": 2,
+            "worker_activations": 2,
+            "worker_pids": [
+              306024,
+              302448
+            ],
+            "attempt_ids": [
+              "2f251151acff4aa78496d56bd6c5a201",
+              "7a810eac3bf046bfa212c168e5f9bb3c"
+            ],
+            "epoch_rows": 3,
+            "epoch_metrics": [
+              {
+                "epoch": 1,
+                "model": "53a979edbfb5989a6d50cf544c7bf5dd8db6cb6ae3c1e295b3d3178f3cedb4e3",
+                "adam": "494b89328c371152b7369338a48201ee90f83ce10ba86259ef23f9981bbb8dd6",
+                "scheduler": "2defe3997b00eaca7b79f7cd4647ee20881285098c9039e0dfb52a3d44e60f96",
+                "rng": "e5d7e7bc23ae032542377399da3a690ba6f97085673c5c9ae31f2004ebc6d403",
+                "order": [
+                  1,
+                  5,
+                  14,
+                  11,
+                  6,
+                  17,
+                  3,
+                  18,
+                  2,
+                  10,
+                  0,
+                  15,
+                  9,
+                  4,
+                  8,
+                  12,
+                  19,
+                  16,
+                  13,
+                  7
+                ],
+                "f1": 0.06666666666666668,
+                "train_loss": 1.6706272125244142,
+                "val_loss": 1.5909150838851929,
+                "confusion_matrix": [
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ]
+                ],
+                "early_stopping": {
+                  "bad_epochs": 0,
+                  "best_epoch": 1,
+                  "best_score": 0.06666666666666668,
+                  "improved": true,
+                  "stop": false
+                }
+              },
+              {
+                "epoch": 2,
+                "model": "4c709722426affa2258dffd4d21f129a9a65e50f9078f73c542abc7a7086168e",
+                "adam": "4a74794dc69eeb86c5acc57ad92e398cea9f1116b4997b0db851e9ff2c3eb893",
+                "scheduler": "90f5add3335cbed1011f9968506614fbf95e71c5e25fcf7af73b49540d75adac",
+                "rng": "4c081180e514e61c036d3194fd2b20d3e876f4394281fa3c75a772e20798a505",
+                "order": [
+                  11,
+                  17,
+                  16,
+                  9,
+                  6,
+                  3,
+                  5,
+                  1,
+                  8,
+                  14,
+                  18,
+                  7,
+                  12,
+                  2,
+                  0,
+                  15,
+                  4,
+                  10,
+                  19,
+                  13
+                ],
+                "f1": 0.04,
+                "train_loss": 1.7010169267654418,
+                "val_loss": 1.5153448581695557,
+                "confusion_matrix": [
+                  [
+                    0,
+                    0,
+                    1,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ]
+                ],
+                "early_stopping": {
+                  "bad_epochs": 1,
+                  "best_epoch": 1,
+                  "best_score": 0.06666666666666668,
+                  "improved": false,
+                  "stop": false
+                }
+              },
+              {
+                "epoch": 3,
+                "model": "c1ed9b96559a9001f8c5eb61ed07b310e5d02fc786d763fc6b75028ac9c9aa5b",
+                "adam": "bdbd0d79fc97d820edb90ab41eb5a5857f81704c6f44a0114e7668b167c4b7d8",
+                "scheduler": "20f11f7201afefd5052a07154111a6ae57401573978d64379da9bd13a8a7ecc0",
+                "rng": "472f1da2e11f34f31d9e994899812cd126d9054dde56c60af32cf6adfbac2906",
+                "order": [
+                  3,
+                  1,
+                  18,
+                  9,
+                  2,
+                  12,
+                  16,
+                  11,
+                  14,
+                  7,
+                  13,
+                  15,
+                  19,
+                  10,
+                  17,
+                  5,
+                  6,
+                  4,
+                  0,
+                  8
+                ],
+                "f1": 0.19047619047619047,
+                "train_loss": 1.5751399278640748,
+                "val_loss": 1.4856365323066711,
+                "confusion_matrix": [
+                  [
+                    0,
+                    0,
+                    1,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    2,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ]
+                ],
+                "early_stopping": {
+                  "bad_epochs": 0,
+                  "best_epoch": 3,
+                  "best_score": 0.19047619047619047,
+                  "improved": true,
+                  "stop": false
+                }
+              }
+            ]
+          },
+          "chain": {
+            "epoch": 3,
+            "last_loaded": true,
+            "last_sha256": "b9cd4c2a7df94ee933e0ed3be5a2157653c92cca5944659df610c0787f48274d"
+          }
+        },
+        "after_attempt_start": {
+          "crash": {
+            "command": [
+              "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+              "-B",
+              "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+              "--matrix-id",
+              "round25b-20261201-191547-ca2d60-retry_after_attempt_start",
+              "--phase",
+              "after_attempt_start",
+              "--batch-delay",
+              "0.1"
+            ],
+            "native_exit_code": 70,
+            "pid": 283948,
+            "stdout": "round25b-20261201-191547-ca2d60-retry_after_attempt_start/operator-4b42af25bd.stdout.log",
+            "stderr": "round25b-20261201-191547-ca2d60-retry_after_attempt_start/operator-4b42af25bd.stderr.log",
+            "stdout_tail": "",
+            "stderr_tail": ""
+          },
+          "recovery": {
+            "command": [
+              "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+              "-B",
+              "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+              "--matrix-id",
+              "round25b-20261201-191547-ca2d60-retry_after_attempt_start"
+            ],
+            "native_exit_code": 0,
+            "pid": 278872,
+            "stdout": "round25b-20261201-191547-ca2d60-retry_after_attempt_start/operator-25937ab061.stdout.log",
+            "stderr": "round25b-20261201-191547-ca2d60-retry_after_attempt_start/operator-25937ab061.stderr.log",
+            "stdout_tail": "{\"status\": \"FAILED\", \"matrix\": \"C:\\\\Users\\\\23646\\\\Desktop\\\\\\u5404\\u79cd\\u6539\\u7a3f\\\\ILiPar\\\\24_formal_training_engine\\\\outputs\\\\round25b-20261201-191547-ca2d60-retry_after_attempt_start\"}\n",
+            "stderr_tail": ""
+          },
+          "evidence": {
+            "run_status": "COMPLETE",
+            "completed_epoch": 3,
+            "last_sha256": "b9cd4c2a7df94ee933e0ed3be5a2157653c92cca5944659df610c0787f48274d",
+            "head_commit_sha256": "24f10082148a3a44e78594dde58b4dc624e1a5aad1fedd3d37b1810cea11efbe",
+            "attempt": {
+              "attempt_id": "aeb98c3f9bbc479998c0922f03464ce5",
+              "code_sha": "d1c7ddec0fc999d6b32880f446088e68085132e7",
+              "experiment_id": "DWPar-20261128",
+              "finished_utc": "2026-12-01T11:16:49.647123+00:00",
+              "launch_committed": true,
+              "matrix_id": "round25b-20261201-191547-ca2d60-retry_after_attempt_start",
+              "native_returncode": 0,
+              "pid": 274612,
+              "previous_attempt": "82538944aae04ef88706a46c09194ae9",
+              "proposal_sha": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+              "started_utc": "2026-12-01T11:16:45.531590+00:00",
+              "status": "COMPLETE",
+              "stderr": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-retry_after_attempt_start\\logs\\DWPar-20261128.stderr.log",
+              "stdout": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-retry_after_attempt_start\\logs\\DWPar-20261128.stdout.log",
+              "updated_utc": "2026-12-01T11:16:49.647123+00:00"
+            },
+            "worker_starts": 2,
+            "worker_activations": 2,
+            "worker_pids": [
+              306024,
+              265872
+            ],
+            "attempt_ids": [
+              "2f251151acff4aa78496d56bd6c5a201",
+              "aeb98c3f9bbc479998c0922f03464ce5"
+            ],
+            "epoch_rows": 3,
+            "epoch_metrics": [
+              {
+                "epoch": 1,
+                "model": "53a979edbfb5989a6d50cf544c7bf5dd8db6cb6ae3c1e295b3d3178f3cedb4e3",
+                "adam": "494b89328c371152b7369338a48201ee90f83ce10ba86259ef23f9981bbb8dd6",
+                "scheduler": "2defe3997b00eaca7b79f7cd4647ee20881285098c9039e0dfb52a3d44e60f96",
+                "rng": "e5d7e7bc23ae032542377399da3a690ba6f97085673c5c9ae31f2004ebc6d403",
+                "order": [
+                  1,
+                  5,
+                  14,
+                  11,
+                  6,
+                  17,
+                  3,
+                  18,
+                  2,
+                  10,
+                  0,
+                  15,
+                  9,
+                  4,
+                  8,
+                  12,
+                  19,
+                  16,
+                  13,
+                  7
+                ],
+                "f1": 0.06666666666666668,
+                "train_loss": 1.6706272125244142,
+                "val_loss": 1.5909150838851929,
+                "confusion_matrix": [
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ]
+                ],
+                "early_stopping": {
+                  "bad_epochs": 0,
+                  "best_epoch": 1,
+                  "best_score": 0.06666666666666668,
+                  "improved": true,
+                  "stop": false
+                }
+              },
+              {
+                "epoch": 2,
+                "model": "4c709722426affa2258dffd4d21f129a9a65e50f9078f73c542abc7a7086168e",
+                "adam": "4a74794dc69eeb86c5acc57ad92e398cea9f1116b4997b0db851e9ff2c3eb893",
+                "scheduler": "90f5add3335cbed1011f9968506614fbf95e71c5e25fcf7af73b49540d75adac",
+                "rng": "4c081180e514e61c036d3194fd2b20d3e876f4394281fa3c75a772e20798a505",
+                "order": [
+                  11,
+                  17,
+                  16,
+                  9,
+                  6,
+                  3,
+                  5,
+                  1,
+                  8,
+                  14,
+                  18,
+                  7,
+                  12,
+                  2,
+                  0,
+                  15,
+                  4,
+                  10,
+                  19,
+                  13
+                ],
+                "f1": 0.04,
+                "train_loss": 1.7010169267654418,
+                "val_loss": 1.5153448581695557,
+                "confusion_matrix": [
+                  [
+                    0,
+                    0,
+                    1,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ]
+                ],
+                "early_stopping": {
+                  "bad_epochs": 1,
+                  "best_epoch": 1,
+                  "best_score": 0.06666666666666668,
+                  "improved": false,
+                  "stop": false
+                }
+              },
+              {
+                "epoch": 3,
+                "model": "c1ed9b96559a9001f8c5eb61ed07b310e5d02fc786d763fc6b75028ac9c9aa5b",
+                "adam": "bdbd0d79fc97d820edb90ab41eb5a5857f81704c6f44a0114e7668b167c4b7d8",
+                "scheduler": "20f11f7201afefd5052a07154111a6ae57401573978d64379da9bd13a8a7ecc0",
+                "rng": "472f1da2e11f34f31d9e994899812cd126d9054dde56c60af32cf6adfbac2906",
+                "order": [
+                  3,
+                  1,
+                  18,
+                  9,
+                  2,
+                  12,
+                  16,
+                  11,
+                  14,
+                  7,
+                  13,
+                  15,
+                  19,
+                  10,
+                  17,
+                  5,
+                  6,
+                  4,
+                  0,
+                  8
+                ],
+                "f1": 0.19047619047619047,
+                "train_loss": 1.5751399278640748,
+                "val_loss": 1.4856365323066711,
+                "confusion_matrix": [
+                  [
+                    0,
+                    0,
+                    1,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    2,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ]
+                ],
+                "early_stopping": {
+                  "bad_epochs": 0,
+                  "best_epoch": 3,
+                  "best_score": 0.19047619047619047,
+                  "improved": true,
+                  "stop": false
+                }
+              }
+            ]
+          },
+          "chain": {
+            "epoch": 3,
+            "last_loaded": true,
+            "last_sha256": "b9cd4c2a7df94ee933e0ed3be5a2157653c92cca5944659df610c0787f48274d"
+          }
+        },
+        "before_popen": {
+          "crash": {
+            "command": [
+              "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+              "-B",
+              "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+              "--matrix-id",
+              "round25b-20261201-191547-ca2d60-retry_before_popen",
+              "--phase",
+              "before_popen",
+              "--batch-delay",
+              "0.1"
+            ],
+            "native_exit_code": 71,
+            "pid": 298828,
+            "stdout": "round25b-20261201-191547-ca2d60-retry_before_popen/operator-d8b070f1d4.stdout.log",
+            "stderr": "round25b-20261201-191547-ca2d60-retry_before_popen/operator-d8b070f1d4.stderr.log",
+            "stdout_tail": "",
+            "stderr_tail": ""
+          },
+          "recovery": {
+            "command": [
+              "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+              "-B",
+              "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+              "--matrix-id",
+              "round25b-20261201-191547-ca2d60-retry_before_popen"
+            ],
+            "native_exit_code": 0,
+            "pid": 279944,
+            "stdout": "round25b-20261201-191547-ca2d60-retry_before_popen/operator-70ae0c60a0.stdout.log",
+            "stderr": "round25b-20261201-191547-ca2d60-retry_before_popen/operator-70ae0c60a0.stderr.log",
+            "stdout_tail": "{\"status\": \"FAILED\", \"matrix\": \"C:\\\\Users\\\\23646\\\\Desktop\\\\\\u5404\\u79cd\\u6539\\u7a3f\\\\ILiPar\\\\24_formal_training_engine\\\\outputs\\\\round25b-20261201-191547-ca2d60-retry_before_popen\"}\n",
+            "stderr_tail": ""
+          },
+          "evidence": {
+            "run_status": "COMPLETE",
+            "completed_epoch": 3,
+            "last_sha256": "b9cd4c2a7df94ee933e0ed3be5a2157653c92cca5944659df610c0787f48274d",
+            "head_commit_sha256": "245f5f9b7cbcb7a646b7818b019f191262e6a0928cec11cf220750414b7121e4",
+            "attempt": {
+              "attempt_id": "22eb34bbb70d489d9938df888b4f4b19",
+              "code_sha": "d1c7ddec0fc999d6b32880f446088e68085132e7",
+              "experiment_id": "DWPar-20261128",
+              "finished_utc": "2026-12-01T11:16:54.362779+00:00",
+              "launch_committed": true,
+              "matrix_id": "round25b-20261201-191547-ca2d60-retry_before_popen",
+              "native_returncode": 0,
+              "pid": 286360,
+              "previous_attempt": "9e1b533018d646f9bbe435fe15c2c00f",
+              "proposal_sha": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+              "started_utc": "2026-12-01T11:16:50.221409+00:00",
+              "status": "COMPLETE",
+              "stderr": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-retry_before_popen\\logs\\DWPar-20261128.stderr.log",
+              "stdout": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-retry_before_popen\\logs\\DWPar-20261128.stdout.log",
+              "updated_utc": "2026-12-01T11:16:54.362779+00:00"
+            },
+            "worker_starts": 2,
+            "worker_activations": 2,
+            "worker_pids": [
+              285316,
+              306024
+            ],
+            "attempt_ids": [
+              "22eb34bbb70d489d9938df888b4f4b19",
+              "2f251151acff4aa78496d56bd6c5a201"
+            ],
+            "epoch_rows": 3,
+            "epoch_metrics": [
+              {
+                "epoch": 1,
+                "model": "53a979edbfb5989a6d50cf544c7bf5dd8db6cb6ae3c1e295b3d3178f3cedb4e3",
+                "adam": "494b89328c371152b7369338a48201ee90f83ce10ba86259ef23f9981bbb8dd6",
+                "scheduler": "2defe3997b00eaca7b79f7cd4647ee20881285098c9039e0dfb52a3d44e60f96",
+                "rng": "e5d7e7bc23ae032542377399da3a690ba6f97085673c5c9ae31f2004ebc6d403",
+                "order": [
+                  1,
+                  5,
+                  14,
+                  11,
+                  6,
+                  17,
+                  3,
+                  18,
+                  2,
+                  10,
+                  0,
+                  15,
+                  9,
+                  4,
+                  8,
+                  12,
+                  19,
+                  16,
+                  13,
+                  7
+                ],
+                "f1": 0.06666666666666668,
+                "train_loss": 1.6706272125244142,
+                "val_loss": 1.5909150838851929,
+                "confusion_matrix": [
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ]
+                ],
+                "early_stopping": {
+                  "bad_epochs": 0,
+                  "best_epoch": 1,
+                  "best_score": 0.06666666666666668,
+                  "improved": true,
+                  "stop": false
+                }
+              },
+              {
+                "epoch": 2,
+                "model": "4c709722426affa2258dffd4d21f129a9a65e50f9078f73c542abc7a7086168e",
+                "adam": "4a74794dc69eeb86c5acc57ad92e398cea9f1116b4997b0db851e9ff2c3eb893",
+                "scheduler": "90f5add3335cbed1011f9968506614fbf95e71c5e25fcf7af73b49540d75adac",
+                "rng": "4c081180e514e61c036d3194fd2b20d3e876f4394281fa3c75a772e20798a505",
+                "order": [
+                  11,
+                  17,
+                  16,
+                  9,
+                  6,
+                  3,
+                  5,
+                  1,
+                  8,
+                  14,
+                  18,
+                  7,
+                  12,
+                  2,
+                  0,
+                  15,
+                  4,
+                  10,
+                  19,
+                  13
+                ],
+                "f1": 0.04,
+                "train_loss": 1.7010169267654418,
+                "val_loss": 1.5153448581695557,
+                "confusion_matrix": [
+                  [
+                    0,
+                    0,
+                    1,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ]
+                ],
+                "early_stopping": {
+                  "bad_epochs": 1,
+                  "best_epoch": 1,
+                  "best_score": 0.06666666666666668,
+                  "improved": false,
+                  "stop": false
+                }
+              },
+              {
+                "epoch": 3,
+                "model": "c1ed9b96559a9001f8c5eb61ed07b310e5d02fc786d763fc6b75028ac9c9aa5b",
+                "adam": "bdbd0d79fc97d820edb90ab41eb5a5857f81704c6f44a0114e7668b167c4b7d8",
+                "scheduler": "20f11f7201afefd5052a07154111a6ae57401573978d64379da9bd13a8a7ecc0",
+                "rng": "472f1da2e11f34f31d9e994899812cd126d9054dde56c60af32cf6adfbac2906",
+                "order": [
+                  3,
+                  1,
+                  18,
+                  9,
+                  2,
+                  12,
+                  16,
+                  11,
+                  14,
+                  7,
+                  13,
+                  15,
+                  19,
+                  10,
+                  17,
+                  5,
+                  6,
+                  4,
+                  0,
+                  8
+                ],
+                "f1": 0.19047619047619047,
+                "train_loss": 1.5751399278640748,
+                "val_loss": 1.4856365323066711,
+                "confusion_matrix": [
+                  [
+                    0,
+                    0,
+                    1,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    2,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ]
+                ],
+                "early_stopping": {
+                  "bad_epochs": 0,
+                  "best_epoch": 3,
+                  "best_score": 0.19047619047619047,
+                  "improved": true,
+                  "stop": false
+                }
+              }
+            ]
+          },
+          "chain": {
+            "epoch": 3,
+            "last_loaded": true,
+            "last_sha256": "b9cd4c2a7df94ee933e0ed3be5a2157653c92cca5944659df610c0787f48274d"
+          }
+        },
+        "after_popen": {
+          "crash": {
+            "command": [
+              "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+              "-B",
+              "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+              "--matrix-id",
+              "round25b-20261201-191547-ca2d60-retry_after_popen",
+              "--phase",
+              "after_popen",
+              "--batch-delay",
+              "0.1"
+            ],
+            "native_exit_code": 72,
+            "pid": 304336,
+            "stdout": "round25b-20261201-191547-ca2d60-retry_after_popen/operator-7946398450.stdout.log",
+            "stderr": "round25b-20261201-191547-ca2d60-retry_after_popen/operator-7946398450.stderr.log",
+            "stdout_tail": "",
+            "stderr_tail": ""
+          },
+          "recovery": {
+            "command": [
+              "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+              "-B",
+              "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+              "--matrix-id",
+              "round25b-20261201-191547-ca2d60-retry_after_popen"
+            ],
+            "native_exit_code": 0,
+            "pid": 307276,
+            "stdout": "round25b-20261201-191547-ca2d60-retry_after_popen/operator-2b96ae5e2c.stdout.log",
+            "stderr": "round25b-20261201-191547-ca2d60-retry_after_popen/operator-2b96ae5e2c.stderr.log",
+            "stdout_tail": "{\"status\": \"FAILED\", \"matrix\": \"C:\\\\Users\\\\23646\\\\Desktop\\\\\\u5404\\u79cd\\u6539\\u7a3f\\\\ILiPar\\\\24_formal_training_engine\\\\outputs\\\\round25b-20261201-191547-ca2d60-retry_after_popen\"}\n",
+            "stderr_tail": ""
+          },
+          "evidence": {
+            "run_status": "COMPLETE",
+            "completed_epoch": 3,
+            "last_sha256": "b9cd4c2a7df94ee933e0ed3be5a2157653c92cca5944659df610c0787f48274d",
+            "head_commit_sha256": "45f358d76dfebe6af69470d97c047586700fe81861dcac0c571b423e5db0ce57",
+            "attempt": {
+              "attempt_id": "5c6b7f8fd12840b78fca03f52c3db6d9",
+              "code_sha": "d1c7ddec0fc999d6b32880f446088e68085132e7",
+              "experiment_id": "DWPar-20261128",
+              "finished_utc": "2026-12-01T11:16:59.037018+00:00",
+              "launch_committed": true,
+              "matrix_id": "round25b-20261201-191547-ca2d60-retry_after_popen",
+              "native_returncode": 0,
+              "pid": 306416,
+              "previous_attempt": "58cd603e6bcc4349b1093a6026ae6801",
+              "proposal_sha": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+              "started_utc": "2026-12-01T11:16:55.047463+00:00",
+              "status": "COMPLETE",
+              "stderr": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-retry_after_popen\\logs\\DWPar-20261128.stderr.log",
+              "stdout": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-retry_after_popen\\logs\\DWPar-20261128.stdout.log",
+              "updated_utc": "2026-12-01T11:16:59.038105+00:00"
+            },
+            "worker_starts": 3,
+            "worker_activations": 2,
+            "worker_pids": [
+              306024,
+              268924,
+              284604
+            ],
+            "attempt_ids": [
+              "2f251151acff4aa78496d56bd6c5a201",
+              "58cd603e6bcc4349b1093a6026ae6801",
+              "5c6b7f8fd12840b78fca03f52c3db6d9"
+            ],
+            "epoch_rows": 3,
+            "epoch_metrics": [
+              {
+                "epoch": 1,
+                "model": "53a979edbfb5989a6d50cf544c7bf5dd8db6cb6ae3c1e295b3d3178f3cedb4e3",
+                "adam": "494b89328c371152b7369338a48201ee90f83ce10ba86259ef23f9981bbb8dd6",
+                "scheduler": "2defe3997b00eaca7b79f7cd4647ee20881285098c9039e0dfb52a3d44e60f96",
+                "rng": "e5d7e7bc23ae032542377399da3a690ba6f97085673c5c9ae31f2004ebc6d403",
+                "order": [
+                  1,
+                  5,
+                  14,
+                  11,
+                  6,
+                  17,
+                  3,
+                  18,
+                  2,
+                  10,
+                  0,
+                  15,
+                  9,
+                  4,
+                  8,
+                  12,
+                  19,
+                  16,
+                  13,
+                  7
+                ],
+                "f1": 0.06666666666666668,
+                "train_loss": 1.6706272125244142,
+                "val_loss": 1.5909150838851929,
+                "confusion_matrix": [
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ]
+                ],
+                "early_stopping": {
+                  "bad_epochs": 0,
+                  "best_epoch": 1,
+                  "best_score": 0.06666666666666668,
+                  "improved": true,
+                  "stop": false
+                }
+              },
+              {
+                "epoch": 2,
+                "model": "4c709722426affa2258dffd4d21f129a9a65e50f9078f73c542abc7a7086168e",
+                "adam": "4a74794dc69eeb86c5acc57ad92e398cea9f1116b4997b0db851e9ff2c3eb893",
+                "scheduler": "90f5add3335cbed1011f9968506614fbf95e71c5e25fcf7af73b49540d75adac",
+                "rng": "4c081180e514e61c036d3194fd2b20d3e876f4394281fa3c75a772e20798a505",
+                "order": [
+                  11,
+                  17,
+                  16,
+                  9,
+                  6,
+                  3,
+                  5,
+                  1,
+                  8,
+                  14,
+                  18,
+                  7,
+                  12,
+                  2,
+                  0,
+                  15,
+                  4,
+                  10,
+                  19,
+                  13
+                ],
+                "f1": 0.04,
+                "train_loss": 1.7010169267654418,
+                "val_loss": 1.5153448581695557,
+                "confusion_matrix": [
+                  [
+                    0,
+                    0,
+                    1,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ]
+                ],
+                "early_stopping": {
+                  "bad_epochs": 1,
+                  "best_epoch": 1,
+                  "best_score": 0.06666666666666668,
+                  "improved": false,
+                  "stop": false
+                }
+              },
+              {
+                "epoch": 3,
+                "model": "c1ed9b96559a9001f8c5eb61ed07b310e5d02fc786d763fc6b75028ac9c9aa5b",
+                "adam": "bdbd0d79fc97d820edb90ab41eb5a5857f81704c6f44a0114e7668b167c4b7d8",
+                "scheduler": "20f11f7201afefd5052a07154111a6ae57401573978d64379da9bd13a8a7ecc0",
+                "rng": "472f1da2e11f34f31d9e994899812cd126d9054dde56c60af32cf6adfbac2906",
+                "order": [
+                  3,
+                  1,
+                  18,
+                  9,
+                  2,
+                  12,
+                  16,
+                  11,
+                  14,
+                  7,
+                  13,
+                  15,
+                  19,
+                  10,
+                  17,
+                  5,
+                  6,
+                  4,
+                  0,
+                  8
+                ],
+                "f1": 0.19047619047619047,
+                "train_loss": 1.5751399278640748,
+                "val_loss": 1.4856365323066711,
+                "confusion_matrix": [
+                  [
+                    0,
+                    0,
+                    1,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    2,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ]
+                ],
+                "early_stopping": {
+                  "bad_epochs": 0,
+                  "best_epoch": 3,
+                  "best_score": 0.19047619047619047,
+                  "improved": true,
+                  "stop": false
+                }
+              }
+            ]
+          },
+          "chain": {
+            "epoch": 3,
+            "last_loaded": true,
+            "last_sha256": "b9cd4c2a7df94ee933e0ed3be5a2157653c92cca5944659df610c0787f48274d"
+          }
+        },
+        "after_pid": {
+          "crash": {
+            "command": [
+              "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+              "-B",
+              "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+              "--matrix-id",
+              "round25b-20261201-191547-ca2d60-retry_after_pid",
+              "--phase",
+              "after_pid",
+              "--batch-delay",
+              "0.1"
+            ],
+            "native_exit_code": 73,
+            "pid": 276508,
+            "stdout": "round25b-20261201-191547-ca2d60-retry_after_pid/operator-d55820c884.stdout.log",
+            "stderr": "round25b-20261201-191547-ca2d60-retry_after_pid/operator-d55820c884.stderr.log",
+            "stdout_tail": "",
+            "stderr_tail": ""
+          },
+          "recovery": {
+            "command": [
+              "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+              "-B",
+              "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\25_formal_training_integration\\tests\\synthetic_integrated_manager.py",
+              "--matrix-id",
+              "round25b-20261201-191547-ca2d60-retry_after_pid"
+            ],
+            "native_exit_code": 0,
+            "pid": 304548,
+            "stdout": "round25b-20261201-191547-ca2d60-retry_after_pid/operator-d012555574.stdout.log",
+            "stderr": "round25b-20261201-191547-ca2d60-retry_after_pid/operator-d012555574.stderr.log",
+            "stdout_tail": "{\"status\": \"COMPLETE\", \"matrix\": \"C:\\\\Users\\\\23646\\\\Desktop\\\\\\u5404\\u79cd\\u6539\\u7a3f\\\\ILiPar\\\\24_formal_training_engine\\\\outputs\\\\round25b-20261201-191547-ca2d60-retry_after_pid\"}\n",
+            "stderr_tail": ""
+          },
+          "evidence": {
+            "run_status": "COMPLETE",
+            "completed_epoch": 3,
+            "last_sha256": "b9cd4c2a7df94ee933e0ed3be5a2157653c92cca5944659df610c0787f48274d",
+            "head_commit_sha256": "d2e57123cb5019f1f3399133a4be606aac67fb35f342272c0f631fe00a24d36d",
+            "attempt": {
+              "attempt_id": "3e79bed1e8a346828e82b166af4b62be",
+              "code_sha": "d1c7ddec0fc999d6b32880f446088e68085132e7",
+              "experiment_id": "DWPar-20261128",
+              "launch_committed": true,
+              "matrix_id": "round25b-20261201-191547-ca2d60-retry_after_pid",
+              "pid": 268156,
+              "previous_attempt": "2f251151acff4aa78496d56bd6c5a201",
+              "proposal_sha": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+              "recovery": "manager_died_after_worker_completion",
+              "started_utc": "2026-12-01T11:16:59.308991+00:00",
+              "status": "COMPLETE",
+              "stderr": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-retry_after_pid\\logs\\DWPar-20261128.stderr.log",
+              "stdout": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\round25b-20261201-191547-ca2d60-retry_after_pid\\logs\\DWPar-20261128.stdout.log",
+              "updated_utc": "2026-12-01T11:17:03.636356+00:00"
+            },
+            "worker_starts": 2,
+            "worker_activations": 2,
+            "worker_pids": [
+              306024,
+              307340
+            ],
+            "attempt_ids": [
+              "2f251151acff4aa78496d56bd6c5a201",
+              "3e79bed1e8a346828e82b166af4b62be"
+            ],
+            "epoch_rows": 3,
+            "epoch_metrics": [
+              {
+                "epoch": 1,
+                "model": "53a979edbfb5989a6d50cf544c7bf5dd8db6cb6ae3c1e295b3d3178f3cedb4e3",
+                "adam": "494b89328c371152b7369338a48201ee90f83ce10ba86259ef23f9981bbb8dd6",
+                "scheduler": "2defe3997b00eaca7b79f7cd4647ee20881285098c9039e0dfb52a3d44e60f96",
+                "rng": "e5d7e7bc23ae032542377399da3a690ba6f97085673c5c9ae31f2004ebc6d403",
+                "order": [
+                  1,
+                  5,
+                  14,
+                  11,
+                  6,
+                  17,
+                  3,
+                  18,
+                  2,
+                  10,
+                  0,
+                  15,
+                  9,
+                  4,
+                  8,
+                  12,
+                  19,
+                  16,
+                  13,
+                  7
+                ],
+                "f1": 0.06666666666666668,
+                "train_loss": 1.6706272125244142,
+                "val_loss": 1.5909150838851929,
+                "confusion_matrix": [
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ]
+                ],
+                "early_stopping": {
+                  "bad_epochs": 0,
+                  "best_epoch": 1,
+                  "best_score": 0.06666666666666668,
+                  "improved": true,
+                  "stop": false
+                }
+              },
+              {
+                "epoch": 2,
+                "model": "4c709722426affa2258dffd4d21f129a9a65e50f9078f73c542abc7a7086168e",
+                "adam": "4a74794dc69eeb86c5acc57ad92e398cea9f1116b4997b0db851e9ff2c3eb893",
+                "scheduler": "90f5add3335cbed1011f9968506614fbf95e71c5e25fcf7af73b49540d75adac",
+                "rng": "4c081180e514e61c036d3194fd2b20d3e876f4394281fa3c75a772e20798a505",
+                "order": [
+                  11,
+                  17,
+                  16,
+                  9,
+                  6,
+                  3,
+                  5,
+                  1,
+                  8,
+                  14,
+                  18,
+                  7,
+                  12,
+                  2,
+                  0,
+                  15,
+                  4,
+                  10,
+                  19,
+                  13
+                ],
+                "f1": 0.04,
+                "train_loss": 1.7010169267654418,
+                "val_loss": 1.5153448581695557,
+                "confusion_matrix": [
+                  [
+                    0,
+                    0,
+                    1,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ]
+                ],
+                "early_stopping": {
+                  "bad_epochs": 1,
+                  "best_epoch": 1,
+                  "best_score": 0.06666666666666668,
+                  "improved": false,
+                  "stop": false
+                }
+              },
+              {
+                "epoch": 3,
+                "model": "c1ed9b96559a9001f8c5eb61ed07b310e5d02fc786d763fc6b75028ac9c9aa5b",
+                "adam": "bdbd0d79fc97d820edb90ab41eb5a5857f81704c6f44a0114e7668b167c4b7d8",
+                "scheduler": "20f11f7201afefd5052a07154111a6ae57401573978d64379da9bd13a8a7ecc0",
+                "rng": "472f1da2e11f34f31d9e994899812cd126d9054dde56c60af32cf6adfbac2906",
+                "order": [
+                  3,
+                  1,
+                  18,
+                  9,
+                  2,
+                  12,
+                  16,
+                  11,
+                  14,
+                  7,
+                  13,
+                  15,
+                  19,
+                  10,
+                  17,
+                  5,
+                  6,
+                  4,
+                  0,
+                  8
+                ],
+                "f1": 0.19047619047619047,
+                "train_loss": 1.5751399278640748,
+                "val_loss": 1.4856365323066711,
+                "confusion_matrix": [
+                  [
+                    0,
+                    0,
+                    1,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    2,
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    1,
+                    0,
+                    1,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0,
+                    2,
+                    0
+                  ]
+                ],
+                "early_stopping": {
+                  "bad_epochs": 0,
+                  "best_epoch": 3,
+                  "best_score": 0.19047619047619047,
+                  "improved": true,
+                  "stop": false
+                }
+              }
+            ]
+          },
+          "chain": {
+            "epoch": 3,
+            "last_loaded": true,
+            "last_sha256": "b9cd4c2a7df94ee933e0ed3be5a2157653c92cca5944659df610c0787f48274d"
+          }
+        }
+      },
+      "pass": true
+    }
+  },
+  "continuous_comparisons": {
+    "pause": "EXACT",
+    "manager_crash": "EXACT",
+    "failed_retry": "EXACT",
+    "mid_epoch_kill": "EXACT"
+  },
+  "finished_utc": "2026-12-01T11:17:03.752998+00:00",
+  "all_passed": true
+}

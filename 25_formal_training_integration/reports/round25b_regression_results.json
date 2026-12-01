@@ -1,0 +1,167 @@
+{
+  "scope": "ROUND25B_SYNTHETIC_ONLY",
+  "baseline_commit": "d1c7ddec0fc999d6b32880f446088e68085132e7",
+  "branch": "research/22-paper-claim-experiment-matrix",
+  "python": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+  "started_utc": "2026-12-01T11:14:06.866926+00:00",
+  "groups": {
+    "round25b_retry": {
+      "command": [
+        "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "25_formal_training_integration/tests",
+        "-p",
+        "test_round25b_retry.py",
+        "-v"
+      ],
+      "native_exit_code": 0,
+      "duration_seconds": 3.625,
+      "test_count": 4,
+      "log_path": "25_formal_training_integration/reports/round25b_round25b_retry.log",
+      "log_sha256": "31ece39a928004ce45c1ac12911c42703562c0d816d51a889cbc87d37a49de26"
+    },
+    "round25a1": {
+      "command": [
+        "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "25_formal_training_integration/tests",
+        "-p",
+        "test_round25a1.py",
+        "-v"
+      ],
+      "native_exit_code": 0,
+      "duration_seconds": 3.672,
+      "test_count": 21,
+      "log_path": "25_formal_training_integration/reports/round25b_round25a1.log",
+      "log_sha256": "a9c3e162c53c7bd72a6833fb23620a66a93892315061e27267ddb2a0e4880bc0"
+    },
+    "round25a": {
+      "command": [
+        "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "25_formal_training_integration/tests",
+        "-p",
+        "test_round25a.py",
+        "-v"
+      ],
+      "native_exit_code": 0,
+      "duration_seconds": 3.906,
+      "test_count": 11,
+      "log_path": "25_formal_training_integration/reports/round25b_round25a.log",
+      "log_sha256": "92baa32e985885af3cfdc6e4eab07b3ee2f1f575b3144103b81b7063e7900233"
+    },
+    "round24a": {
+      "command": [
+        "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "24_formal_training_engine/tests",
+        "-p",
+        "test_stage_a.py",
+        "-v"
+      ],
+      "native_exit_code": 0,
+      "duration_seconds": 8.531,
+      "test_count": 28,
+      "log_path": "25_formal_training_integration/reports/round25b_round24a.log",
+      "log_sha256": "6ec4f1de29a89bc83f4658f0a27a15760224fa47f82c24215cfa869987b85702"
+    },
+    "round24c": {
+      "command": [
+        "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "24_formal_training_engine/stage_b",
+        "-p",
+        "test_round24c_io.py",
+        "-v"
+      ],
+      "native_exit_code": 0,
+      "duration_seconds": 0.453,
+      "test_count": 4,
+      "log_path": "25_formal_training_integration/reports/round25b_round24c.log",
+      "log_sha256": "7ab0fea6e87a99ed2dc41739602e42fdb8406858dc24b16043c090d4f73bd4f6"
+    },
+    "round24b": {
+      "command": [
+        "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+        "-B",
+        "24_formal_training_engine/stage_b/run_stage_b.py"
+      ],
+      "native_exit_code": 0,
+      "duration_seconds": 71.563,
+      "test_count": null,
+      "log_path": "25_formal_training_integration/reports/round25b_round24b.log",
+      "log_sha256": "c620cbbfdda755719c8d5ee50c2423cb1b5b1df5239cf7f08a8ab8d377fafe64",
+      "checks": {
+        "continuous_cuda": true,
+        "cuda_checkpoint_and_resume": true,
+        "abrupt_kill_and_recovery": true,
+        "checkpoint_integrity": true,
+        "cross_process_lock": true,
+        "python_failure_and_explicit_retry": true,
+        "pause_and_resume": true,
+        "windows_background_lifetime": true
+      },
+      "stage_result_sha256": "44f868f78b95ab460afdb5796f48531b1ce1b540a7b49e26061854f6d9d9660c",
+      "ignored_output_dir": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\24_formal_training_engine\\outputs\\stage-b-20261201-191428"
+    }
+  },
+  "protected": {
+    "20_training_protocol_hardening/configs/training_protocol_proposal.json": {
+      "sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "matches_baseline": true
+    },
+    "22_core_ablation/configs/ablation_registry.json": {
+      "sha256": "24a2df0bfe9e086587f5d50b05c6fcb550bc40d6d2d3fdd832cfa6f01495179e",
+      "matches_baseline": true
+    },
+    "11_dataset_builder_pilot/frozen_protocol_v1.json": {
+      "sha256": "c9db29cc33dec430932b7932c597a73f1ca940420511c5c1f54d4d9859c968c6",
+      "matches_baseline": true
+    },
+    "18_independent_training_pipeline/pipeline/data_io.py": {
+      "sha256": "f296a34fbf1d22f8dcb27f997d11ae193073dc372e8c79d6bc07494c1cfba542",
+      "matches_baseline": true
+    },
+    "19_training_chain_validation/r19/early_stopping.py": {
+      "sha256": "4b26e30e8829ef5313e3a5bf392f4145e137fa24ba579b9576eeae8f77471492",
+      "matches_baseline": true
+    },
+    "20_training_protocol_hardening/r20/reproducibility.py": {
+      "sha256": "10269d4548c29aa8cc5c0c361f5fdfe2eb349daa5bae7cf793f4003236c5a4f8",
+      "matches_baseline": true
+    },
+    "21_formal_training_readiness/r21/cuda_resume.py": {
+      "sha256": "c446e54f221851385942954bcc87b07cd11a1086887f90de811d519a925c23f5",
+      "matches_baseline": true
+    },
+    "24_formal_training_engine/configs/engine_policy.json": {
+      "sha256": "5a440ef908be20a19d3ad9c0539ae295b9de22e761abf170f79eb549c821803a",
+      "matches_baseline": true
+    }
+  },
+  "training_authorized": false,
+  "formal_optimizer_steps": 0,
+  "test_png_opened": false,
+  "finished_utc": "2026-12-01T11:15:38.998339+00:00",
+  "all_passed": true
+}

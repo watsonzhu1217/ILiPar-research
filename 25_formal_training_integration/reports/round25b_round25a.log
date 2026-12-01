@@ -1,0 +1,16 @@
+test_01_early_worker_failures_have_independent_ledger (test_round25a.Round25ATests.test_01_early_worker_failures_have_independent_ledger) ... ok
+test_02_retry_is_bound_once_to_failed_attempt (test_round25a.Round25ATests.test_02_retry_is_bound_once_to_failed_attempt) ... ok
+test_03_manager_death_before_run_publication_is_failed_not_planned (test_round25a.Round25ATests.test_03_manager_death_before_run_publication_is_failed_not_planned) ... ok
+test_04_live_worker_lock_rejects_restart (test_round25a.Round25ATests.test_04_live_worker_lock_rejects_restart) ... ok
+test_05_failed_without_run_state_has_queryable_status (test_round25a.Round25ATests.test_05_failed_without_run_state_has_queryable_status) ... ok
+test_06_environment_drift_matrix_and_seed (test_round25a.Round25ATests.test_06_environment_drift_matrix_and_seed) ... ok
+test_07_early_stopping_and_best_have_distinct_epoch_semantics (test_round25a.Round25ATests.test_07_early_stopping_and_best_have_distinct_epoch_semantics) ... ok
+test_08_matrix_child_failure_before_run_requires_bound_retry (test_round25a.Round25ATests.test_08_matrix_child_failure_before_run_requires_bound_retry) ... ok
+test_09_manager_death_after_completed_worker_skips_new_launch (test_round25a.Round25ATests.test_09_manager_death_after_completed_worker_skips_new_launch) ... ok
+test_10_train_val_fixture_never_parses_or_opens_test (test_round25a.Round25ATests.test_10_train_val_fixture_never_parses_or_opens_test) ... ok
+test_11_resume_environment_rejects_without_state_mutation (test_round25a.Round25ATests.test_11_resume_environment_rejects_without_state_mutation) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 1.719s
+
+OK

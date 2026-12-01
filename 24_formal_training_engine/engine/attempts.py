@@ -92,6 +92,7 @@ def approve_retry(matrix_dir, task, code_sha, proposal_sha):
         raise FileExistsError("Retry already approved")
     approval = {"experiment_id": task["experiment_id"], "failed_attempt": entry["attempt_id"],
                 "code_sha": code_sha, "training_config_sha256": proposal_sha,
+                "approval_id": uuid.uuid4().hex,
                 "approved_utc": utc()}
     return write_new_json(directory / "retry_approval.json", approval)
 
@@ -106,6 +107,11 @@ def consume_retry(matrix_dir, task, code_sha, proposal_sha):
             approval.get("code_sha") != code_sha,
             approval.get("training_config_sha256") != proposal_sha)):
         raise PermissionError("Retry approval identity mismatch")
-    consumed = directory / f"retry_used-{approval['failed_attempt']}.json"
-    os.replace(directory / "retry_approval.json", consumed)
+    approval_id = approval.get("approval_id")
+    if not isinstance(approval_id, str) or len(approval_id) != 32:
+        raise PermissionError("Retry approval ID missing or invalid")
+    consumed = directory / f"retry_used-{approval_id}.json"
+    if consumed.exists():
+        raise FileExistsError("Retry approval already consumed")
+    os.rename(directory / "retry_approval.json", consumed)
     return consumed
