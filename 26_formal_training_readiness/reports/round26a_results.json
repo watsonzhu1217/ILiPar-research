@@ -1,0 +1,565 @@
+{
+  "scope": "ROUND26A_READ_ONLY_NO_IMAGES",
+  "freeze_commit": "2d36a9ae6f8b1de06ec22e3f3593b0b510575f75",
+  "current_head": "2d36a9ae6f8b1de06ec22e3f3593b0b510575f75",
+  "protocol_version": "ILiPar-B-C-v1.0",
+  "manifest_sha256": "2bbbe75dc762093cc3810dd0455f30adb98fd9ccedc01317270d11a7ee3a842d",
+  "proposal_status": "PROPOSAL_ONLY",
+  "training_authorized": false,
+  "model_count": 13,
+  "task_count": 39,
+  "entrypoint_checks": {
+    "plan_exit_code": 0,
+    "plan_task_count": 39,
+    "plan_status": "PLAN_ONLY",
+    "unauthorized_exit_code": 1,
+    "unauthorized_error_tail": "RuntimeError: Branch, full commit or clean worktree gate failed"
+  },
+  "seeds": [
+    20261128,
+    20261129,
+    20261130
+  ],
+  "pairs_reuse_treatment": true,
+  "train_count": 308995,
+  "val_count": 99466,
+  "batch_size": 16,
+  "max_epochs": 30,
+  "train_batches_per_epoch_task": 19313,
+  "val_batches_per_epoch_task": 6217,
+  "train_batches_max_39": 22596210,
+  "val_batches_max_39": 7273890,
+  "storage_budget": {
+    "estimated_matrix_bytes_with_2x_margin": 3637684452,
+    "required_free_bytes": 6442450944,
+    "available_bytes": 164237316096,
+    "volume_path": "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar",
+    "sufficient": true
+  },
+  "disk_free_bytes": 164237316096,
+  "power_status": {
+    "available": true,
+    "ac_line_status": 1,
+    "battery_percent": 100
+  },
+  "environment": {
+    "python": "3.11.9",
+    "torch": "2.7.1+cu128",
+    "torch_cuda": "12.8",
+    "cudnn": 90701,
+    "gpu_query": "NVIDIA GeForce RTX 5060 Laptop GPU, 573.22, 8151 MiB, 6269 MiB",
+    "powercfg_sleep_query": "鐢垫簮鏂规�� GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (骞宠　)\n  GUID 鍒�鍚�: SCHEME_BALANCED\n  瀛愮粍 GUID: 238c9fa8-0aad-41ed-83f4-97be242c8f20  (鐫＄湢)\n    GUID 鍒�鍚�: SUB_SLEEP\n    鐢垫簮璁剧疆 GUID: 29f6c1db-86da-48c5-9fdb-f2b67b1f44da  (鍦ㄦ�ゆ椂闂村悗鐫＄湢)\n      GUID 鍒�鍚�: STANDBYIDLE\n      鏈�灏忓彲鑳界殑璁剧疆: 0x00000000\n      鏈�澶у彲鑳界殑璁剧疆: 0xffffffff\n      鍙�鑳界殑璁剧疆澧為噺: 0x00000001\n      鍙�鑳界殑璁剧疆鍗曚綅: 绉�\n    褰撳墠浜ゆ祦鐢垫簮璁剧疆绱㈠紩: 0x00000000\n    褰撳墠鐩存祦鐢垫簮璁剧疆绱㈠紩: 0x00000258\n\n    鐢垫簮璁剧疆 GUID: 94ac6d29-73ce-41a6-809f-6363ba21b47e  (鍏佽�告贩鍚堢潯鐪�)\n      GUID 鍒�鍚�: HYBRIDSLEEP\n      鍙�鑳界殑璁剧疆绱㈠紩: 000\n      鍙�鑳界殑璁剧疆鍙嬪ソ鍚嶇О: 鍏抽棴\n      鍙�鑳界殑璁剧疆绱㈠紩: 001\n      鍙�鑳界殑璁剧疆鍙嬪ソ鍚嶇О: 寮�鍚�\n    褰撳墠浜ゆ祦鐢垫簮璁剧疆绱㈠紩: 0x00000001\n    褰撳墠鐩存祦鐢垫簮璁剧疆绱㈠紩: 0x00000001\n\n    鐢垫簮璁剧疆 GUID: 9d7815a6-7ee4-497e-8888-515a05f02364  (鍦ㄦ�ゆ椂闂村悗浼戠湢)\n      GUID 鍒�鍚�: HIBERNATEIDLE\n      鏈�灏忓彲鑳界殑璁剧疆: 0x00000000\n      鏈�澶у彲鑳界殑璁剧疆: 0xffffffff\n      鍙�鑳界殑璁剧疆澧為噺: 0x00000001\n      鍙�鑳界殑璁剧疆鍗曚綅: 绉�\n    褰撳墠浜ゆ祦鐢垫簮璁剧疆绱㈠紩: 0x00000708\n    褰撳墠鐩存祦鐢垫簮璁剧疆绱㈠紩: 0x00000708\n\n    鐢垫簮璁剧疆 GUID: bd3b718a-0680-4d9d-8ab2-e1d2b4ac806d  (鍏佽�镐娇鐢ㄥ敜閱掑畾鏃跺櫒)\n      GUID 鍒�鍚�: RTCWAKE\n      鍙�鑳界殑璁剧疆绱㈠紩: 000\n      鍙�鑳界殑璁剧疆鍙嬪ソ鍚嶇О: 绂佺敤\n      鍙�鑳界殑璁剧疆绱㈠紩: 001\n      鍙�鑳界殑璁剧疆鍙嬪ソ鍚嶇О: 鍚�鐢�\n      鍙�鑳界殑璁剧疆绱㈠紩: 002\n      鍙�鑳界殑璁剧疆鍙嬪ソ鍚嶇О: 浠呴檺閲嶈�佺殑鍞ら啋璁＄畻鍣�\n    褰撳墠浜ゆ祦鐢垫簮璁剧疆绱㈠紩: 0x00000000\n    褰撳墠鐩存祦鐢垫簮璁剧疆绱㈠紩: 0x00000000\n\n"
+  },
+  "time_scenarios_not_measurements": {
+    "optimistic_conditional": {
+      "train_batch_wall_seconds_assumed": 0.025,
+      "val_batch_wall_seconds_assumed": 0.008,
+      "epoch_overhead_seconds_assumed": 20,
+      "all_39_at_30_epochs_hours_conditional": 179.6
+    },
+    "baseline_conditional": {
+      "train_batch_wall_seconds_assumed": 0.08,
+      "val_batch_wall_seconds_assumed": 0.03,
+      "epoch_overhead_seconds_assumed": 60,
+      "all_39_at_30_epochs_hours_conditional": 582.3
+    },
+    "conservative_conditional": {
+      "train_batch_wall_seconds_assumed": 0.25,
+      "val_batch_wall_seconds_assumed": 0.1,
+      "epoch_overhead_seconds_assumed": 180,
+      "all_39_at_30_epochs_hours_conditional": 1829.7
+    }
+  },
+  "protected": {
+    "11_dataset_builder_pilot/frozen_protocol_v1.json": {
+      "sha256": "c9db29cc33dec430932b7932c597a73f1ca940420511c5c1f54d4d9859c968c6",
+      "matches_frozen": true
+    },
+    "18_independent_training_pipeline/configs/model_registry.json": {
+      "sha256": "afc9118a5a5d205f9a26021fac15dd20144f60e440113ffa76482e2d185d9104",
+      "matches_frozen": true
+    },
+    "20_training_protocol_hardening/configs/training_protocol_proposal.json": {
+      "sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "matches_frozen": true
+    },
+    "22_core_ablation/configs/ablation_registry.json": {
+      "sha256": "24a2df0bfe9e086587f5d50b05c6fcb550bc40d6d2d3fdd832cfa6f01495179e",
+      "matches_frozen": true
+    },
+    "24_formal_training_engine/configs/engine_policy.json": {
+      "sha256": "5a440ef908be20a19d3ad9c0539ae295b9de22e761abf170f79eb549c821803a",
+      "matches_frozen": true
+    }
+  },
+  "tasks": [
+    {
+      "experiment_id": "DWPar-20261128",
+      "model": "DWPar",
+      "seed": 20261128,
+      "purpose": "original spatial baseline",
+      "paper_use": "spatial original-vs-improved",
+      "comparison": null,
+      "data_order_seed": 20261128,
+      "source_sha256": "4bd33d83f1a79bf614effc067453db9b2f6fce532994819340a9e2ac1bf04582",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "DWPar-20261129",
+      "model": "DWPar",
+      "seed": 20261129,
+      "purpose": "original spatial baseline",
+      "paper_use": "spatial original-vs-improved",
+      "comparison": null,
+      "data_order_seed": 20261129,
+      "source_sha256": "4bd33d83f1a79bf614effc067453db9b2f6fce532994819340a9e2ac1bf04582",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "DWPar-20261130",
+      "model": "DWPar",
+      "seed": 20261130,
+      "purpose": "original spatial baseline",
+      "paper_use": "spatial original-vs-improved",
+      "comparison": null,
+      "data_order_seed": 20261130,
+      "source_sha256": "4bd33d83f1a79bf614effc067453db9b2f6fce532994819340a9e2ac1bf04582",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "STPar-20261128",
+      "model": "STPar",
+      "seed": 20261128,
+      "purpose": "original spatial-temporal baseline",
+      "paper_use": "combined ST-vs-IST package",
+      "comparison": null,
+      "data_order_seed": 20261128,
+      "source_sha256": "e25ff0c2d14478150699a193afb58b0fb37c2e18f8bc53da5e44e5cdc8e2476d",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "STPar-20261129",
+      "model": "STPar",
+      "seed": 20261129,
+      "purpose": "original spatial-temporal baseline",
+      "paper_use": "combined ST-vs-IST package",
+      "comparison": null,
+      "data_order_seed": 20261129,
+      "source_sha256": "e25ff0c2d14478150699a193afb58b0fb37c2e18f8bc53da5e44e5cdc8e2476d",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "STPar-20261130",
+      "model": "STPar",
+      "seed": 20261130,
+      "purpose": "original spatial-temporal baseline",
+      "paper_use": "combined ST-vs-IST package",
+      "comparison": null,
+      "data_order_seed": 20261130,
+      "source_sha256": "e25ff0c2d14478150699a193afb58b0fb37c2e18f8bc53da5e44e5cdc8e2476d",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "IDWPar_100-20261128",
+      "model": "IDWPar_100",
+      "seed": 20261128,
+      "purpose": "improved spatial treatment for C2",
+      "paper_use": "multi-branch package and C2",
+      "comparison": null,
+      "data_order_seed": 20261128,
+      "source_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "IDWPar_100-20261129",
+      "model": "IDWPar_100",
+      "seed": 20261129,
+      "purpose": "improved spatial treatment for C2",
+      "paper_use": "multi-branch package and C2",
+      "comparison": null,
+      "data_order_seed": 20261129,
+      "source_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "IDWPar_100-20261130",
+      "model": "IDWPar_100",
+      "seed": 20261130,
+      "purpose": "improved spatial treatment for C2",
+      "paper_use": "multi-branch package and C2",
+      "comparison": null,
+      "data_order_seed": 20261130,
+      "source_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "IDWPar_075-20261128",
+      "model": "IDWPar_075",
+      "seed": 20261128,
+      "purpose": "75% registered spatial width",
+      "paper_use": "width-package comparison",
+      "comparison": null,
+      "data_order_seed": 20261128,
+      "source_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "IDWPar_075-20261129",
+      "model": "IDWPar_075",
+      "seed": 20261129,
+      "purpose": "75% registered spatial width",
+      "paper_use": "width-package comparison",
+      "comparison": null,
+      "data_order_seed": 20261129,
+      "source_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "IDWPar_075-20261130",
+      "model": "IDWPar_075",
+      "seed": 20261130,
+      "purpose": "75% registered spatial width",
+      "paper_use": "width-package comparison",
+      "comparison": null,
+      "data_order_seed": 20261130,
+      "source_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "IDWPar_050-20261128",
+      "model": "IDWPar_050",
+      "seed": 20261128,
+      "purpose": "50% registered spatial width",
+      "paper_use": "width-package comparison",
+      "comparison": null,
+      "data_order_seed": 20261128,
+      "source_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "IDWPar_050-20261129",
+      "model": "IDWPar_050",
+      "seed": 20261129,
+      "purpose": "50% registered spatial width",
+      "paper_use": "width-package comparison",
+      "comparison": null,
+      "data_order_seed": 20261129,
+      "source_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "IDWPar_050-20261130",
+      "model": "IDWPar_050",
+      "seed": 20261130,
+      "purpose": "50% registered spatial width",
+      "paper_use": "width-package comparison",
+      "comparison": null,
+      "data_order_seed": 20261130,
+      "source_sha256": "50f50a68563c014083e68c09888bf1d1ef715e9d8e1e84f46a830cb79bbeb148",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "ISTPar_100-20261128",
+      "model": "ISTPar_100",
+      "seed": 20261128,
+      "purpose": "improved temporal treatment for C4",
+      "paper_use": "combined package and C4",
+      "comparison": null,
+      "data_order_seed": 20261128,
+      "source_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "ISTPar_100-20261129",
+      "model": "ISTPar_100",
+      "seed": 20261129,
+      "purpose": "improved temporal treatment for C4",
+      "paper_use": "combined package and C4",
+      "comparison": null,
+      "data_order_seed": 20261129,
+      "source_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "ISTPar_100-20261130",
+      "model": "ISTPar_100",
+      "seed": 20261130,
+      "purpose": "improved temporal treatment for C4",
+      "paper_use": "combined package and C4",
+      "comparison": null,
+      "data_order_seed": 20261130,
+      "source_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "ISTPar_075-20261128",
+      "model": "ISTPar_075",
+      "seed": 20261128,
+      "purpose": "75% registered temporal width",
+      "paper_use": "width-package comparison",
+      "comparison": null,
+      "data_order_seed": 20261128,
+      "source_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "ISTPar_075-20261129",
+      "model": "ISTPar_075",
+      "seed": 20261129,
+      "purpose": "75% registered temporal width",
+      "paper_use": "width-package comparison",
+      "comparison": null,
+      "data_order_seed": 20261129,
+      "source_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "ISTPar_075-20261130",
+      "model": "ISTPar_075",
+      "seed": 20261130,
+      "purpose": "75% registered temporal width",
+      "paper_use": "width-package comparison",
+      "comparison": null,
+      "data_order_seed": 20261130,
+      "source_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "ISTPar_050-20261128",
+      "model": "ISTPar_050",
+      "seed": 20261128,
+      "purpose": "50% registered temporal width",
+      "paper_use": "width-package comparison",
+      "comparison": null,
+      "data_order_seed": 20261128,
+      "source_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "ISTPar_050-20261129",
+      "model": "ISTPar_050",
+      "seed": 20261129,
+      "purpose": "50% registered temporal width",
+      "paper_use": "width-package comparison",
+      "comparison": null,
+      "data_order_seed": 20261129,
+      "source_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "ISTPar_050-20261130",
+      "model": "ISTPar_050",
+      "seed": 20261130,
+      "purpose": "50% registered temporal width",
+      "paper_use": "width-package comparison",
+      "comparison": null,
+      "data_order_seed": 20261130,
+      "source_sha256": "d65b08f3f47df4277fc4bbe1ab928ce33b5bc5596b85dd0205b4b1e27374175f",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "CANet-20261128",
+      "model": "CANet",
+      "seed": 20261128,
+      "purpose": "external comparison baseline",
+      "paper_use": "same-data model comparison",
+      "comparison": null,
+      "data_order_seed": 20261128,
+      "source_sha256": "defaa6c3e44cf5de1f4fdc27d45ffd4cdcdfdfe961ebf57b61d1f061d1108c1d",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "CANet-20261129",
+      "model": "CANet",
+      "seed": 20261129,
+      "purpose": "external comparison baseline",
+      "paper_use": "same-data model comparison",
+      "comparison": null,
+      "data_order_seed": 20261129,
+      "source_sha256": "defaa6c3e44cf5de1f4fdc27d45ffd4cdcdfdfe961ebf57b61d1f061d1108c1d",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "CANet-20261130",
+      "model": "CANet",
+      "seed": 20261130,
+      "purpose": "external comparison baseline",
+      "paper_use": "same-data model comparison",
+      "comparison": null,
+      "data_order_seed": 20261130,
+      "source_sha256": "defaa6c3e44cf5de1f4fdc27d45ffd4cdcdfdfe961ebf57b61d1f061d1108c1d",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "EfficientNetB0-20261128",
+      "model": "EfficientNetB0",
+      "seed": 20261128,
+      "purpose": "external comparison baseline",
+      "paper_use": "same-data model comparison",
+      "comparison": null,
+      "data_order_seed": 20261128,
+      "source_sha256": "82ab00b845962b8fe7656c6c2f6d5ec5b6d3c623663218a6ac0d346789ad15e2",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "EfficientNetB0-20261129",
+      "model": "EfficientNetB0",
+      "seed": 20261129,
+      "purpose": "external comparison baseline",
+      "paper_use": "same-data model comparison",
+      "comparison": null,
+      "data_order_seed": 20261129,
+      "source_sha256": "82ab00b845962b8fe7656c6c2f6d5ec5b6d3c623663218a6ac0d346789ad15e2",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "EfficientNetB0-20261130",
+      "model": "EfficientNetB0",
+      "seed": 20261130,
+      "purpose": "external comparison baseline",
+      "paper_use": "same-data model comparison",
+      "comparison": null,
+      "data_order_seed": 20261130,
+      "source_sha256": "82ab00b845962b8fe7656c6c2f6d5ec5b6d3c623663218a6ac0d346789ad15e2",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "MobileNetV3Small-20261128",
+      "model": "MobileNetV3Small",
+      "seed": 20261128,
+      "purpose": "external comparison baseline",
+      "paper_use": "same-data model comparison",
+      "comparison": null,
+      "data_order_seed": 20261128,
+      "source_sha256": "41b786d5a5c62a0a9ea9cefca4e8e5bf6c5ffb33d00c3c67defdd65672e1819b",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "MobileNetV3Small-20261129",
+      "model": "MobileNetV3Small",
+      "seed": 20261129,
+      "purpose": "external comparison baseline",
+      "paper_use": "same-data model comparison",
+      "comparison": null,
+      "data_order_seed": 20261129,
+      "source_sha256": "41b786d5a5c62a0a9ea9cefca4e8e5bf6c5ffb33d00c3c67defdd65672e1819b",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "MobileNetV3Small-20261130",
+      "model": "MobileNetV3Small",
+      "seed": 20261130,
+      "purpose": "external comparison baseline",
+      "paper_use": "same-data model comparison",
+      "comparison": null,
+      "data_order_seed": 20261130,
+      "source_sha256": "41b786d5a5c62a0a9ea9cefca4e8e5bf6c5ffb33d00c3c67defdd65672e1819b",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "IDWPar_100_SB-20261128",
+      "model": "IDWPar_100_SB",
+      "seed": 20261128,
+      "purpose": "C2 single-branch control",
+      "paper_use": "C2 multi-vs-single branch",
+      "comparison": "IDWPar_100",
+      "data_order_seed": 20261128,
+      "source_sha256": "ccc219c6fd5c6ee9f82ff9304e9752b3ae75d8f0aee69940f4fbd8bb62a3f2fd",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "IDWPar_100_SB-20261129",
+      "model": "IDWPar_100_SB",
+      "seed": 20261129,
+      "purpose": "C2 single-branch control",
+      "paper_use": "C2 multi-vs-single branch",
+      "comparison": "IDWPar_100",
+      "data_order_seed": 20261129,
+      "source_sha256": "ccc219c6fd5c6ee9f82ff9304e9752b3ae75d8f0aee69940f4fbd8bb62a3f2fd",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "IDWPar_100_SB-20261130",
+      "model": "IDWPar_100_SB",
+      "seed": 20261130,
+      "purpose": "C2 single-branch control",
+      "paper_use": "C2 multi-vs-single branch",
+      "comparison": "IDWPar_100",
+      "data_order_seed": 20261130,
+      "source_sha256": "ccc219c6fd5c6ee9f82ff9304e9752b3ae75d8f0aee69940f4fbd8bb62a3f2fd",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "ISTPar_100_LSTM-20261128",
+      "model": "ISTPar_100_LSTM",
+      "seed": 20261128,
+      "purpose": "C4 same-backbone LSTM control",
+      "paper_use": "C4 GRU-vs-LSTM",
+      "comparison": "ISTPar_100",
+      "data_order_seed": 20261128,
+      "source_sha256": "ccc219c6fd5c6ee9f82ff9304e9752b3ae75d8f0aee69940f4fbd8bb62a3f2fd",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "ISTPar_100_LSTM-20261129",
+      "model": "ISTPar_100_LSTM",
+      "seed": 20261129,
+      "purpose": "C4 same-backbone LSTM control",
+      "paper_use": "C4 GRU-vs-LSTM",
+      "comparison": "ISTPar_100",
+      "data_order_seed": 20261129,
+      "source_sha256": "ccc219c6fd5c6ee9f82ff9304e9752b3ae75d8f0aee69940f4fbd8bb62a3f2fd",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    },
+    {
+      "experiment_id": "ISTPar_100_LSTM-20261130",
+      "model": "ISTPar_100_LSTM",
+      "seed": 20261130,
+      "purpose": "C4 same-backbone LSTM control",
+      "paper_use": "C4 GRU-vs-LSTM",
+      "comparison": "ISTPar_100",
+      "data_order_seed": 20261130,
+      "source_sha256": "ccc219c6fd5c6ee9f82ff9304e9752b3ae75d8f0aee69940f4fbd8bb62a3f2fd",
+      "training_config_sha256": "29228eb23b78367e6a46bdecd8bcd59a7920ad293e6cc72d85d3875c934d7aff",
+      "selection_metric": "val_macro_f1"
+    }
+  ]
+}
