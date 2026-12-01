@@ -10,6 +10,7 @@ ROUND = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROUND))
 from engine.matrix_manager import (approve_failed_retry, matrix_path, request_pause,
                                    resume_request, status)  # noqa: E402
+from engine.common import SYNTHETIC_OUTPUTS  # noqa: E402
 
 
 def main(argv=None):
@@ -19,8 +20,12 @@ def main(argv=None):
     parser.add_argument("--experiment-id")
     parser.add_argument("--authorization", type=Path)
     parser.add_argument("--confirm-formal-training", action="store_true")
+    parser.add_argument("--synthetic-output-root", action="store_true",
+                        help="Status/pause only for archived synthetic engineering tests")
     args = parser.parse_args(argv)
-    directory = matrix_path(args.matrix_id)
+    if args.synthetic_output_root and args.action not in ("status", "pause"):
+        parser.error("Synthetic output root is restricted to status and pause")
+    directory = (SYNTHETIC_OUTPUTS / args.matrix_id if args.synthetic_output_root else matrix_path(args.matrix_id))
     if args.action == "pause":
         print(request_pause(directory))
     elif args.action == "status":

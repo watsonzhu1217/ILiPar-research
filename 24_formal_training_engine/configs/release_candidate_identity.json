@@ -1,0 +1,11 @@
+{
+  "status": "UNAUTHORIZED_RELEASE_CANDIDATE",
+  "training_authorized": false,
+  "allowed_branches": [
+    "research/22-paper-claim-experiment-matrix",
+    "release/formal-training-v1",
+    "main"
+  ],
+  "commit_binding": "external_authorization_full_sha",
+  "tag_binding": "optional_external_authorization_tag_must_resolve_to_commit"
+}

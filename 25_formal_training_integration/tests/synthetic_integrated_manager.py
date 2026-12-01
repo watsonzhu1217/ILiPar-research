@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "24_formal_training_engine"))
 from engine import attempts, matrix_manager as manager  # noqa: E402
-from engine.common import read_json  # noqa: E402
+from engine.common import SYNTHETIC_OUTPUTS, read_json  # noqa: E402
 
 CODE = {"branch": "SYNTHETIC_ONLY", "commit": "d1c7ddec0fc999d6b32880f446088e68085132e7", "clean": True}
 TASK = {"experiment_id": "DWPar-20261128", "model": "DWPar", "seed": 20261128,
@@ -33,6 +33,7 @@ def main():
     manager.authorization_gate = lambda *args, **kwargs: {"scope": "SYNTHETIC_ONLY"}
     manager.matrix = lambda: [TASK]
     manager.disk_budget = lambda tasks: {"sufficient": True, "synthetic_only": True}
+    manager.matrix_path = lambda matrix_id: SYNTHETIC_OUTPUTS / matrix_id
     import engine.data_integrity as data_integrity
     data_integrity.verify_train_val = lambda: {"synthetic_only": True, "real_png_opened": False}
     directory = manager.matrix_path(a.matrix_id)

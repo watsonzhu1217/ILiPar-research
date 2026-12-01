@@ -63,7 +63,8 @@ def finish(proc_tuple):
 
 
 def status(directory):
-    cmd = [sys.executable, "-B", str(CONTROL), "status", "--matrix-id", directory.name]
+    cmd = [sys.executable, "-B", str(CONTROL), "status", "--matrix-id", directory.name,
+           "--synthetic-output-root"]
     result = subprocess.run(cmd, cwd=ROOT, capture_output=True, timeout=30)
     if result.returncode:
         raise AssertionError(result.stderr.decode(errors="replace"))
@@ -71,7 +72,8 @@ def status(directory):
 
 
 def pause(directory):
-    result = subprocess.run([sys.executable, "-B", str(CONTROL), "pause", "--matrix-id", directory.name],
+    result = subprocess.run([sys.executable, "-B", str(CONTROL), "pause", "--matrix-id", directory.name,
+                             "--synthetic-output-root"],
                             cwd=ROOT, capture_output=True, timeout=30)
     if result.returncode:
         raise AssertionError(result.stderr.decode(errors="replace"))

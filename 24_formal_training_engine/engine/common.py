@@ -15,10 +15,23 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 ROUND = ROOT / "24_formal_training_engine"
 POLICY_PATH = ROUND / "configs/engine_policy.json"
-OUTPUTS = ROUND / "outputs"
+SYNTHETIC_OUTPUTS = ROUND / "outputs"  # Archived synthetic tests remain here.
+OUTPUTS = ROOT / "training_runs"  # Formal matrices only.
+RELEASE_IDENTITY = ROUND / "configs/release_candidate_identity.json"
 MAIN_REGISTRY = ROOT / "18_independent_training_pipeline/configs/model_registry.json"
 ABLATION_REGISTRY = ROOT / "22_core_ablation/configs/ablation_registry.json"
 BRANCH = "research/22-paper-claim-experiment-matrix"
+
+
+def reviewed_branches():
+    candidate = read_json(RELEASE_IDENTITY)
+    expected = [BRANCH, "release/formal-training-v1", "main"]
+    if (candidate.get("status") != "UNAUTHORIZED_RELEASE_CANDIDATE"
+            or candidate.get("training_authorized") is not False
+            or candidate.get("allowed_branches") != expected
+            or candidate.get("commit_binding") != "external_authorization_full_sha"):
+        raise PermissionError("Release identity candidate drift")
+    return tuple(expected)
 MODELS = ("DWPar", "STPar", "IDWPar_100", "IDWPar_075", "IDWPar_050",
           "ISTPar_100", "ISTPar_075", "ISTPar_050", "CANet", "EfficientNetB0",
           "MobileNetV3Small", "IDWPar_100_SB", "ISTPar_100_LSTM")
@@ -146,7 +159,7 @@ def git_identity(*, require_clean=True):
         return subprocess.check_output(["git", *args], cwd=ROOT, text=True).strip()
     branch, head = git("branch", "--show-current"), git("rev-parse", "HEAD")
     status = git("status", "--porcelain=v1", "--untracked-files=all")
-    if branch != BRANCH or not re.fullmatch(r"[0-9a-f]{40}", head) or (require_clean and status):
+    if branch not in reviewed_branches() or not re.fullmatch(r"[0-9a-f]{40}", head) or (require_clean and status):
         raise RuntimeError("Branch, full commit or clean worktree gate failed")
     return {"branch": branch, "commit": head, "clean": not bool(status)}
 
@@ -158,16 +171,32 @@ def authorization_gate(path, confirmation, *, code=None):
     cfg, proposal = policy()
     del proposal
     code = code or git_identity(require_clean=True)
-    if not code["clean"] or code["branch"] != BRANCH:
-        raise PermissionError("Authorized code must be a clean reviewed research commit")
+    if not code["clean"] or code["branch"] not in reviewed_branches():
+        raise PermissionError("Authorized code must be a clean reviewed commit")
     if path is None or not Path(path).is_file():
         raise PermissionError("No separate user authorization record exists")
     record = read_json(path)
     required = {"scope": cfg["authorization_scope"], "status": "APPROVED",
                 "training_authorized": True, "training_config_sha256": cfg["proposal_sha256"],
-                "code_commit": code["commit"], "branch": BRANCH}
+                "code_commit": code["commit"], "branch": code["branch"]}
     if any(record.get(key) != value for key, value in required.items()) or not record.get("authorized_by"):
         raise PermissionError("Authorization scope, proposal SHA or code SHA mismatch")
+    authorization = Path(path).resolve()
+    if authorization.is_relative_to(ROOT.resolve()):
+        tracked = subprocess.run(["git", "ls-files", "--error-unmatch", str(authorization.relative_to(ROOT))],
+                                 cwd=ROOT, capture_output=True).returncode == 0
+        ignored_auth = subprocess.run(["git", "check-ignore", "-q", str(authorization)],
+                                      cwd=ROOT).returncode == 0
+        if tracked or not ignored_auth:
+            raise PermissionError("Authorization record must be untracked and Git ignored")
+    tag = record.get("release_tag")
+    if tag is not None:
+        if not isinstance(tag, str) or not re.fullmatch(r"[A-Za-z0-9._/-]+", tag):
+            raise PermissionError("Unsafe release tag")
+        tagged = subprocess.run(["git", "rev-parse", f"refs/tags/{tag}^{{commit}}"], cwd=ROOT,
+                                capture_output=True, text=True)
+        if tagged.returncode != 0 or tagged.stdout.strip() != code["commit"]:
+            raise PermissionError("Release tag does not point to authorized commit")
     ignored = subprocess.run(["git", "check-ignore", "-q", str(OUTPUTS / "probe")], cwd=ROOT).returncode == 0
     if not ignored:
         raise PermissionError("Formal outputs are not Git ignored")
@@ -186,7 +215,7 @@ def disk_budget(tasks=None):
     # Best: model only, 5 bytes/parameter. Multiply by two for filesystem overhead.
     estimated = sum((2 * 16 + 5) * parameters[item["model"]] for item in tasks) * 2
     minimum = max(policy()[0]["minimum_free_bytes"], estimated)
-    existing = OUTPUTS if OUTPUTS.exists() else ROUND
+    existing = OUTPUTS if OUTPUTS.exists() else ROOT
     free = shutil.disk_usage(existing).free
     return {"estimated_matrix_bytes_with_2x_margin": estimated,
             "required_free_bytes": minimum, "available_bytes": free,

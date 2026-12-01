@@ -1,0 +1,52 @@
+{
+  "scope": "ROUND25C1_RELEASE_CANDIDATE_SYNTHETIC_ONLY",
+  "merge_commit": "0a52769845e29ec9f98e8200b21739dedfe7c65a",
+  "formal_training_authorized": false,
+  "formal_training_executed": false,
+  "python": ".venv-ilipar-dw/Scripts/python.exe",
+  "unittest_commands": [
+    {"directory": "24_formal_training_engine/tests", "pattern": "test_stage_a.py", "passed": 28, "failed": 0, "errors": 0},
+    {"directory": "25_formal_training_integration/tests", "pattern": "test_round25a.py", "passed": 11, "failed": 0, "errors": 0},
+    {"directory": "25_formal_training_integration/tests", "pattern": "test_round25a1.py", "passed": 21, "failed": 0, "errors": 0},
+    {"directory": "25_formal_training_integration/tests", "pattern": "test_round25b_retry.py", "passed": 4, "failed": 0, "errors": 0},
+    {"directory": "24_formal_training_engine/stage_b", "pattern": "test_round24c_io.py", "passed": 4, "failed": 0, "errors": 0},
+    {"directory": "24_formal_training_engine/tests", "pattern": "test_release_candidate.py", "passed": 6, "failed": 0, "errors": 0}
+  ],
+  "unittest_command_template": "& '.\\.venv-ilipar-dw\\Scripts\\python.exe' -B -m unittest discover -s <directory> -p <pattern> -q",
+  "round25b_real_process_synthetic": {
+    "command": "& '.\\.venv-ilipar-dw\\Scripts\\python.exe' -B 25_formal_training_integration/tests/run_round25b.py",
+    "passed_cases": 9,
+    "all_passed": true,
+    "cases": [
+      "normal_full_epoch_commit",
+      "manager_before_popen",
+      "manager_after_popen_before_pid",
+      "manager_after_pid_live_worker_and_recovery",
+      "manager_after_last_before_attempt_final",
+      "pause_commit_resume",
+      "worker_mid_epoch_kill_resume_exact",
+      "failed_twice_two_bound_approvals",
+      "retry_handoff_six_boundaries"
+    ],
+    "result_path_ignored": "24_formal_training_engine/outputs/round25b-20261201-194957-094324/round25b_results.json",
+    "result_sha256": "874130fcb40acc35276c5d6dcb31247bbb3beee1a4f9db51a903b34ddbaa96e8",
+    "trajectory_comparisons": {"pause": "EXACT", "manager_crash": "EXACT", "failed_retry": "EXACT", "mid_epoch_kill": "EXACT"}
+  },
+  "round24b_cuda_windows_synthetic": {
+    "command": "& '.\\.venv-ilipar-dw\\Scripts\\python.exe' -B 24_formal_training_engine/stage_b/run_stage_b.py",
+    "passed_groups": 8,
+    "all_passed": true,
+    "groups": [
+      "continuous_cuda",
+      "cuda_checkpoint_and_resume",
+      "abrupt_kill_and_recovery",
+      "checkpoint_integrity",
+      "cross_process_lock",
+      "python_failure_and_explicit_retry",
+      "pause_and_resume",
+      "windows_background_lifetime"
+    ],
+    "result_path_ignored": "24_formal_training_engine/outputs/stage-b-20261201-195122/stage_b_results.json",
+    "result_sha256": "cbc4836510ce2d8d42422029ea3b5dbea52d283e053837ca5ac7b52def947b3e"
+  }
+}

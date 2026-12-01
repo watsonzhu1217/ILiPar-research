@@ -23,6 +23,7 @@
 /.codex/
 /.aws/
 /ILiPar/
+/training_runs/
 **/.idea/
 **/.pytest_cache/
 **/__pycache__/
