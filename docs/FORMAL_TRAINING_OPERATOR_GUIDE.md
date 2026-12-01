@@ -1,6 +1,6 @@
-# Formal training operator guide — release candidate
+# Formal training operator guide — integrated engineering version
 
-**Status:** candidate only. No formal training authorization record exists, and no 39-task run has begun. The listed execution commands are for a future separately approved commit; this document does not grant permission to run them.
+**Status:** the reviewed engine is integrated on `main` for the `formal-training-v1.0` engineering freeze. No formal training authorization record exists, and no 39-task run has begun. The listed execution commands require a future separately approved commit-bound authorization; this document does not grant permission to run them.
 
 ## Inputs and identity
 

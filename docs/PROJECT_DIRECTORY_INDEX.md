@@ -18,4 +18,4 @@ Round 25-C1 preserves established paths; no historical directory or asset was mo
 | Historical paper and submission files | `ILiPar/`; main-only materials from the historical archive are retained in the Git merge tree |
 | Operator documentation | `README.md`, `docs/FORMAL_TRAINING_OPERATOR_GUIDE.md`, `docs/FORMAL_TRAINING_RECOVERY_GUIDE.md` |
 
-The archived round-specific README and reports describe the implementation at their original commit. Use the root README and this index for the release candidate's current path map. `00_project_control/ROUND25C_SHA_MANIFEST.json` records main/research merge tree identity and protected SHA-256 comparisons.
+The archived round-specific README and reports describe the implementation at their original commit. Use the root README and this index for the integrated main path map. `00_project_control/ROUND25C_SHA_MANIFEST.json` records main/research merge tree identity and protected SHA-256 comparisons; `00_project_control/ROUND25C2_MAIN_FREEZE_ACCEPTANCE.md` records main acceptance.

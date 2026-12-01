@@ -1,6 +1,6 @@
-# Formal training recovery guide — release candidate
+# Formal training recovery guide — integrated engineering version
 
-No formal matrix exists yet. These are the reviewed state and operator steps for a future authorized run; use synthetic test evidence in `25_formal_training_integration/` for the current engineering validation.
+No formal matrix exists yet. These are the reviewed state and operator steps for a future separately authorized run; use synthetic test evidence in `25_formal_training_integration/` for engineering validation. The `formal-training-v1.0` tag freezes code only; it does not authorize training.
 
 ## Locate and inspect
 
@@ -20,4 +20,4 @@ The worker launch handshake uses an attempt ID and task OS lock. A stale worker 
 
 ## Storage and Git boundary
 
-Formal Last/Best and epoch records stay under `training_runs/<matrix_id>/runs/<experiment_id>/`; matrix logs, PID, attempts and control files stay under `training_runs/<matrix_id>/`. The whole root is ignored by Git. `24_formal_training_engine/outputs/` retains old synthetic test files. Do not move old files, merge two partial runs, manually mark COMPLETE, or upload checkpoints. There is no offsite backup mechanism in this release candidate.
+Formal Last/Best and epoch records stay under `training_runs/<matrix_id>/runs/<experiment_id>/`; matrix logs, PID, attempts and control files stay under `training_runs/<matrix_id>/`. The whole root is ignored by Git. `24_formal_training_engine/outputs/` retains old synthetic test files. Do not move old files, merge two partial runs, manually mark COMPLETE, or upload checkpoints. There is no offsite backup mechanism in this engineering version.

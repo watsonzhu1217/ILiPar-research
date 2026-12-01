@@ -1,6 +1,6 @@
 # ILiPar research repository
 
-This repository preserves the historical LiPar/ILiPar source and paper materials, the audited `ILiPar-B-C-v1.0` dataset construction, and the candidate formal training engine. The release branch is a review candidate. **Formal training has not been authorized or started.**
+This repository preserves historical LiPar/ILiPar source and paper materials, the audited `ILiPar-B-C-v1.0` dataset, and the integrated formal training engine on `main`. The reviewed engineering version is identified by the annotated `formal-training-v1.0` tag after final acceptance. **Freezing the engineering version does not authorize or start formal training.**
 
 ## Find the right component
 
@@ -17,7 +17,7 @@ This repository preserves the historical LiPar/ILiPar source and paper materials
 | Formal run artifacts | `training_runs/<matrix_id>/`, with task files in `runs/<experiment_id>/` (Git ignored; separate from archived synthetic `24_formal_training_engine/outputs/`) |
 | Historical source and submissions | `LiPar-main/`, `LiPar-main_new/`, `ILiPar/` |
 
-Read the [operator guide](docs/FORMAL_TRAINING_OPERATOR_GUIDE.md) and [recovery guide](docs/FORMAL_TRAINING_RECOVERY_GUIDE.md) for status, pause, resume, checkpoint and approval gates. The release candidate [inventory](00_project_control/ROUND25C_RELEASE_INVENTORY.md) and [report](00_project_control/ROUND25C_FREEZE_CANDIDATE_REPORT.md) describe the main/research integration.
+Read the [operator guide](docs/FORMAL_TRAINING_OPERATOR_GUIDE.md) and [recovery guide](docs/FORMAL_TRAINING_RECOVERY_GUIDE.md) for status, pause, resume, checkpoint and approval gates. The historical Release [inventory](00_project_control/ROUND25C_RELEASE_INVENTORY.md) and [candidate report](00_project_control/ROUND25C_FREEZE_CANDIDATE_REPORT.md) document integration; the [main acceptance report](00_project_control/ROUND25C2_MAIN_FREEZE_ACCEPTANCE.md) records the freeze checks.
 
 ## Current execution boundary
 
