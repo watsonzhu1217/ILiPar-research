@@ -1,6 +1,7 @@
 """CPU-only audit invariants; no real PNG or formal model optimizer."""
 import json
 import math
+import subprocess
 import sys
 import unittest
 from pathlib import Path
@@ -102,8 +103,14 @@ class Round26BTests(unittest.TestCase):
             bench.one_window(Mock(), [(0, 0)]*16, "train", seed=1, warmup=0, measured=1, deadline=0)
 
     def test_20_no_training_runs_output(self):
-        self.assertNotIn("training_runs", self.valid["temporary_path"])
-        self.assertFalse((ROOT / "training_runs").exists())
+        # A user's future formal Runs may exist; this audit must never require
+        # their deletion or assume that the formal output directory is empty.
+        synthetic = ROOT / self.valid["temporary_path"]
+        self.assertTrue(synthetic.is_relative_to(ROOT / "24_formal_training_engine/outputs"))
+        self.assertEqual(subprocess.run(["git", "check-ignore", "-q", str(synthetic / "probe")],
+                                        cwd=ROOT).returncode, 0)
+        self.assertTrue(self.raw["formal_training_run"] is False)
+        self.assertEqual(self.raw["formal_optimizer_steps"], 0)
 
     def test_21_initialization_pairing(self):
         for name in ("IDWPar_100_SB", "ISTPar_100_LSTM"):

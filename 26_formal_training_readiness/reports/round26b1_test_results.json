@@ -1,0 +1,19 @@
+{
+  "utc": "2026-12-02T11:21:13.998392+00:00",
+  "command": [
+    "C:\\Users\\23646\\Desktop\\各种改稿\\ILiPar\\.venv-ilipar-dw\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "26_formal_training_readiness/tests",
+    "-p",
+    "test_round26b*.py",
+    "-v"
+  ],
+  "returncode": 0,
+  "actual_pass_count": 35,
+  "stdout": "",
+  "stderr": "test_01_train_allowed (test_round26b.Round26BTests.test_01_train_allowed) ... ok\ntest_02_val_allowed (test_round26b.Round26BTests.test_02_val_allowed) ... ok\ntest_03_test_rejected (test_round26b.Round26BTests.test_03_test_rejected) ... ok\ntest_04_invalid_split_rejected (test_round26b.Round26BTests.test_04_invalid_split_rejected) ... ok\ntest_05_percentile (test_round26b.Round26BTests.test_05_percentile) ... ok\ntest_06_stats (test_round26b.Round26BTests.test_06_stats) ... ok\ntest_07_all_models (test_round26b.Round26BTests.test_07_all_models) ... ok\ntest_08_png_counts_and_test_zero (test_round26b.Round26BTests.test_08_png_counts_and_test_zero) ... ok\ntest_09_bounded_windows (test_round26b.Round26BTests.test_09_bounded_windows) ... ok\ntest_10_no_formal_optimizer (test_round26b.Round26BTests.test_10_no_formal_optimizer) ... ok\ntest_11_model_state_restored (test_round26b.Round26BTests.test_11_model_state_restored) ... ok\ntest_12_synthetic_checkpoint_coverage (test_round26b.Round26BTests.test_12_synthetic_checkpoint_coverage) ... ok\ntest_13_synthetic_storage_independent (test_round26b.Round26BTests.test_13_synthetic_storage_independent) ... ok\ntest_14_timing_components_nonnegative (test_round26b.Round26BTests.test_14_timing_components_nonnegative) ... ok\ntest_15_gpu_sync_in_code (test_round26b.Round26BTests.test_15_gpu_sync_in_code) ... ok\ntest_16_init_and_loader_separate (test_round26b.Round26BTests.test_16_init_and_loader_separate) ... ok\ntest_17_matrix_39 (test_round26b.Round26BTests.test_17_matrix_39) ... ok\ntest_18_epoch_workload (test_round26b.Round26BTests.test_18_epoch_workload) ... ok\ntest_19_deadline_before_read (test_round26b.Round26BTests.test_19_deadline_before_read) ... ok\ntest_20_no_training_runs_output (test_round26b.Round26BTests.test_20_no_training_runs_output) ... ok\ntest_21_initialization_pairing (test_round26b.Round26BTests.test_21_initialization_pairing) ... ok\ntest_22_results_identity (test_round26b.Round26BTests.test_22_results_identity) ... ok\ntest_01_worker_coverage_table (test_round26b1.Round26B1Tests.test_01_worker_coverage_table) ... ok\ntest_02_strict_flags (test_round26b1.Round26B1Tests.test_02_strict_flags) ... ok\ntest_03_two_independent_modes_and_models (test_round26b1.Round26B1Tests.test_03_two_independent_modes_and_models) ... ok\ntest_04_no_formal_optimizer_step (test_round26b1.Round26B1Tests.test_04_no_formal_optimizer_step) ... ok\ntest_05_synthetic_parameter_storage (test_round26b1.Round26B1Tests.test_05_synthetic_parameter_storage) ... ok\ntest_06_val_metric_increment (test_round26b1.Round26B1Tests.test_06_val_metric_increment) ... ok\ntest_07_no_adam_checkpoint_double_count (test_round26b1.Round26B1Tests.test_07_no_adam_checkpoint_double_count) ... ok\ntest_08_39_tasks_and_epoch_sensitivity (test_round26b1.Round26B1Tests.test_08_39_tasks_and_epoch_sensitivity) ... ok\ntest_09_test_access_zero (test_round26b1.Round26B1Tests.test_09_test_access_zero) ... ok\ntest_10_training_runs_unchanged (test_round26b1.Round26B1Tests.test_10_training_runs_unchanged) ... ok\ntest_11_original_raw_data_preserved (test_round26b1.Round26B1Tests.test_11_original_raw_data_preserved) ... ok\ntest_12_model_states_restored (test_round26b1.Round26B1Tests.test_12_model_states_restored) ... ok\ntest_13_git_ignored_synthetic_location (test_round26b1.Round26B1Tests.test_13_git_ignored_synthetic_location) ... ok\n\n----------------------------------------------------------------------\nRan 35 tests in 0.099s\n\nOK\n"
+}
