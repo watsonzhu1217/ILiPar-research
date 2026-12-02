@@ -1,0 +1,132 @@
+{
+  "round": "26-C",
+  "scope": "ROUND26C_PILOT_ONLY",
+  "run_id": "round26c-20261203-000228",
+  "execution_code_commit": "fd10f99a8a0e133180f54675f9a02ccbf1712a3b",
+  "seed": 20261128,
+  "formal_training_authorized": false,
+  "formal_matrix_started": false,
+  "test_access_evidence": "train/val-only checked_loader calls; no OS-level trace",
+  "models": {
+    "IDWPar_100": {
+      "process": {
+        "started_utc": "2026-12-02T16:03:00.008721+00:00",
+        "ended_utc": "2026-12-02T16:15:08.158957+00:00",
+        "exit_code": 0,
+        "stop_reason": null
+      },
+      "completed_epochs": 1,
+      "train_samples": 308995,
+      "val_samples": 99466,
+      "train_batches": 19313,
+      "val_batches": 6217,
+      "adam_steps": 19313,
+      "train_seconds": 631.0633514998481,
+      "val_seconds": 82.20686339982785,
+      "checkpoint_seconds": 0.15926019987091422,
+      "epoch_wall_seconds": 713.8254168001004,
+      "val_macro_f1": 0.9974343891871728,
+      "val_accuracy": 0.9980093700359922,
+      "train_loss": 0.04430490954713909,
+      "val_loss": 0.008720278560750836,
+      "peak_torch_gpu_allocated_bytes": 146452992,
+      "peak_working_set_bytes": 1598529536,
+      "gpu_monitor_samples": 36,
+      "peak_gpu_temperature_c": 55.0,
+      "peak_gpu_power_w": 38.91,
+      "peak_gpu_used_mib": 2115.0,
+      "baseline_epoch_estimate_seconds": 577.7831554876948,
+      "actual_minus_baseline_seconds": 136.04226131240557,
+      "actual_to_baseline_ratio": 1.2354555684434503,
+      "state_status": "COMPLETE",
+      "complete_marker": true,
+      "incomplete_marker": false,
+      "references": {
+        "last_ref": {
+          "path": "checkpoints/last-epoch-0001-37895b19b892.pt",
+          "expected_sha256": "b60b854b848e08a9da389a0ed80bb0d5e62efb0912a1ae7ed5d7af08a1c68dc0",
+          "actual_sha256": "b60b854b848e08a9da389a0ed80bb0d5e62efb0912a1ae7ed5d7af08a1c68dc0",
+          "sha_match": true,
+          "bytes": 29293871
+        },
+        "best_ref": {
+          "path": "checkpoints/best-epoch-0001-37895b19b892.pt",
+          "expected_sha256": "8c198dd989d3d3db0ad97203be1a16ed97860cdab1bdfff762625429ee54899a",
+          "actual_sha256": "8c198dd989d3d3db0ad97203be1a16ed97860cdab1bdfff762625429ee54899a",
+          "sha_match": true,
+          "bytes": 9784343
+        },
+        "head_commit": {
+          "path": "epoch-0001-37895b19b892.commit.json",
+          "expected_sha256": "b78e808ab7810ee9d020d17d257b159fed2217032c12c490234cefb3f1aa1b85",
+          "actual_sha256": "b78e808ab7810ee9d020d17d257b159fed2217032c12c490234cefb3f1aa1b85",
+          "sha_match": true,
+          "bytes": 2737
+        }
+      },
+      "pilot_scope": "ROUND26C_PILOT_ONLY",
+      "test_png_reads_claim": 0
+    },
+    "EfficientNetB0": {
+      "process": {
+        "started_utc": "2026-12-02T16:15:08.162331+00:00",
+        "ended_utc": "2026-12-02T16:42:53.723177+00:00",
+        "exit_code": 0,
+        "stop_reason": null
+      },
+      "completed_epochs": 1,
+      "train_samples": 308995,
+      "val_samples": 99466,
+      "train_batches": 19313,
+      "val_batches": 6217,
+      "adam_steps": 19313,
+      "train_seconds": 1566.8658681998495,
+      "val_seconds": 87.5691710000392,
+      "checkpoint_seconds": 0.24538450012914836,
+      "epoch_wall_seconds": 1655.212797400076,
+      "val_macro_f1": 0.9883607554692402,
+      "val_accuracy": 0.9916654937365532,
+      "train_loss": 0.133107219121903,
+      "val_loss": 0.05157797179114948,
+      "peak_torch_gpu_allocated_bytes": 147792896,
+      "peak_working_set_bytes": 1709649920,
+      "gpu_monitor_samples": 82,
+      "peak_gpu_temperature_c": 55.0,
+      "peak_gpu_power_w": 44.03,
+      "peak_gpu_used_mib": 1987.0,
+      "baseline_epoch_estimate_seconds": 1798.1224249477107,
+      "actual_minus_baseline_seconds": -142.90962754763473,
+      "actual_to_baseline_ratio": 0.9205228600873544,
+      "state_status": "COMPLETE",
+      "complete_marker": true,
+      "incomplete_marker": false,
+      "references": {
+        "last_ref": {
+          "path": "checkpoints/last-epoch-0001-3bc5eb3bbe68.pt",
+          "expected_sha256": "ec2b7b2ca8960dc6f5155e322c3348a92e7823fda193cdef59ef5c6ae06afc6a",
+          "actual_sha256": "ec2b7b2ca8960dc6f5155e322c3348a92e7823fda193cdef59ef5c6ae06afc6a",
+          "sha_match": true,
+          "bytes": 48649261
+        },
+        "best_ref": {
+          "path": "checkpoints/best-epoch-0001-3bc5eb3bbe68.pt",
+          "expected_sha256": "59efe0c2d5dafb631f0970e469b4748b365224e848f1aaeb3145912a367fca95",
+          "actual_sha256": "59efe0c2d5dafb631f0970e469b4748b365224e848f1aaeb3145912a367fca95",
+          "sha_match": true,
+          "bytes": 16340655
+        },
+        "head_commit": {
+          "path": "epoch-0001-3bc5eb3bbe68.commit.json",
+          "expected_sha256": "30495f584dbed9d822dea18a4a779448d43fd86304b99e5b929fb3750d81e36c",
+          "actual_sha256": "30495f584dbed9d822dea18a4a779448d43fd86304b99e5b929fb3750d81e36c",
+          "sha_match": true,
+          "bytes": 1918
+        }
+      },
+      "pilot_scope": "ROUND26C_PILOT_ONLY",
+      "test_png_reads_claim": 0
+    }
+  },
+  "total_adam_steps": 38626,
+  "summary_status": "TWO_COMPLETE_SINGLE_EPOCH_PILOTS"
+}
