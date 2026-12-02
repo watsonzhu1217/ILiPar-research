@@ -1,0 +1,188 @@
+{
+  "synthetic_only": true,
+  "models": {
+    "DWPar": {
+      "last": {
+        "bytes": 29227619,
+        "sha256": "355f2bea34f98461ec7dd41b84d28c7f1afdcce0f829c6c2d0c667153d374cdf",
+        "save_with_fsync_and_sha_seconds": 0.06537030008621514,
+        "load_validate_seconds": 0.042570200050249696
+      },
+      "best": {
+        "bytes": 9751603,
+        "sha256": "3746246029de9c48fca9eb9c781749cbb06e9e193797e9150dd154c215f377dc",
+        "save_with_fsync_and_sha_seconds": 0.025017099920660257,
+        "load_validate_seconds": 0.015726499957963824
+      }
+    },
+    "STPar": {
+      "last": {
+        "bytes": 4594259,
+        "sha256": "2819d5de6970b50c7c957bb9d653762b7f0ad0a4bdb9263f1d91079b2c980636",
+        "save_with_fsync_and_sha_seconds": 0.02081939997151494,
+        "load_validate_seconds": 0.017141700023785233
+      },
+      "best": {
+        "bytes": 1537237,
+        "sha256": "782210d3f0a86055d47b942a93db63a1773f7848ff546ef1114769587c29980e",
+        "save_with_fsync_and_sha_seconds": 0.008694699965417385,
+        "load_validate_seconds": 0.0065756000112742186
+      }
+    },
+    "IDWPar_100": {
+      "last": {
+        "bytes": 29288239,
+        "sha256": "40ef4a330825d862358652cee5d64f4e5c1d85a30e10959f21594e5f050ba9a7",
+        "save_with_fsync_and_sha_seconds": 0.06772799999453127,
+        "load_validate_seconds": 0.04275220003910363
+      },
+      "best": {
+        "bytes": 9778711,
+        "sha256": "b64ce0a06459a1b5e8a4f894f9a27f65a2412dfa7a86be0274d390799471a384",
+        "save_with_fsync_and_sha_seconds": 0.026648999890312552,
+        "load_validate_seconds": 0.01609469996765256
+      }
+    },
+    "IDWPar_075": {
+      "last": {
+        "bytes": 16559663,
+        "sha256": "5fe7f7d37ff7b39df14d3107ebf7663347007b0213db8d88aced41ab45dbde33",
+        "save_with_fsync_and_sha_seconds": 0.04347530007362366,
+        "load_validate_seconds": 0.031198300188407302
+      },
+      "best": {
+        "bytes": 5531863,
+        "sha256": "3639e2ca5bc7fef93e88adffa15f0c654e7893e987871eb73560c46321fbc15e",
+        "save_with_fsync_and_sha_seconds": 0.01600569998845458,
+        "load_validate_seconds": 0.009649500017985702
+      }
+    },
+    "IDWPar_050": {
+      "last": {
+        "bytes": 7455535,
+        "sha256": "9e4b81667d77e8d80592b66a3e0a79a368c9948dbf11c0fa459736dda438e5bd",
+        "save_with_fsync_and_sha_seconds": 0.03310569981113076,
+        "load_validate_seconds": 0.021324500208720565
+      },
+      "best": {
+        "bytes": 2493655,
+        "sha256": "4a75f1b4880494c32363579b6df28cf5905d97309a4965d8c0dd92a90cd0c558",
+        "save_with_fsync_and_sha_seconds": 0.013231500051915646,
+        "load_validate_seconds": 0.008720199810341
+      }
+    },
+    "ISTPar_100": {
+      "last": {
+        "bytes": 4613023,
+        "sha256": "735edc481524d050b41d35585937a8ee38a138d53e1070922ccc8cc80d5d5c68",
+        "save_with_fsync_and_sha_seconds": 0.02532110013999045,
+        "load_validate_seconds": 0.02517840010114014
+      },
+      "best": {
+        "bytes": 1550339,
+        "sha256": "679bb4f99ef7aa8d11f335bc7c56216d043aa28c6b820af7a9262249f9584187",
+        "save_with_fsync_and_sha_seconds": 0.009547200053930283,
+        "load_validate_seconds": 0.007834200048819184
+      }
+    },
+    "ISTPar_075": {
+      "last": {
+        "bytes": 3397791,
+        "sha256": "ad9ddf32c17c6f3fcd7543b8a20abb639bdf404e615b266f4e8d09df9e60624c",
+        "save_with_fsync_and_sha_seconds": 0.021117599913850427,
+        "load_validate_seconds": 0.018794399918988347
+      },
+      "best": {
+        "bytes": 1141955,
+        "sha256": "8d1633de8b7f8da4792a297000b406b01d3b3b3c5b16deb941c030e400c28f5c",
+        "save_with_fsync_and_sha_seconds": 0.009298000019043684,
+        "load_validate_seconds": 0.007591899950057268
+      }
+    },
+    "ISTPar_050": {
+      "last": {
+        "bytes": 2268063,
+        "sha256": "18625d7b2a7179b4a3d99a7984c2600f4a4298a653b0126b27e474dda009373a",
+        "save_with_fsync_and_sha_seconds": 0.020104399882256985,
+        "load_validate_seconds": 0.020294700050726533
+      },
+      "best": {
+        "bytes": 762563,
+        "sha256": "6532daf5d747555b85e13d098c9503fda43ffba7db711bcc4b81fe72b66755bf",
+        "save_with_fsync_and_sha_seconds": 0.00710470019839704,
+        "load_validate_seconds": 0.007008799817413092
+      }
+    },
+    "CANet": {
+      "last": {
+        "bytes": 104354,
+        "sha256": "55b5248a18186d38cfd9159b95f7cfd73d2086652e13217421487c7a80158b1b",
+        "save_with_fsync_and_sha_seconds": 0.006407699780538678,
+        "load_validate_seconds": 0.003622600110247731
+      },
+      "best": {
+        "bytes": 28485,
+        "sha256": "e56aa6d4dac3b2b9b2c088a0044af14a6beff0dd3bfb06e4c58baae4c8b9691c",
+        "save_with_fsync_and_sha_seconds": 0.0029694000259041786,
+        "load_validate_seconds": 0.0012846000026911497
+      }
+    },
+    "EfficientNetB0": {
+      "last": {
+        "bytes": 48644461,
+        "sha256": "d3aeb996ee8e8726d91fbadd7aa7381e91c6d37f4a921dbe3d3bd1be17edc8ab",
+        "save_with_fsync_and_sha_seconds": 0.13247020007111132,
+        "load_validate_seconds": 0.10243199998512864
+      },
+      "best": {
+        "bytes": 16335855,
+        "sha256": "abcd39814ef9b71d94da14a4edc73b7e8fe02c675ce126a05243ac0f23cf9551",
+        "save_with_fsync_and_sha_seconds": 0.040208599995821714,
+        "load_validate_seconds": 0.035987399984151125
+      }
+    },
+    "MobileNetV3Small": {
+      "last": {
+        "bytes": 18533565,
+        "sha256": "d595f2bb914c3bb47549bb4df675110687dc6b2b98224a2dbd44d3ce517dc03e",
+        "save_with_fsync_and_sha_seconds": 0.08571519982069731,
+        "load_validate_seconds": 0.05198949994519353
+      },
+      "best": {
+        "bytes": 6213271,
+        "sha256": "0485914e16e3a52df5a94355ea15c6b0a440bab50d1ed6d7e839ccf0a6b26339",
+        "save_with_fsync_and_sha_seconds": 0.020837899995967746,
+        "load_validate_seconds": 0.02011709986254573
+      }
+    },
+    "IDWPar_100_SB": {
+      "last": {
+        "bytes": 29228323,
+        "sha256": "aa5ea0fcea8b4a4ce0f8109000fbffca69719e0c7127271f771b8bf1e015cade",
+        "save_with_fsync_and_sha_seconds": 0.06464799982495606,
+        "load_validate_seconds": 0.04301430005580187
+      },
+      "best": {
+        "bytes": 9752307,
+        "sha256": "42366d80a9f9500fb9ea4bf361cbf77871938d3f27bdd91d2182ce491a4562cb",
+        "save_with_fsync_and_sha_seconds": 0.021879500010982156,
+        "load_validate_seconds": 0.017442300217226148
+      }
+    },
+    "ISTPar_100_LSTM": {
+      "last": {
+        "bytes": 4655007,
+        "sha256": "72af2e2124ec20a2f58ff73ff1e9eb8ea761ced9328bb342dbf4667eb6ab5e92",
+        "save_with_fsync_and_sha_seconds": 0.022556900046765804,
+        "load_validate_seconds": 0.020267199957743287
+      },
+      "best": {
+        "bytes": 1564419,
+        "sha256": "db71a676887c4d4d06e4d95e9dd0673cdb4d55fd60eea5db013e62c3b5f08385",
+        "save_with_fsync_and_sha_seconds": 0.009743599919602275,
+        "load_validate_seconds": 0.00781690003350377
+      }
+    }
+  },
+  "temporary_path": "24_formal_training_engine\\outputs\\round26b-valid-20261202-184530-272864"
+}

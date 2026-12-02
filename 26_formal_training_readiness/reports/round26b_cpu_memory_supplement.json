@@ -1,0 +1,99 @@
+{
+  "kind": "supplemental_cpu_only_memory_probe",
+  "note": "Original bounded timing process did not capture RSS because a Windows ctypes handle was truncated. This probe enumerates Train/Val filenames and constructs CPU models but decodes zero PNG; values are not synchronous with GPU timing.",
+  "commit": "1a7d88c5bab3558b786b6fdc44aa925b221f9dbf",
+  "actual_png_reads": {
+    "train": 0,
+    "val": 0,
+    "test": 0
+  },
+  "dataset_enumeration": {
+    "train": {
+      "enumeration_seconds": 0.8824501000344753,
+      "files_enumerated": 308995,
+      "counts": [
+        164301,
+        25303,
+        32550,
+        41765,
+        45076
+      ]
+    },
+    "val": {
+      "enumeration_seconds": 0.25287580001167953,
+      "files_enumerated": 99466,
+      "counts": [
+        56110,
+        7575,
+        6929,
+        13658,
+        15194
+      ]
+    }
+  },
+  "samples": {
+    "started_utc": "2026-12-02T10:49:13.484779+00:00",
+    "before_enumeration": {
+      "working_set_bytes": 510398464,
+      "peak_working_set_bytes": 511455232
+    },
+    "after_enumeration": {
+      "working_set_bytes": 696336384,
+      "peak_working_set_bytes": 696336384
+    }
+  },
+  "model_cpu_construction_working_set": {
+    "DWPar": {
+      "working_set_bytes": 706600960,
+      "peak_working_set_bytes": 725483520
+    },
+    "STPar": {
+      "working_set_bytes": 706674688,
+      "peak_working_set_bytes": 725483520
+    },
+    "IDWPar_100": {
+      "working_set_bytes": 737312768,
+      "peak_working_set_bytes": 756195328
+    },
+    "IDWPar_075": {
+      "working_set_bytes": 737398784,
+      "peak_working_set_bytes": 756195328
+    },
+    "IDWPar_050": {
+      "working_set_bytes": 737456128,
+      "peak_working_set_bytes": 756195328
+    },
+    "ISTPar_100": {
+      "working_set_bytes": 738652160,
+      "peak_working_set_bytes": 756195328
+    },
+    "ISTPar_075": {
+      "working_set_bytes": 740339712,
+      "peak_working_set_bytes": 756195328
+    },
+    "ISTPar_050": {
+      "working_set_bytes": 740392960,
+      "peak_working_set_bytes": 756195328
+    },
+    "CANet": {
+      "working_set_bytes": 740335616,
+      "peak_working_set_bytes": 756195328
+    },
+    "EfficientNetB0": {
+      "working_set_bytes": 742846464,
+      "peak_working_set_bytes": 756195328
+    },
+    "MobileNetV3Small": {
+      "working_set_bytes": 734871552,
+      "peak_working_set_bytes": 756195328
+    },
+    "IDWPar_100_SB": {
+      "working_set_bytes": 744316928,
+      "peak_working_set_bytes": 763199488
+    },
+    "ISTPar_100_LSTM": {
+      "working_set_bytes": 745910272,
+      "peak_working_set_bytes": 763199488
+    }
+  }
+}
