@@ -24,6 +24,7 @@
 /.aws/
 /ILiPar/
 /training_runs/
+/pilot_runs/
 **/.idea/
 **/.pytest_cache/
 **/__pycache__/
